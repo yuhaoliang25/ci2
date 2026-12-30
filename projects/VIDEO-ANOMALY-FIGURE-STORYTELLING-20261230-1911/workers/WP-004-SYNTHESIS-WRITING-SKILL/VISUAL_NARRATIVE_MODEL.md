@@ -336,3 +336,13 @@ A good visual narrative does not merely make the paper easier to skim. It lets t
 - reconstruct the limits of the contribution without guessing.
 
 That is the standard the remaining WP-004 documents operationalize.
+
+
+## 7. Supplementary evidence from recent cases
+
+Two additional CVPR 2025 papers were added as bounded contrasts from existing Consensus research threads and inspected through the PDF-backed full-text reader.
+
+- **SEC-09 — Hu et al. (2025), direct VAD:** its opening figure makes background-noise-induced reconstruction error visible before the architecture is introduced. The narrative then links RGB-error-guided prediction to dynamic-memory reconstruction, shows memory update matrices, reports score-gap values, and ends with a selected temporal case. This strengthens the general model's *nuisance condition → mechanism → quantitative evidence → temporal example* pathway.
+- **SEC-10 — Li et al. (2025), Phys-AD:** this video-based industrial physical-interaction anomaly dataset is an adjacent contrast, not conventional surveillance VAD. Its strongest narrative pattern is *object → interaction → dynamic failure*, followed by temporal failure taxonomy, acquisition setup, and annotation/evaluation workflow. It demonstrates how process-video papers can make the physical task itself visible before introducing evaluation machinery.
+
+These cases add two useful reader journeys without changing the ten-paper core. They do not establish that the entire VAD field follows the same visual grammar.
