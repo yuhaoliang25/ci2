@@ -9,10 +9,11 @@
 Research how strong video anomaly detection papers use figures and paper-level visual narrative, then translate evidence into reusable guidance for academic writing.
 
 Read first:
-1. [PROJECT_CHARTER.md](PROJECT_CHARTER.md) — purpose, user intent, scope, constraints, success criteria.
-2. [REQUIREMENT_LEDGER.md](REQUIREMENT_LEDGER.md) — requirement coverage and acceptance.
-3. [INTEGRATION_PLAN.md](INTEGRATION_PLAN.md) — work-package dependencies and synthesis strategy.
-4. The relevant worker's own `PLAN.md` and `HANDOFF.md` before executing that worker.
+1. [FINAL_RESEARCH_SYNTHESIS.md](FINAL_RESEARCH_SYNTHESIS.md) — user-facing research findings and practical figure-planning workflow.
+2. [PROJECT_CHARTER.md](PROJECT_CHARTER.md) — purpose, user intent, scope, constraints, success criteria.
+3. [REQUIREMENT_LEDGER.md](REQUIREMENT_LEDGER.md) — requirement coverage and acceptance.
+4. [INTEGRATION_PLAN.md](INTEGRATION_PLAN.md) — work-package dependencies and synthesis strategy.
+5. The relevant worker's own `PLAN.md` and `HANDOFF.md` before executing that worker.
 
 ## 2. Current facts, decisions, and unknowns
 
@@ -32,6 +33,7 @@ Read first:
 - WP-003 analyzed ten core and two supplementary cases through the PDF-backed Undermind full-text reader; figure/page locators, captions, body context, and limitations are recorded.
 - WP-003 created a descriptive visual-quality band assessment for inspected main-paper figures/tables and paper-level sequences. No figure was forced into the Exemplary band.
 - WP-004 created a visual narrative model, design principles, planning workflow, review checklist, seven worked examples, and a proposed skill-module outline.
+- WP-005 created FINAL_RESEARCH_SYNTHESIS.md as the project-root user-facing summary of findings, standout examples, workflow, and limitations.
 - WP-005 has opened an integrated audit, recorded findings, and begun correcting stale status/hand-off documents.
 
 ### Bootstrap facts (historical)
@@ -108,4 +110,4 @@ The research and integrated audit are complete enough for user review. The next 
 - 2026-12-30 — WP-003 completed all ten core figure/narrative case notes; WP-004 produced the six synthesis outputs.
 - 2026-12-30 — Integrated audit found stale WP-002/WP-003 handoffs and status headers, an incomplete Consensus thread inventory, and a stale usage snapshot.
 - 2026-12-30 — Refreshed WP-001 inventory; added two CVPR 2025 supplementary contrast cases (SEC-09/SEC-10) as corpus v0.2 without changing the ten-paper core.
-- 2026-12-30 — Added visual-quality band assessment, updated cross-paper synthesis and worked examples, closed all nine integrated-audit remediation items, and updated PR #1 body. PR remains Draft and unmerged pending user review.
+- 2026-12-30 — Added visual-quality band assessment, updated cross-paper synthesis and worked examples, created FINAL_RESEARCH_SYNTHESIS.md, closed all nine integrated-audit remediation items, and updated PR #1 body. PR remains Draft and unmerged pending user review.
