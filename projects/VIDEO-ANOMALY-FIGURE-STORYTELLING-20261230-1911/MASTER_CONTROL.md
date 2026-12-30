@@ -46,7 +46,7 @@ Read first:
 
 | Work package | Purpose | Status | Dependency |
 |---|---|---|---|
-| WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | In progress | None |
+| WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | Accepted (34 unique DOI candidates; limitations recorded) | None |
 | WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | In progress (rubric only; corpus awaits WP-001) | WP-001 initial inventory; rubric may proceed in parallel |
 | WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | Planned | WP-002 |
 | WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Planned | WP-003, with early synthesis notes allowed during analysis |
@@ -81,10 +81,11 @@ Status meanings:
 
 ## 6. Current next action
 
-Continue WP-001 by deduplicating candidate papers across the relevant Undermind workspaces and assessing whether the candidate pool covers the field beyond sewing/process VAD. Finalize the access-gap statement before deciding whether targeted global searches are needed. WP-002 may begin a selection rubric in parallel, but must treat the current candidate pool as provisional.
+Advance WP-002 from rubric design into candidate-matrix construction using WP-001's accepted inventory. Assess whether the 34-DOI candidate pool covers general VAD, industrial VAD, dataset/benchmark work, event-level evaluation, and interpretability. Identify exact missing strata before any targeted global search; keep account allocation balanced.
 
 ## 7. Change log
 
 - 2026-12-30 19:11 +08:00 — Initial project structure and work-package architecture created on the bootstrap branch.
-- 2026-12-30 19:31 +08:00 — Opened draft PR #1; inventoried all connected Undermind/Consensus accounts; inspected relevant workspaces, selected deep-search reports, and existing library material; created WP-001 inventory, candidate, search/usage, and access-gap records. No actual figure analysis or global literature search has yet been performed.
+- 2026-12-30 19:31 +08:00 — Opened draft PR #1; inventoried all connected Undermind/Consensus accounts; inspected relevant workspaces, selected deep-search reports, and existing library material; created WP-001 inventory, candidate, search/usage, and access-gap records. No actual figure analysis or global literature search has yet been performed. WP-001 is accepted with explicit limitations; WP-002 has begun rubric design.
 - 2026-12-30 19:35 +08:00 — Began WP-002 in parallel within its authorized boundary: strengthened its self-contained execution plan, drafted a multi-dimensional selection rubric, and created its handoff. No papers have been selected or corpus frozen.
+- 2026-12-30 19:40 +08:00 — Accepted WP-001 after account/workspace inventory, four existing-library searches, and DOI deduplication of 34 candidate records. No global search or figure inspection was performed; residual limitations are recorded in WP-001 outputs.
