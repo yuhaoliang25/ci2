@@ -1,7 +1,7 @@
 # WP-004 Plan — Synthesis and Academic-Writing Skill Translation
 
 **Role:** Designer  
-**Status:** IN_PROGRESS  
+**Status:** COMPLETE_PENDING_INTEGRATED_AUDIT  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`  
 **Evidence authority:** WP-003 case notes, figure index, cross-paper matrix, evidence limitations; WP-002 corpus v0.1.
 
@@ -77,4 +77,4 @@ The result must be a transferable method for scientific visual communication, no
 
 ## Current execution boundary
 
-WP-003 has completed the ten-paper core case corpus. WP-004 may now synthesize across all ten cases. WP-005 will independently audit the synthesis against the user brief, selection rubric, case notes, and evidence limitations. Any principle that lacks enough evidence must be labeled provisional rather than asserted as universal.
+WP-003 has completed the ten-paper core case corpus. WP-004 has produced all six required synthesis outputs. WP-005 must independently audit the synthesis against the user brief, selection rubric, case notes, and evidence limitations. Any principle that lacks enough evidence must remain labeled provisional or context-specific rather than asserted as universal.
