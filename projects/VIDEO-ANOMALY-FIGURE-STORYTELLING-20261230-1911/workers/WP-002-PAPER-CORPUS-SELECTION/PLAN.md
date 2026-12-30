@@ -21,6 +21,7 @@ Select a defensible, diverse set of strong video anomaly detection papers that c
 - `workers/WP-002-PAPER-CORPUS-SELECTION/PLAN.md`
 - `workers/WP-002-PAPER-CORPUS-SELECTION/HANDOFF.md`
 - `workers/WP-002-PAPER-CORPUS-SELECTION/SELECTION_RUBRIC.md`
+- `workers/WP-002-PAPER-CORPUS-SELECTION/CANDIDATE_MATRIX.md`
 - `workers/WP-002-PAPER-CORPUS-SELECTION/PAPER_CORPUS.md`
 - `workers/WP-002-PAPER-CORPUS-SELECTION/EXCLUSION_LOG.md`
 - `workers/WP-002-PAPER-CORPUS-SELECTION/CORPUS_VERSION.md`
@@ -54,6 +55,7 @@ Assess candidates across multiple dimensions; do not collapse them into one opaq
 ## Required outputs
 
 - `SELECTION_RUBRIC.md`: selection dimensions, evidence standards, and how they are applied.
+- `CANDIDATE_MATRIX.md`: deduplicated candidates, strata, potential figure roles, access, and provisional disposition.
 - `PAPER_CORPUS.md`: selected papers, identifiers, source links, figure access, and inclusion rationale.
 - `EXCLUSION_LOG.md`: notable rejected/deferred candidates and reasons.
 - `CORPUS_VERSION.md`: corpus version, date, frozen source basis, and change policy.
