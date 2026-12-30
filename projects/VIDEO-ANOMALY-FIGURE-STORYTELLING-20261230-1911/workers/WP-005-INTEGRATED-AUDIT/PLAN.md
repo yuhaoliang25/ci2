@@ -1,7 +1,7 @@
 # WP-005 Plan — Integrated Project Audit
 
 **Role:** Executor / independent reviewer  
-**Status:** IN_PROGRESS  
+**Status:** COMPLETE_PENDING_USER_REVIEW  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`, `../USER_BRIEF_SOURCE.md`  
 **Audit principle:** Audit substance and evidence, not file existence or formatting alone.
 
@@ -109,4 +109,4 @@ user intent → account/library reuse → paper selection → actual figure anal
 
 ## Current execution boundary
 
-WP-001 and WP-002 are accepted; WP-003 and WP-004 are complete pending this audit. The initial audit has found status drift, an incomplete Consensus thread inventory, stale usage data, and missing consistent visual-quality bands. Bounded remediation is underway. Re-read affected source files after each correction, update Requirement Disposition and Remediation Log, and do not mark the project complete until the final integrated consistency check passes.
+WP-001 and WP-002 are accepted; WP-003 and WP-004 are complete pending this audit. The audit found status drift, an incomplete Consensus thread inventory, stale usage data, and missing consistent visual-quality bands. All nine remediation items have been corrected and verified. The Requirement Disposition and Remediation Log are closed. The research/audit result is ready for user review; keep PR #1 Draft and unmerged until the user completion gate is satisfied.
