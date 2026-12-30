@@ -133,3 +133,41 @@ Case note: `cases/CORE-05-GEORGESCU20.md`.
 | Appendix Fig. 11 | 15 | Ground-truth/reconstructed flow and future-frame comparisons |
 
 Case note: `cases/CORE-06-LIU21C.md`.
+
+
+## CORE-07 — Ramachandra & Jones (2020), *Street Scene*
+
+| ID | PDF page | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 2 | Single-camera street-scene grounding image |
+| Table 1 | 3 | Dataset scale/annotation comparison |
+| Table 2 | 4 | 17 anomaly classes and counts |
+| Fig. 2 | 5 | Spatio-temporal patch representation |
+| Fig. 3 | 6 | Foreground-mask feature construction |
+| Fig. 4 | 7 | Track-/region-based ROC curves |
+| Fig. 5 | 7 | Traditional frame-/pixel-level ROC curves |
+| Fig. 6 | 8 | Correct motorcycle detection example |
+| Fig. 7 | 8 | Jaywalker detection and false positive under different criteria |
+| Fig. 8 | 8 | Frame-level false-positive/missed-localization counterexample |
+| Supplement Figs. 9–17 | 10–11 | Additional detections and false-positive examples |
+| Supplement Table 3 | 12 | Ped1/Ped2 baseline results |
+| Supplement Tables 4–5 | 12–13 | Per-video anomaly inventory |
+
+Case note: `cases/CORE-07-STREET-SCENE.md`.
+
+## CORE-08 — Liu et al. (2024), *IPAD*
+
+| ID | PDF page | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 1 | Surveillance vs industrial VAD motivation |
+| Fig. 2 | 2 | Industrial devices and normal/abnormal examples |
+| Table 1 | 3 | Dataset comparison and periodic-information coverage |
+| Fig. 3 | 4 | Synthetic/real scenario train-test distribution |
+| Fig. 4 | 5 | Periodicity-aware reconstruction and synthetic-to-real framework |
+| Fig. 5 | 5 | Sliding-window cycle-position consistency schematic |
+| Table 2 | 6 | Scenario-level AUC comparison |
+| Table 3 | 7 | Synthetic-to-real transfer and PEFT comparison |
+| Fig. 6 | 8 | Anomaly scores under abnormal and normal appearance variations |
+| Table 4 | 8 | Periodic component, memory, and sliding-window ablation |
+
+Case note: `cases/CORE-08-IPAD.md`.
