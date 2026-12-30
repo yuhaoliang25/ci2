@@ -2,7 +2,7 @@
 
 **Project:** VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911  
 **Source workspace:** [Undermind — Industrial Video Anomaly Detection](https://app.undermind.ai/projects/5613cb92-d47d-4756-b571-a90a56ae44c7)  
-**Inventory status:** Candidate discovery only; no paper has yet been selected for deep figure analysis.  
+**Inventory status:** Candidate-discovery ledger. The original 34-DOI pool was used by WP-002 to select corpus v0.1; additional leads from five existing Consensus threads are appended below and are not yet a fully deduplicated expansion of that original count.  
 **Important boundary:** “Full text ✓” means Undermind reports that full text is available. It does not mean the actual figures, captions, or body-text figure references have been inspected.
 
 ## 1. Candidate groups
@@ -115,3 +115,24 @@ The library search also surfaced several lower-confidence, weakly indexed, or me
 | Liu et al. (2025), *Rethinking Metrics and Benchmarks of Video Anomaly Detection* | Zi-Hao Liu et al.; arXiv 2025 | [10.48550/arXiv.2505.19022](https://doi.org/10.48550/arXiv.2505.19022) | Yes | Benchmark/metric critique; potential strong example for evaluation plots, annotation design, and methodological argument |
 
 These entries overlap with the survey/interpretability group where appropriate; DOI is the deduplication key. They remain candidates, not selected exemplars.
+
+
+### H. Additional VAD leads from five existing Consensus research threads
+
+These are existing research-thread references, not results of new searches launched for this project. The five threads are sewing/process-focused and do not directly study figure storytelling. Their VAD citations are useful as supplementary candidate leads only. The original “34 unique DOI entries” count above describes the pre-Consensus-thread inventory; do not treat it as the merged count below without a new DOI deduplication pass.
+
+| Candidate | Bibliographic identity / DOI | Source and access state | Relevance / disposition |
+|---|---|---|---|
+| Li et al. (2025), *Towards Visual Discrimination and Reasoning of Real-World Physical Dynamics: Physics-Grounded Anomaly Detection* | CVPR 2025; DOI 10.1109/CVPR52734.2025.02831 | Consensus thread Dpsg2; Undermind key Li25d; PDF full text available | Video-based industrial physical-interaction anomaly detection. Useful adjacent contrast for object–interaction–failure framing, dataset construction, and explanation evaluation; not silently counted as conventional surveillance VAD. Selected for focused secondary figure analysis. |
+| Hu et al. (2025), *Noise-Resistant Video Anomaly Detection via RGB Error-Guided Multiscale Predictive Coding and Dynamic Memory* | CVPR 2025; DOI 10.1109/CVPR52734.2025.01780 | Consensus threads Dpsg2 / 0UB; Undermind key Hu25; PDF full text available | Direct VAD; recent noise-robust prediction/reconstruction and dynamic-memory method. Selected for focused secondary figure analysis. |
+| Li et al. (2026), *Mamba-Guided Diffusion for Prediction-Based Industrial Video Anomaly Detection* | ICAC 2026; DOI 10.1109/ICAC70325.2026.11712289 | Consensus thread Dpsg2; Undermind key Li26; full text unavailable | Direct industrial VAD lead; defer until figure/PDF access is available. |
+| Shen et al. (2026), *SETJiP: Spatial and Extra Temporal Jigsaw Puzzles for Video Anomaly Detection* | Sensors 2026; DOI 10.3390/s26092889 | Consensus thread Dpsg2; Undermind key She26c; PDF full text available | Direct VAD; possible temporal/spatial proxy-task visual narrative. Not selected for current focused cases. |
+| Shen et al. (2025), *Inter-patch spatio-temporal relation prediction for video anomaly detection* | Signal, Image and Video Processing; DOI 10.1007/s11760-025-04156-x | Consensus thread IEdu; Undermind key She25e; PDF full text available | Direct VAD; possible patch-relation and temporal-dependency diagram. Candidate lead only. |
+| Cao et al., *Context Recovery and Knowledge Retrieval: A Novel Two-Stream Framework for Video Anomaly Detection* | IEEE Transactions on Image Processing; DOI 10.1109/TIP.2024.3372466 | Consensus threads IEdu / 0UB; Undermind key Cao22; full text available | Direct VAD, two-stream context/knowledge framework. Metadata year is inconsistent across records (2022 vs 2024); verify the canonical publication year before formal citation or corpus promotion. |
+| Zhang (2026), *VigilFormer: Deformable Attention for Video Anomaly Detection with Causal Risk Inference* | arXiv 2026; DOI 10.48550/arXiv.2606.14724 | Consensus thread IEdu; Undermind key Zha26ay; full text available | Recent preprint; direct VAD candidate for causal-risk / deformable-attention visual explanation. Keep preprint status explicit. |
+| Zhang & Wang (2026), *HSM-MAE: Hilbert-SSM Memory Autoencoder for Real-Time Video Anomaly Detection* | IET Image Processing; DOI 10.1049/ipr2.70369 | Consensus thread 0UB; Undermind key Zha26ap; full text unavailable | Direct VAD lead; defer pending figure/PDF access. |
+| Gandapur & Verdú (2023), *ConvGRU-CNN: Spatiotemporal Deep Learning for Real-World Anomaly Detection in Video Surveillance System* | International Journal of Interactive Multimedia and Artificial Intelligence; DOI 10.9781/ijimai.2023.05.006 | Consensus thread 0UB; Undermind key Gan23c; full text unavailable | Direct VAD lead; lower-priority until access and figure quality can be assessed. |
+| Zhou et al. (2025), *Video Anomaly Detection with Motion and Appearance Guided Patch Diffusion Model* | AAAI 2025; DOI 10.1609/aaai.v39i10.33169 | Consensus threads IEdu / 0UB; Consensus citation record; not resolved by Undermind metadata lookup | Direct VAD candidate lead; bibliographic/figure access needs independent verification before promotion. |
+| Lim & Hur (2026), *CoReVAD: A Contextual Reasoning Framework for Training-Free Video Anomaly Detection* | LNCS 2026; DOI 10.1007/978-3-032-31404-8_28 | Consensus thread 9sZM; Consensus citation record; not resolved by Undermind metadata lookup | Direct VAD candidate lead; bibliographic/figure access needs independent verification before promotion. |
+
+**Selection note:** Hu25 and Li25d were chosen for bounded secondary analysis because they are peer-reviewed CVPR 2025 papers with accessible PDF-backed full text and offer complementary visual-storytelling roles. The other leads remain candidates, not evidence-backed figure exemplars. Do not reopen the ten-paper core solely because these newer leads exist.
