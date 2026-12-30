@@ -1,7 +1,7 @@
 # Candidate Matrix — Provisional VAD Figure-Storytelling Corpus
 
-**Status:** PROVISIONAL; no corpus is frozen.  
-**Input:** WP-001 `PAPER_CANDIDATES.md` (34 unique DOI entries).  
+**Status:** Finalized for the ten-paper core in corpus v0.1; corpus v0.2 adds two supplementary contrast cases.  
+**Input:** WP-001 `PAPER_CANDIDATES.md` (original 34-DOI pool plus later Consensus-thread leads; see the v0.2 addendum).  
 **Rule:** Potential figure roles below are hypotheses inferred from task/method metadata. They are not judgments of actual figure quality.
 
 ## 1. General / surveillance video anomaly detection
@@ -75,15 +75,13 @@
 4. No candidate has actual figure access confirmed by this project yet.
 5. Potential figure roles are inferred from paper tasks/methods, not from inspected figures. Do not convert these hypotheses into final visual-quality claims.
 
-## 6. Next matrix pass
+## 6. Corpus v0.2 update and remaining candidate leads
 
-For each candidate retained after bibliographic verification, WP-002 must add:
-- exact venue and publication status;
-- DOI/title duplicate check;
-- actual PDF retrieval/access status;
-- figure-page and caption availability;
-- candidate figure roles confirmed by a first paper scan;
-- provisional core / contrast / deferred / excluded disposition;
-- explicit reason for selection or exclusion.
+The original ten-paper core set was selected and frozen as v0.1, then inspected by WP-003. The integrated audit found additional VAD leads in five existing Consensus threads. Two were selected for bounded secondary figure analysis in v0.2:
 
-The final core set should be chosen only after this pass and should remain a manageable set for detailed contextual figure analysis in WP-003.
+| Candidate | Classification | Verified source/access | Disposition |
+|---|---|---|---|
+| Hu et al. (2025), *Noise-Resistant Video Anomaly Detection via RGB Error-Guided Multiscale Predictive Coding and Dynamic Memory* | Direct VAD; CVPR 2025 | DOI 10.1109/CVPR52734.2025.01780; Undermind PDF full text available | SEC-09; focused figure/narrative case completed |
+| Li et al. (2025), *Towards Visual Discrimination and Reasoning of Real-World Physical Dynamics: Physics-Grounded Anomaly Detection* | Video-based industrial physical-interaction anomaly detection; CVPR 2025 | DOI 10.1109/CVPR52734.2025.02831; Undermind PDF full text available | SEC-10; adjacent contrast case completed; not counted as conventional surveillance VAD |
+
+Other Consensus-thread leads remain deferred until they fill a specific visual-storytelling gap and their identity/access are verified. The candidate inventory is not a systematic, coverage-complete census. Do not reopen the core set solely because additional papers are newer or available.
