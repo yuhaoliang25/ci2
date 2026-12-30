@@ -10,9 +10,9 @@
 
 | Alias | Usage used | Remaining? | Current action |
 |---|---:|---|---|
-| C-1 — Primary | 55% | Yes | Existing sewing-process thread inspected; avoid making this the default for new searches |
-| C-2 — Consensus account B | 5% | Yes | Preferred for the next justified search allocation |
-| C-3 — Consensus account C | 0% | Yes | Preferred for the next justified search allocation |
+| C-1 — Primary | 83% | Yes | Avoid by default; preserve remaining usage for exceptional need |
+| C-2 — Consensus account B | 31% | Yes | Preferred for the next justified search allocation |
+| C-3 — Consensus account C | 22% | Yes | Preferred for the next justified search allocation |
 
 All three Consensus accounts have an empty root library and no extraction tables. C-1 has one unrelated-to-figure-storytelling sewing-process research thread. C-2 and C-3 have no threads.
 
@@ -76,11 +76,13 @@ These are sewing-specific prior-art searches. Do not let their scope redefine th
 
 | Account | Existing research | Date | Disposition |
 |---|---|---|---|
-| C-1 | Completed research thread: *Visual Detection of Abnormal Material Feed in Active Sewing: A Literature Reconstruction* | 2026-12-28 | Inspected; adjacent to ViTEo, not a figure/storytelling corpus |
-| C-2 | No threads | — | No existing thread material |
-| C-3 | No threads | — | No existing thread material |
+| C-1 — Primary | *Focused scholarly search to test whether a proposed passive RGB video anomaly-detection method for sewing is already covered by prior art on contextual null / omission modeling* | 2026-12-30 | Opened; sewing-specific method prior-art review, not a figure-storytelling study. |
+| C-1 — Primary | *Visual Detection of Abnormal Material Feed in Active Sewing: A Literature Reconstruction* | 2026-12-28 | Opened; adjacent to ViTEo, not a figure/storytelling corpus. |
+| C-2 — Consensus account B | *Continue an existing, already extensive research project on passive RGB video anomaly detection for sewing execution* | 2026-12-30 | Opened; falsification-oriented sewing VAD review, includes recent VAD candidate leads. |
+| C-2 — Consensus account B | *Focused literature review for a new conceptual iteration of a passive RGB video anomaly detection problem: sewing-execution same-site recurrence* | 2026-12-30 | Opened; sewing-specific temporal VAD and patch/memory prior art. |
+| C-3 — Consensus account C | *Sewing-Execution VAD: Evidence Coverage and Residual Gaps* | 2026-12-30 | Opened; sewing-execution VAD coverage and residual analysis. |
 
-The C-1 thread contains a source-backed reconstruction of sewing-process literature and is useful only as a contextual source lead. It does not answer how strong VAD papers use figures or construct visual narrative.
+All five existing threads are scoped to sewing/process anomaly research. None directly studies how strong VAD papers construct figures or paper-level visual narratives. They do provide a supplementary pool of VAD candidate leads; these are recorded in PAPER_CANDIDATES.md. All three root libraries remain empty (zero saved papers), and no extraction tables exist.
 
 ## 4. New-search record
 
