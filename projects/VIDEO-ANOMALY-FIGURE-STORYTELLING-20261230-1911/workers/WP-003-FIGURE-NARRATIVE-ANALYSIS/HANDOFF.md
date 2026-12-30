@@ -1,6 +1,6 @@
 # WP-003 Handoff
 
-**Status:** COMPLETE_PENDING_INTEGRATED_AUDIT — ten core cases plus two supplementary contrast cases.  
+**Status:** COMPLETE_PENDING_USER_REVIEW — ten core cases plus two supplementary contrast cases; WP-005 audit verified.  
 **Last updated:** 2026-12-30 22:15 +08:00  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
@@ -53,7 +53,7 @@ Supplementary materials were summarized by visual family/role where extensive; t
 
 ## Next authorized action
 
-WP-004 has incorporated SEC-09 and SEC-10 as bounded supporting/counterexample cases and added two worked examples, without treating SEC-10 as conventional VAD. WP-005 is now verifying the descriptive visual-quality bands and their page-linked rationales, then will complete the cross-document consistency audit. The assessment is a diagnostic, not a universal ranking.
+WP-004 has incorporated SEC-09 and SEC-10 as bounded supporting/counterexample cases and added two worked examples, without treating SEC-10 as conventional VAD. WP-005 has verified the descriptive visual-quality bands and completed the cross-document consistency audit. No further WP-003 work is required for the current user-review gate; reopen only for a specific evidence defect or user-directed scope change. The assessment is a diagnostic, not a universal ranking.
 
 ## Evidence discipline
 
