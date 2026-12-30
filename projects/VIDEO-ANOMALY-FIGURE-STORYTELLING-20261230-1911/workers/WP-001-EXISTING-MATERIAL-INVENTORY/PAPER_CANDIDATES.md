@@ -72,3 +72,24 @@ Candidates were surfaced by the Undermind workspace `5613cb92-d47d-4756-b571-a90
 - `04-methods-and-evaluation/Latent-state-conditioned visual anomaly detection`
 
 The same cite keys recur in multiple searches within this workspace; use the cite key together with this workspace ID, not as a global identifier. Cross-workspace duplicates must be reconciled by DOI/title in WP-002.
+
+
+### E. Additional VAD candidates found by searching the existing workspace library
+
+The following were surfaced by two semantic searches of the already-existing Undermind workspace library (`search_type=library`). These were not global literature searches and did not create new deep searches.
+
+| Candidate | Bibliographic identity | DOI / stable source | Full text | Why retain as candidate |
+|---|---|---|---|---|
+| Hasan et al. (2016), *Learning Temporal Regularity in Video Sequences* | Mahmudul Hasan et al.; CVPR 2016 | [10.1109/CVPR.2016.86](https://doi.org/10.1109/CVPR.2016.86) | Yes | Foundational temporal-regularity VAD; useful for early problem/method framing and temporal representation |
+| Sultani et al. (2018), *Real-World Anomaly Detection in Surveillance Videos* | Waqas Sultani, Chen Chen, M. Shah; CVPR 2018 | [10.48550/arXiv.1801.04264](https://doi.org/10.48550/arXiv.1801.04264) | Yes | Influential weakly supervised large-scale VAD; useful for dataset, MIL formulation, and result storytelling |
+| Ramachandra & Jones (2019/2020), *Street Scene: A New Dataset and Evaluation Protocol for Video Anomaly Detection* | B. Ramachandra, Michael J. Jones; WACV 2020 | [10.1109/WACV45572.2020.9093457](https://doi.org/10.1109/WACV45572.2020.9093457) | Yes | Dataset and evaluation-protocol paper; strong candidate for visualizing dataset coverage, annotations, and evaluation design |
+| Nguyen & Meunier (2019), *Anomaly Detection in Video Sequence With Appearance-Motion Correspondence* | Trong-Nguyen Nguyen, J. Meunier; ICCV 2019 | [10.1109/ICCV.2019.00136](https://doi.org/10.1109/ICCV.2019.00136) | Yes | Appearance-motion correspondence; useful method-diagram and qualitative-comparison candidate |
+| Cai et al. (2021), *Appearance-Motion Memory Consistency Network for Video Anomaly Detection* | Rui-Chu Cai et al.; AAAI 2021 | [10.1609/aaai.v35i2.16177](https://doi.org/10.1609/aaai.v35i2.16177) | Yes | Appearance/motion dual memory and consistency; potential multi-branch visual explanation |
+| Liu et al. (2021), *A Hybrid Video Anomaly Detection Framework via Memory-Augmented Flow Reconstruction and Flow-Guided Frame Prediction* | Zhian Liu et al.; ICCV 2021 | [10.1109/ICCV48922.2021.01333](https://doi.org/10.1109/ICCV48922.2021.01333) | Yes | Hybrid flow reconstruction and frame prediction; likely useful for complex architecture and ablation visualizations |
+| Cho et al. (2020), *Unsupervised Video Anomaly Detection via Normalizing Flows with Implicit Latent Features* | Myeongah Cho et al.; Pattern Recognition | [10.1016/j.patcog.2022.108703](https://doi.org/10.1016/j.patcog.2022.108703) | Yes | Normalizing-flow approach; adds a distinct probabilistic modeling family |
+| Doshi & Yılmaz (2023), *Towards Interpretable Video Anomaly Detection* | Keval Doshi, Yasin Yılmaz; WACV 2023 | [10.1109/WACV56688.2023.00268](https://doi.org/10.1109/WACV56688.2023.00268) | No | Explicit interpretability direction; especially relevant to explanatory visual communication, but full text currently unavailable |
+| Doshi & Yılmaz (2022), *Rethinking Video Anomaly Detection — A Continual Learning Approach* | Keval Doshi, Yasin Yılmaz; WACV 2022 | [10.1109/WACV51458.2022.00309](https://doi.org/10.1109/WACV51458.2022.00309) | No | Continual-learning perspective; possible contrasting narrative of evolving normality |
+| Cheng et al. (2015), *Video Anomaly Detection and Localization Using Hierarchical Feature Representation and Gaussian Process Regression* | Kai-wen Cheng, Yie-Tarng Chen, Wen-Hsien Fang; CVPR 2015 | [10.1109/CVPR.2015.7298909](https://doi.org/10.1109/CVPR.2015.7298909) | No | Early localization-oriented VAD; useful historical contrast if figure access can be obtained |
+| Luo et al. (2021), *Future Frame Prediction Network for Video Anomaly Detection* | Wei-Xin Luo et al.; IEEE TPAMI 2021 | [10.1109/TPAMI.2021.3129349](https://doi.org/10.1109/TPAMI.2021.3129349) | No | Journal extension of prediction-based VAD; potential method/evaluation figures, pending full text |
+| Liu et al. (2024), *AMP-Net: Appearance-Motion Prototype Network Assisted Automatic Video Anomaly Detection System* | Y. Liu et al.; IEEE TII 2024 | [10.1109/TII.2023.3298476](https://doi.org/10.1109/TII.2023.3298476) | No | Industrial VAD and appearance-motion prototypes; useful industrial method candidate, pending full text |
+
