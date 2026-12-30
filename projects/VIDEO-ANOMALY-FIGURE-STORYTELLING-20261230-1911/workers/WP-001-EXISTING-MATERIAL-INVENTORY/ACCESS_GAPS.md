@@ -16,37 +16,37 @@
 
 ### G-01 — No figure-storytelling analysis
 
-<badge>Closed for selected corpus</badge>
+**Status: Closed for selected corpus.**
 
 The original Undermind deep-search reports and Consensus threads did not directly analyze figure storytelling. WP-003 subsequently inspected the figures, captions, and body context for ten core papers and two supplementary contrast cases, and WP-004 synthesized the results. This gap is closed for the selected corpus, not for every VAD paper.
 
 ### G-02 — Actual figures have not been inspected
 
-<badge>Closed for selected corpus</badge>
+**Status: Closed for selected corpus.**
 
 Actual figures, captions, and relevant body context were inspected through the PDF-backed Undermind full-text reader for the ten core cases and SEC-09/SEC-10. The inspection route is tool-mediated PDF region analysis; raw PDFs and screenshot crops were not archived in GitHub. No claim of local PDF download should be made.
 
 ### G-03 — Candidate pool is biased toward ViTEo/sewing questions
 
-<badge>Partially closed</badge>
+**Status: Partially closed.**
 
 WP-001 used existing-library searches to broaden beyond sewing/process research. WP-002 selected ten core papers spanning general VAD, datasets/evaluation, industrial VAD, and multiple method families, then added two recent contrast cases from existing Consensus threads. The core remains surveillance-heavy; dedicated interpretability VAD and wider industrial manufacturing cases remain thin.
 
 ### G-04 — Search coverage of figure-specific questions is unknown
 
-<badge>Partially closed; residual remains</badge>
+**Status: Partially closed; residual remains.**
 
 The current project now has twelve contextual figure case studies and descriptive visual-quality bands. However, no dedicated global search was launched specifically to find the most visually exemplary VAD papers. The current corpus is adequate for a first practical synthesis, but it is not a field-wide visual-exemplar census. This residual does not block the current handoff; revisit only if the user wants a broader or more exhaustive survey.
 
 ### G-05 — Full-text and figure access are not equivalent
 
-<badge>Closed for selected corpus; open for deferred candidates</badge>
+**Status: Closed for selected corpus; open for deferred candidates.**
 
 All ten core papers and SEC-09/SEC-10 have PDF-backed figure/page-region analysis and relevant caption/body context. Extensive supplements were summarized by family where appropriate. Other candidates remain subject to separate access checks; an Undermind full-text flag alone is not figure inspection.
 
 ### G-06 — Bibliographic and quality signals require verification
 
-<badge>Closed for selected cases; residual metadata leads remain</badge>
+**Status: Closed for selected cases; residual metadata leads remain.**
 
 The selected core and supplementary cases have verified DOI/venue identities. Preprints and adjacent-task candidates remain clearly labeled in the corpus. One deferred Consensus lead (Cao et al., Context Recovery and Knowledge Retrieval) has conflicting year metadata (2022 vs 2024) and must be resolved before formal promotion. Citation counts and venue remain contextual signals, not figure-quality scores.
 
