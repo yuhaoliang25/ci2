@@ -2,7 +2,7 @@
 
 **WP:** WP-004  
 **Status:** Draft v0.1  
-**Purpose:** Demonstrate how to turn a scientific claim into a figure brief and a paper-level visual sequence. These are original design plans inspired by the lessons of the ten case studies; they do not reproduce copyrighted figure assets.
+**Purpose:** Demonstrate how to turn a scientific claim into a figure brief and a paper-level visual sequence. These are original design plans inspired by the lessons of the ten core cases and two supplementary contrast cases; they do not reproduce copyrighted figure assets.
 
 ## Example 1 — Future-frame prediction: make the prediction error inspectable
 
@@ -259,3 +259,91 @@ MULDE Fig. 2 gives a useful mathematical intuition and Algorithm 1 clarifies tra
 4. The strongest visual narrative often uses multiple complementary figures rather than one overloaded composite.
 5. A counterexample or failure panel can be more informative than another selected success example.
 6. Every axis, color, threshold, and evaluation unit must have a precise meaning.
+
+
+---
+
+## Example 6 — Noise-robust VAD: visualize the nuisance before the proposed mechanism
+
+**Case inspiration:** Hu et al. (2025), *Noise-Resistant Video Anomaly Detection*, CVPR 2025, SEC-09 Figs. 1–3.
+
+### Scientific claim
+
+Background noise can create large reconstruction errors in normal regions, making anomaly scoring unreliable. A proposed method should reduce normal-background error while preserving useful error around anomalous regions.
+
+### Reader question
+
+What exactly goes wrong in a normal scene, and how do the proposed prediction and reconstruction stages address it?
+
+### Proposed composition
+
+A three-part figure sequence:
+
+1. **Problem panel:** for one normal clip, align the same ground-truth frame with error maps from baseline methods and the proposed method. Highlight normal background regions where false error is produced.
+2. **Mechanism panel:** show RGB-error generation, multiscale prediction, and the subsequent dynamic-memory reconstruction path. Draw the actual dependency between stages.
+3. **Mechanism-detail inset:** show a small similarity/aggregation/update matrix example for memory selection, with a clear note that it is illustrative.
+
+Follow this with a separate aggregate comparison table or plot, then a selected temporal score trace with ground-truth intervals.
+
+### Visual encoding
+
+- Use the same frame and crop across method comparisons.
+- Keep error-map scales identical when the comparison depends on magnitude.
+- Distinguish normal nuisance regions from anomalous regions using labels and more than color alone.
+- Do not compare raw error totals across different datasets/scenes unless they are normalized and the normalization is defined.
+- State whether a bar represents score gap, AUC, or another quantity.
+
+### What this design improves
+
+Hu25 Fig. 1 is a strong motivation because it shows the failure mode rather than beginning with a network diagram. Its cross-dataset columns also demonstrate a risk: raw sum-squared error totals from different scenes are not directly comparable. Fig. 2 then makes the two-stage dependency visible, while Fig. 3 shows intermediate memory weights.
+
+### Required evidence
+
+- Same-scene ground-truth frames and aligned baseline/proposed error maps.
+- A defined error-map quantity and shared scale.
+- Exact data dependency between prediction and reconstruction stages.
+- Aggregate metrics with dataset/split and uncertainty where available.
+- Temporal score traces labeled as selected examples when applicable.
+
+---
+
+## Example 7 — Physical-interaction video: show object, action, outcome, and failure duration
+
+**Case inspiration:** Li et al. (2025), *Physics-Grounded Anomaly Detection (Phys-AD)*, CVPR 2025, SEC-10 Figs. 1 and 4. This is an adjacent video-based industrial anomaly-detection case, not conventional surveillance VAD.
+
+### Scientific claim
+
+For process videos in which anomaly status depends on physical interaction, the reader must understand the object, the applied action, and the resulting behavior. Some failures persist; others emerge only intermittently.
+
+### Reader question
+
+What physical response is expected from the object, and what changes under the abnormal condition?
+
+### Proposed composition
+
+A two-stage visual sequence:
+
+1. **Object–interaction–outcome panel:** one row per object class; columns show the object, the applied interaction, and a short temporal strip of the resulting normal/abnormal behavior.
+2. **Failure-duration panel:** align normal and abnormal temporal strips and label persistent versus intermittent failure. If a failure begins after initially normal operation, mark the onset explicitly.
+
+A separate data-collection schematic may follow if camera, robot, lighting, or motor setup affects interpretation. Keep annotation/evaluation workflow diagrams separate from performance results.
+
+### Visual encoding
+
+- Keep object identity, interaction direction, and temporal order explicit.
+- Use a common time axis or consistent frame spacing across normal and abnormal sequences.
+- Distinguish persistent and intermittent labels with both text and visual duration cues.
+- Ensure caption labels match panel labels exactly.
+- Label conceptual reasoning diagrams as task framing, not as evidence that the evaluated model performs human-like physical reasoning.
+
+### What this design improves
+
+Phys-AD Fig. 1 makes object → interaction → failure immediately legible, and Fig. 4 shows why failure duration matters. However, Fig. 4's caption conflicts with its panel labels. A figure audit should catch this before publication.
+
+### Required evidence
+
+- A defined interaction protocol.
+- Normal and abnormal video sequences with temporal context.
+- A precise failure taxonomy and onset/duration annotations.
+- Dataset/category context and quantitative results kept separate from conceptual examples.
+- Caption and panel labels checked for semantic consistency.
