@@ -1,7 +1,7 @@
 # WP-003 Plan — Figure and Visual-Narrative Case Analysis
 
 **Role:** Executor (the package is now being executed against corpus v0.1)  
-**Status:** IN_PROGRESS  
+**Status:** COMPLETE_PENDING_INTEGRATED_AUDIT  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`  
 **Corpus authority:** `../WP-002-PAPER-CORPUS-SELECTION/PAPER_CORPUS.md` and `CORPUS_VERSION.md` (v0.1)
 
@@ -85,4 +85,4 @@ Each figure record must include:
 
 ## Current execution boundary
 
-Corpus v0.1 is frozen for initial analysis. The first batch should start with CORE-01 to CORE-03 and establish the case-note format before expanding to the remaining papers. If a PDF or its figures are unusable, record the issue immediately and request a bounded corpus revision rather than silently substituting another paper.
+All ten core papers in corpus v0.1 have been inspected through the PDF-backed full-text reader and have durable case notes. Figure index, cross-paper matrix, and evidence limitations cover the ten-paper set. Supplementary materials were summarized by role where extensive. WP-003 is complete pending the WP-005 integrated audit. If the audit identifies an unsupported claim, missing locator, or major coverage gap, reopen only the affected case or corpus component.
