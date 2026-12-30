@@ -3,7 +3,7 @@
 **Role:** Executor (the package is now being executed against corpus v0.1)  
 **Status:** COMPLETE_PENDING_INTEGRATED_AUDIT  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`  
-**Corpus authority:** `../WP-002-PAPER-CORPUS-SELECTION/PAPER_CORPUS.md` and `CORPUS_VERSION.md` (v0.1)
+**Corpus authority:** `../WP-002-PAPER-CORPUS-SELECTION/PAPER_CORPUS.md` and `CORPUS_VERSION.md` (v0.2; core v0.1 retained)
 
 ## Objective
 
@@ -31,6 +31,8 @@ Analyze actual figures in selected video anomaly detection papers, in context, t
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-08-IPAD.md`
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-09-INFP.md`
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-10-MULDE.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/SEC-09-HU25.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/SEC-10-PHYSAD25.md`
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/FIGURE_INDEX.md`
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/CROSS_PAPER_MATRIX.md`
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/EVIDENCE_LIMITATIONS.md`
@@ -39,8 +41,8 @@ Analyze actual figures in selected video anomaly detection papers, in context, t
 
 ## Per-paper procedure
 
-1. Request fresh Undermind PDF download links for no more than five papers per call. Signed URLs are short-lived; do not store them in GitHub or reuse expired links.
-2. Download and open the actual PDF. Record successful retrieval, file identity, page count, and any access/format problems.
+1. Use the Undermind PDF-backed full-text reader for selected references; request focused figure/page-region analysis and retain the returned page and region locators. Use raw PDF download only when it materially improves inspection or is required to resolve a figure-resolution problem; signed URLs are short-lived and must not be stored in GitHub.
+2. Record the actual inspection route precisely: PDF-backed reader region inspection, raw PDF opened locally, or caption/text-only fallback. Do not claim a local PDF download or screenshot archive unless those artifacts were actually created and persisted.
 3. Read the paper's abstract, introduction, problem formulation, method, experiments, and conclusion sufficiently to reconstruct its argument.
 4. Map the paper's main claims and the reader questions that need answering.
 5. Inspect every figure in the core paper as an actual image/page, not only a text description. If a figure contains multiple panels, inspect all panels at readable resolution.
@@ -85,4 +87,4 @@ Each figure record must include:
 
 ## Current execution boundary
 
-All ten core papers in corpus v0.1 have been inspected through the PDF-backed full-text reader and have durable case notes. Figure index, cross-paper matrix, and evidence limitations cover the ten-paper set. Supplementary materials were summarized by role where extensive. WP-003 is complete pending the WP-005 integrated audit. If the audit identifies an unsupported claim, missing locator, or major coverage gap, reopen only the affected case or corpus component.
+All ten core papers in corpus v0.1 and two selected secondary contrast cases (SEC-09 and SEC-10) have been inspected through the PDF-backed full-text reader and have durable case notes. Figure index, cross-paper matrix, and evidence limitations cover all twelve analyzed cases. Supplementary materials were summarized by role where extensive. Raw PDFs and screenshot crops are not archived in the repository. WP-003 is complete pending the WP-005 integrated audit. If the audit identifies an unsupported claim, missing locator, or major coverage gap, reopen only the affected case or corpus component.
