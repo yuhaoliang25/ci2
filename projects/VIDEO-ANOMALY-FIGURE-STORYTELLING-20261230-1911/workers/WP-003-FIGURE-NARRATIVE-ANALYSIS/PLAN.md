@@ -1,6 +1,6 @@
 # WP-003 Plan — Figure and Visual-Narrative Case Analysis
 
-**Role:** Executor (the package is now being executed against corpus v0.1)  
+**Role:** Executor (corpus v0.2: ten-paper core retained, two supplementary contrast cases added)  
 **Status:** COMPLETE_PENDING_INTEGRATED_AUDIT  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`  
 **Corpus authority:** `../WP-002-PAPER-CORPUS-SELECTION/PAPER_CORPUS.md` and `CORPUS_VERSION.md` (v0.2; core v0.1 retained)
@@ -11,7 +11,7 @@ Analyze actual figures in selected video anomaly detection papers, in context, t
 
 ## Inputs
 
-- Frozen corpus v0.1 from WP-002.
+- Frozen corpus v0.2 from WP-002 (ten core + ten secondary; SEC-09/SEC-10 are the two focused supplementary cases analyzed here).
 - Full-text papers, actual figure pages/images, captions, and relevant body text.
 - Figure-analysis dimensions in `../PROJECT_CHARTER.md`.
 - Selection rationale and limitations in WP-002 `PAPER_CORPUS.md`, `SELECTION_RUBRIC.md`, and `EXCLUSION_LOG.md`.
