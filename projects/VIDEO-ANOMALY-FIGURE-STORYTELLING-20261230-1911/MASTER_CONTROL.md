@@ -48,7 +48,7 @@ Read first:
 |---|---|---|---|
 | WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | Accepted (34 unique DOI candidates; limitations recorded) | None |
 | WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | Accepted (corpus v0.1: 10 core + 8 secondary) | WP-001 |
-| WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | In progress (batch 1 complete; batch 2 next) | WP-002 corpus v0.1 |
+| WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | In progress (6/10 core cases inspected; batch 3 next) | WP-002 corpus v0.1 |
 | WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Planned | WP-003, with early synthesis notes allowed during analysis |
 | WP-005 — Integrated audit and handoff | Check coverage, provenance, balance, consistency, and usability | Planned | WP-001–WP-004 |
 
@@ -81,7 +81,7 @@ Status meanings:
 
 ## 6. Current next action
 
-Execute WP-003 batch 2 (CORE-04 to CORE-06): inspect the full paper figures, captions, and body references; persist each case note immediately. Update the partial figure index, cross-paper matrix, and evidence limitations after each batch. Do not draw final field-wide conclusions until the full core set or a justified representative subset has been analyzed.
+Execute WP-003 batch 3 (CORE-07 and CORE-08): inspect dataset/benchmark and industrial VAD visual narratives, including figures, captions, and body references. Persist case notes immediately and update the index/matrix/limitations. These papers will test whether the earlier surveillance/method-focused patterns transfer to dataset and industrial VAD work.
 
 ## 7. Change log
 
