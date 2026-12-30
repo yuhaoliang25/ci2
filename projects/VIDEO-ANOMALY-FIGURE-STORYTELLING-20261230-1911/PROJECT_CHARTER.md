@@ -1,7 +1,7 @@
 # Project Charter — Video Anomaly Detection Figure Storytelling Research
 
 **Project ID:** VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911  
-**Status:** Exploring / project setup  
+**Status:** Research and synthesis produced; integrated audit and final handoff in progress  
 **Created:** 2026-12-30 19:11 (+08:00)  
 **Repository:** [yuhaoliang25/ci2](https://github.com/yuhaoliang25/ci2)
 
@@ -90,7 +90,9 @@ The project is successful when:
 - **Confirmed:** If new searches are needed, distribute usage across connected accounts in a balanced manner.
 - **Provisional:** The corpus may include both classic and recent papers; final time range and paper count should be evidence-driven.
 - **Provisional:** The output may become a skill module or reference guide, but the exact packaging should follow the findings.
-- **Unknown:** Which existing workspaces / collections already contain relevant papers; whether full texts and figure images are available; the usable quota / state of each connected account.
+- **Resolved for current phase:** Existing Undermind workspaces and five Consensus threads were inventoried; three Consensus account usage states were checked. The root Consensus libraries are empty.
+- **Resolved for selected corpus:** Ten core papers and two supplementary contrast cases have PDF-backed figure inspection and page-region locators; raw PDFs/screenshots are not archived.
+- **Still unknown / bounded:** Whether a broader global search would reveal more visually exemplary VAD papers; whether dedicated interpretability VAD papers can be accessed; whether the current sample generalizes to the whole field.
 - **Do not silently change:** Do not turn this into a method survey or a general graphic-design moodboard. Keep scientific communication and domain-specific evidence central.
 
 ## Collaboration and persistence
