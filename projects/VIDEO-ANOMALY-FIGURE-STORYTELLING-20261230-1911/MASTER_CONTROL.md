@@ -81,7 +81,7 @@ Status meanings:
 
 ## 6. Current next action
 
-Draft WP-004's paper-level visual narrative model, then figure design principles, planning workflow, review checklist, worked examples, and skill-module outline. Link each principle to multiple case notes and preserve counterexamples. WP-005 will audit the integrated synthesis against the ten-paper evidence and user requirements.
+Execute WP-005 integrated audit: verify the root user intent and requirement ledger, inspect all ten case notes and six synthesis outputs, check cross-document consistency and provenance, and remediate any evidence-backed defects. Keep PR #1 draft until the audit is complete.
 
 ## 7. Change log
 
