@@ -1,6 +1,6 @@
 # WP-003 Handoff
 
-**Status:** COMPLETE_PENDING_INTEGRATED_AUDIT  
+**Status:** COMPLETE_PENDING_INTEGRATED_AUDIT (10 core + 2 secondary contrast cases)  
 **Last updated:** 2026-12-30 20:18 +08:00  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
