@@ -90,3 +90,43 @@ The examples help readers understand mechanisms, but broad claims still require 
 - Whether the observed principles generalize beyond these three papers.
 
 These questions remain open until the other seven core cases are inspected.
+
+
+---
+
+## 6. Batch 2 update — CORE-04 to CORE-06
+
+### Added paper-level patterns
+
+| Dimension | CORE-04 Gong et al. (2019) | CORE-05 Georgescu et al. (2021) | CORE-06 Liu et al. (2021) |
+|---|---|---|---|
+| Central mechanism | Memory constrains reconstruction to learned normal patterns | Four object-centric self-supervised proxy tasks share one 3D CNN | Flow reconstruction conditions future-frame prediction |
+| Opening visual | Conceptual normal/abnormal reconstruction contrast (Fig. 1) | Full framework with four tasks and teacher/student components (Fig. 1) | Per-video score comparison motivating the hybrid (Fig. 1) |
+| Main method diagram | Encoder → memory attention/shrinkage → decoder (Fig. 2) | Object crops → shared 3D CNN → four task heads (Fig. 1) | Flow reconstruction → flow-conditioned CVAE prediction (Fig. 2) |
+| Architecture detail | Memory read path and multilevel memory variants | Backbone depth/width configurations | Detailed memory-AE and CVAE in appendix |
+| Qualitative evidence | Memory prototypes, input/reconstruction, error maps | Score traces with object examples and GT intervals | Score traces, prediction error maps, flow maps |
+| Quantitative evidence | Image/video AUC; KDDCUP metrics; memory-size and component ablations | Three-dataset AUC; localization metrics RBDC/TBDC; task ablation | Three-dataset AUC; flow/prediction ablation |
+| Failure / limitation evidence | Table 2 shows Frame-Pred exceeds MemAE on video AUC | Table 3 shows proposed method does not lead on RBDC; supplement shows detector-related false negatives | Figure 7 shows distance-related weakness |
+| Visual narrative style | Mechanism explanation plus reconstruction examples and tables | Multi-task architecture + benchmark/localization/ablation | Coupled pipeline + temporal/spatial examples + failure |
+
+### New cross-paper observations
+
+1. **A central mechanism should be drawn as an explicit data dependency.** Gong Fig. 2 shows memory read between encoder and decoder; Georgescu Fig. 1 shows multiple tasks sharing one backbone; Liu21 Fig. 2 shows reconstructed flow conditioning the CVAE. These diagrams are most useful when they show not only modules but also what information flows between them.
+2. **Conceptual diagrams can oversimplify the actual mechanism.** Gong Fig. 1 assumes one memory item, while the actual method uses a weighted multi-slot read. Liu21 Fig. 2 shows the main flow but leaves score fusion and loss details to equations. Georgescu Fig. 1 shows a five-frame window while the experiments use seven frames. These discrepancies should be caught in a figure audit.
+3. **Architecture variants and empirical ablations should be separate evidence types.** Gong Fig. 3 is a design comparison, while Table 4 tests component contributions. Georgescu Table 1 is a network-configuration diagram, while Table 4 reports task/architecture results. Liu21 Fig. 3 shows memory/skip design alternatives, while Table 2 tests combinations.
+4. **Ablation tables can be comprehensive but confounded.** Georgescu Table 4 varies task count and backbone capacity together; Liu21 Table 2 more directly crosses flow-reconstruction and prediction variants but only on Ped2; Gong Table 4 isolates memory sparsity components but also uses one dataset. The table's apparent completeness is not the same as causal isolation.
+5. **Localization claims need localization-sensitive evidence.** Georgescu Table 3 reports RBDC/TBDC alongside AUC and reveals a mixed result. Gong Fig. 6 is a qualitative error map but no localization metric. Liu21 Fig. 6 shows spatial error maps but no localization metric.
+6. **Failure figures improve the credibility of the story.** Georgescu's supplement includes TP/FP/FN examples, and Liu21 Fig. 7 isolates a distance-related failure. Gong's benchmark table itself provides a quantitative counterexample to blanket superiority over Frame-Pred.
+
+### Updated provisional reusable principles
+
+- Draw the central information dependency, not merely a collection of blocks.
+- Keep conceptual simplification and implementation details aligned; if a schematic is simplified, label it as such.
+- Pair qualitative spatial evidence with a quantitative localization measure when localization is a core claim.
+- Make ablation tables isolate one factor where possible; if factors are coupled, state the confounding.
+- Include failure examples and benchmark counterexamples as part of the narrative, not as an afterthought.
+- Distinguish an architecture diagram from evidence that the architecture works.
+
+### What remains untested
+
+The corpus still lacks CORE-07 to CORE-10. The dataset/benchmark story is currently represented mainly by Sultani and Georgescu; industrial VAD and recent density estimation remain uninspected. No final field-wide claim should be made until those cases are analyzed.
