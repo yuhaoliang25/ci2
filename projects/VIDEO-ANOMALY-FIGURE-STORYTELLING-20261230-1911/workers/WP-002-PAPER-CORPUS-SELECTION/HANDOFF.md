@@ -1,6 +1,6 @@
 # WP-002 Handoff
 
-**Status:** IN_PROGRESS (rubric design only; corpus selection not started)  
+**Status:** ACCEPTED (corpus version 0.1 frozen for WP-003 initial analysis)  
 **Last updated:** 2026-12-30 19:35 +08:00  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
@@ -36,10 +36,13 @@ Final corpus selection depends on WP-001's DOI/title deduplication, candidate co
 - `workers/WP-002-PAPER-CORPUS-SELECTION/PLAN.md`
 - `workers/WP-002-PAPER-CORPUS-SELECTION/SELECTION_RUBRIC.md`
 - `workers/WP-002-PAPER-CORPUS-SELECTION/CANDIDATE_MATRIX.md`
+- `workers/WP-002-PAPER-CORPUS-SELECTION/PAPER_CORPUS.md`
+- `workers/WP-002-PAPER-CORPUS-SELECTION/EXCLUSION_LOG.md`
+- `workers/WP-002-PAPER-CORPUS-SELECTION/CORPUS_VERSION.md`
 
-## Next authorized action
+## Handoff contract to WP-003
 
-Wait for WP-001's candidate deduplication and gap assessment. Then build the candidate matrix and decide which targeted searches, if any, are needed to fill specific coverage gaps before selecting the core and contrast sets.
+WP-003 may begin contextual figure analysis using corpus version 0.1. Request fresh PDF links for the selected papers because signed URLs expire. Start with a small batch and write figure-level evidence immediately. Every claim must be tied to a figure number/page, caption, and relevant body-text location. If a selected PDF or figure is unusable, record the access failure and decide whether to reopen WP-002 for a bounded replacement.
 
 ## Stop / escalation conditions
 
