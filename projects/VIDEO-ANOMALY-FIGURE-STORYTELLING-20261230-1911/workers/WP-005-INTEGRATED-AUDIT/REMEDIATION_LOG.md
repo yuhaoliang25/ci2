@@ -1,6 +1,6 @@
 # Remediation Log — Integrated Audit
 
-**Status:** IN_PROGRESS  
+**Status:** COMPLETE — all remediation items closed; known limitations are documented and do not block user review.  
 **Owner:** WP-005 auditor, coordinating bounded corrections with WP-001–WP-004  
 **Rule:** Every issue is recorded before source files are changed. A correction is complete only after the changed source is re-read and its dependent records are reconciled.
 
@@ -13,9 +13,9 @@
 | F-05 | WP-002 rubric defines descriptive visual-quality bands, but case notes did not apply them consistently. | WP-003 / WP-004 | Added a bounded assessment for inspected main-paper figures/tables and paper-level sequences; updated synthesis with SEC-09/SEC-10. | Re-read VISUAL_QUALITY_ASSESSMENT.md and synthesis additions; bands have figure/page rationale, explicit boundaries, and no forced Exemplary rating. Commits: 19f42da, 28028d3, 4feee86, b622a48, 6ae4fb6, b139f2d. | COMPLETE |
 | F-06 | WP-003 Plan wording said to download/open actual PDFs, but inspection used the PDF-backed reader; no local PDF or screenshot archive exists. | WP-003 | Updated Plan, Handoff, Corpus, and Evidence Limitations to describe the actual PDF-backed reader workflow and no raw-PDF archive. | Re-read WP-003 Plan/Handoff and WP-002 Corpus; all distinguish PDF-backed region inspection from local download/archive. Commits: dfc043b, 48ae0e7, ff6b911, c271b83. | COMPLETE |
 | F-07 | Existing Consensus threads surfaced recent CVPR 2025 VAD/industrial-video anomaly papers absent from the original candidate pool. | WP-001 / WP-002 / WP-003 | Added SEC-09 Hu25 (direct VAD) and SEC-10 Phys-AD (adjacent video-based industrial interaction AD), preserving the ten-paper core. | Re-read both case notes, corpus v0.2, version record, figure index, and cross-paper matrix; identities, full-text status, page locators, and task boundary are recorded. Commits: 000dff0, fc47305, 6e8325b, 46f8e15, 0d7ea5d, d895dd9. | COMPLETE |
-| F-08 | PR body and project root statuses lagged behind later WP-003/WP-004 work. | WP-005 | Updated Charter, Requirement Ledger, Integration Plan, and Master Control. PR body still needs update. | Root files have been reread; update PR body and verify live PR state before closing. Commits: 5c1a1a5, 5a1b627, e1ca3be, f36e6d6. | IN_PROGRESS |
-| F-09 | Final integrated audit has not yet checked all corrected files and evidence links together. | WP-005 | Run final cross-document consistency pass, update Requirement Disposition, and record user-review boundary. | All requirements must be evidence-backed or explicitly bounded; no stale status or unverified path remains. | IN_PROGRESS |
+| F-08 | PR body and project root statuses lagged behind later WP-003/WP-004 work. | WP-005 | Updated Charter, Requirement Ledger, Integration Plan, Master Control, and PR #1 body. | Re-fetched PR #1: Open, Draft, unmerged, base main, intended head branch. Changed-file list contains only project-root and WP-001–WP-005 project files. | COMPLETE |
+| F-09 | Final integrated audit had not yet checked all corrected files and evidence links together. | WP-005 | Completed final cross-document consistency pass and updated Requirement Disposition. | Re-read project authority and affected WP-001–WP-005 handoffs/plans, corpus version, figure index, cross-paper matrix, evidence limitations, visual-quality assessment, audit report, and PR state. No unresolved critical contradiction remains; bounded limitations are explicit. | COMPLETE |
 
 ## Completed corrections
 
-F-01 through F-07 are complete after source rereads and dependent-file reconciliation. F-08 is partially complete: project-root authority and status are current, but the PR body remains to be updated. F-09 is the final verification gate and remains open.
+F-01 through F-09 are complete after source rereads, dependent-file reconciliation, PR-body update, and final branch/PR verification. Remaining caveats are research-scope and inspection-provenance limitations, not unresolved remediation defects.
