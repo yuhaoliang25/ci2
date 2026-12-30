@@ -3,7 +3,7 @@
 **WP:** WP-004  
 **Status:** Proposed outline only; not installed or adopted  
 **Intended future home:** Academic-writing skill collection, subject to later user approval and framework integration.  
-**Evidence base:** Ten VAD case studies and WP-004 synthesis documents.
+**Evidence base:** Ten core VAD case studies, two supplementary contrast cases, and WP-004 synthesis documents.
 
 ## 1. Skill purpose
 
