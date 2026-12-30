@@ -1,6 +1,6 @@
 # Selection Rubric — Video Anomaly Detection Figure-Storytelling Corpus
 
-**Status:** Provisional rubric; may be revised after WP-001 candidate deduplication.  
+**Status:** Accepted rubric v1.0; applied to corpus v0.2 selection and WP-003 descriptive visual-quality bands.  
 **Owner:** WP-002  
 **Purpose:** Select papers for learning from their scientific visual communication, not merely papers that are famous or aesthetically attractive.
 
