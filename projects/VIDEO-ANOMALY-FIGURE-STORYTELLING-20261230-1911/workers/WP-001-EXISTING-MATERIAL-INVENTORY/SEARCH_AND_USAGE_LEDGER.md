@@ -88,7 +88,7 @@ All five existing threads are scoped to sewing/process anomaly research. None di
 
 | Search ID | Account | Date | Query | Gap addressed | Result |
 |---|---|---|---|---|---|
-| — | — | — | No new searches launched | Existing-material inventory is not yet complete enough to define the final search gaps | — |
+| — | — | 2026-12-30 | No new global searches launched | Existing material was sufficient to build the first corpus and inspect selected figures; a broader global search was not justified for this first synthesis | — |
 
 ## 5. Allocation policy for future searches
 
