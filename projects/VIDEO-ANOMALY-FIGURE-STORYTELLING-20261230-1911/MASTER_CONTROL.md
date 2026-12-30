@@ -47,7 +47,7 @@ Read first:
 | Work package | Purpose | Status | Dependency |
 |---|---|---|---|
 | WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | Accepted (34 unique DOI candidates; limitations recorded) | None |
-| WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | In progress (rubric only; corpus awaits WP-001) | WP-001 initial inventory; rubric may proceed in parallel |
+| WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | In progress (rubric and candidate matrix; selection awaits verification) | WP-001 initial inventory; rubric may proceed in parallel |
 | WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | Planned | WP-002 |
 | WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Planned | WP-003, with early synthesis notes allowed during analysis |
 | WP-005 — Integrated audit and handoff | Check coverage, provenance, balance, consistency, and usability | Planned | WP-001–WP-004 |
