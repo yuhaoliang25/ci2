@@ -172,3 +172,75 @@ The corpus still lacks CORE-07 to CORE-10. The dataset/benchmark story is curren
 ### What remains untested
 
 The remaining core papers are INFP (CORE-09) and MULDE (CORE-10). These will test whether the current patterns hold for recent industrial frequency-prioritization and multiscale density-estimation methods. We still need to assess whether the core corpus contains exemplary visual storytelling or mainly functional scientific communication.
+
+
+---
+
+## 8. Batch 4 update — CORE-09 and CORE-10
+
+### Added paper-level patterns
+
+| Dimension | CORE-09 INFP (2025) | CORE-10 MULDE (2024) |
+|---|---|---|
+| Main method idea | Frequency prioritization and trajectory filtering for industrial periodic video | Multiscale log-density estimation using denoising score matching |
+| Opening visual | Industrial vs conventional video characteristics | Training/testing and object-/frame-centric operating modes |
+| Conceptual motivation | High-frequency energy and magnitude-spectrum plots | Toy Gaussian mixture comparing negative log-density with gradient norm |
+| Method overview | Dense frequency/spatiotemporal encoder–decoder | Multiscale noise-conditioned density model + GMM aggregation |
+| Implementation transparency | Equations and architecture; dense signal-processing diagram | Algorithm 1 makes training steps explicit |
+| Quantitative evidence | Scenario-level AUC table and ablation table | Separate object-centric/frame-centric benchmark tables and regularization/architecture ablations |
+| Qualitative evidence | Product error heatmaps and score timeline | One video score timeline, plus supplementary multi-video traces |
+| Robustness / failure | Low-light curves across four scenarios; no explicit failure case | No dedicated failure-case study; text discusses feature separability/noise-scale limitations |
+| Visual risk | Frequency plots lack axes/units; average hides scenario exceptions | Synthetic conceptual plot may overgeneralize; one figure mixes percent label with decimal ticks |
+
+### New cross-paper observations
+
+1. **The best conceptual figures explain why a design choice is needed, not just what the model contains.** INFP Fig. 2 motivates frequency cues; MULDE Fig. 2 motivates log-density over gradient norm. Both are valuable, but both need explicit limits: axes/units for empirical plots and clear labeling of synthetic toy examples.
+2. **Architecture diagrams are not enough to explain signal-processing methods.** INFP Fig. 3 is dense and requires equations to reconstruct tensor flow. MULDE Algorithm 1 complements its architecture by showing the actual training sequence.
+3. **A method can have strong average performance and still lose in meaningful strata.** INFP Table 1 shows category-level exceptions; MULDE Tables 1–3 show metric/dataset-dependent outcomes. Good tables preserve these exceptions rather than hiding them in a mean.
+4. **Qualitative localization should be paired with quantitative localization metrics.** INFP Fig. 5 shows error heatmaps but no localization metric. MULDE's supplementary Table S5 provides RBDC/TBDC, but these metrics are not prominent in the main-paper narrative.
+5. **Robustness figures need condition-generation details and uncertainty.** INFP Fig. 7 compares low-light disturbance levels, but the perturbation protocol is not fully visible in the figure and no confidence intervals are shown.
+6. **A failure-case figure is still rare in this core sample.** INFP does not show explicit failures; MULDE does not conduct a dedicated visual failure study. This is an important gap in the field's visual communication, not just a paper-specific omission.
+7. **Unit/axis consistency is a recurring quality-control issue.** IPAD Fig. 3 and MULDE Fig. 4 both have mismatches between the quantity named and the scale/values shown. These are concrete, teachable scientific-figure errors.
+
+### Updated provisional reusable principles
+
+- Conceptual plots should state whether they are synthetic, illustrative, or measured from real data.
+- Empirical plots must define axes, units, aggregation, and perturbation protocol.
+- A method diagram should be paired with algorithmic or mathematical detail when signal processing is central.
+- Tables should preserve per-dataset/per-scenario exceptions alongside aggregate results.
+- If localization is claimed, include a localization metric in the main narrative rather than leaving it only in supplementary material.
+- Robustness and interpretability claims should be accompanied by failure cases or counterexamples.
+- Treat caption/axis/scale consistency as a correctness criterion, not cosmetic polish.
+
+## 9. Full core-corpus coverage check
+
+| Coverage dimension | Core cases providing evidence | Status |
+|---|---|---|
+| Foundational temporal regularity / prediction | CORE-01, CORE-02 | Covered |
+| Weakly supervised VAD and large-scale surveillance data | CORE-03 | Covered |
+| Memory-augmented reconstruction | CORE-04 | Covered |
+| Self-supervised / multi-task VAD | CORE-05 | Covered |
+| Hybrid motion/appearance-temporal modeling | CORE-06 | Covered |
+| Dataset and evaluation-protocol design | CORE-03, CORE-07 | Covered |
+| Industrial periodic video and process VAD | CORE-08, CORE-09 | Covered |
+| Probabilistic density estimation | CORE-10 | Covered |
+| Temporal score plots and event alignment | CORE-01–03, CORE-05–10 | Strong coverage |
+| Spatial heatmaps / localization | CORE-01, CORE-02, CORE-04, CORE-06, CORE-09 | Covered, but often qualitative |
+| Quantitative localization metrics | CORE-05, CORE-10 supplement, CORE-07 protocol | Partially covered |
+| Robustness / nuisance variation | CORE-08, CORE-09 | Covered in two industrial papers |
+| Explicit failure visualization | CORE-03, CORE-06, CORE-07 | Present but uncommon |
+| Interpretability / human-readable explanations | CORE-04, CORE-10 conceptual density, deferred Doshi & Yılmaz | Partial; dedicated interpretable VAD paper remains access-limited |
+| Paper-level figure sequence and narrative | All ten core cases | Covered |
+
+### Cross-corpus finding
+
+The ten-paper corpus contains several useful visual communication patterns, but it does **not** support the claim that VAD papers generally have exemplary figures. Most papers use functional, conventional scientific graphics: architecture diagrams, AUC tables, score traces, and selected qualitative examples. Stronger storytelling appears when the figures are sequenced to answer distinct reader questions and when the paper exposes the limits of its own metrics or model.
+
+The most distinctive cases are:
+- **Street Scene:** evaluation-protocol argument through paired metrics and counterexamples.
+- **Sultani et al.:** dataset storytelling through scale, taxonomy, temporal distribution, and failure examples.
+- **IPAD:** industrial-domain motivation and normal-variation framing.
+- **Liu et al. (2021):** explicit information dependency between flow reconstruction and future-frame prediction.
+- **INFP / MULDE:** conceptual mathematical motivation, with concrete axis/scale and synthetic-vs-empirical pitfalls.
+
+The corpus is sufficient for a first synthesis, but the interpretability/visual-explanation stratum remains thinner than desired because the direct VAD interpretability paper is inaccessible in the current Undermind library.
