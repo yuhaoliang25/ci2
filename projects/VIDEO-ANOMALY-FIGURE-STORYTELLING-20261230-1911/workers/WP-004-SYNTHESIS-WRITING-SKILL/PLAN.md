@@ -3,11 +3,11 @@
 **Role:** Designer  
 **Status:** COMPLETE_PENDING_INTEGRATED_AUDIT  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`  
-**Evidence authority:** WP-003 case notes, figure index, cross-paper matrix, evidence limitations; WP-002 corpus v0.1.
+**Evidence authority:** WP-003 case notes, figure index, cross-paper matrix, evidence limitations; WP-002 corpus v0.2 (ten core plus two supplementary contrast cases).
 
 ## Objective
 
-Convert the ten VAD figure case studies into an actionable framework for academic writing: how to decide what a figure must communicate, organize visual evidence, sequence figures, and review the resulting paper-level narrative.
+Convert the ten core VAD figure cases and two supplementary contrast cases into an actionable framework for academic writing: how to decide what a figure must communicate, organize visual evidence, sequence figures, and review the resulting paper-level narrative.
 
 The result must be a transferable method for scientific visual communication, not a style catalogue, software tutorial, or generic design checklist.
 
@@ -79,4 +79,4 @@ The result must be a transferable method for scientific visual communication, no
 
 ## Current execution boundary
 
-WP-003 has completed ten core cases and two supplementary contrast cases. WP-004's six required synthesis outputs are drafted; they must be reconciled with SEC-09/SEC-10 and the visual-quality band assessment before handoff. WP-005 must independently audit the synthesis against the user brief, selection rubric, all case notes, visual-quality bands, and evidence limitations. Any principle that lacks enough evidence must remain labeled provisional or context-specific rather than asserted as universal.
+WP-003 has completed ten core cases and two supplementary contrast cases, including descriptive visual-quality bands. WP-004's six synthesis outputs have been updated with SEC-09/SEC-10 evidence and two additional worked examples. WP-005 must independently verify traceability, consistency, and operational usability. Any principle supported by limited cases must remain labeled provisional or context-specific rather than asserted as universal.
