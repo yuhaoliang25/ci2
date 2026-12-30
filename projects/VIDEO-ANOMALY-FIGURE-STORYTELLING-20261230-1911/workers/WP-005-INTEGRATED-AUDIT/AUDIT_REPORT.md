@@ -1,6 +1,6 @@
 # Integrated Audit Report — Video Anomaly Detection Figure Storytelling
 
-**Audit status:** IN_PROGRESS — evidence review completed; bounded remediation underway  
+**Audit status:** IN_PROGRESS — substantive remediation applied; final consistency verification remains  
 **Audit date:** 2026-12-30 (+08:00)  
 **Auditor role:** WP-005 independent reviewer / executor  
 **Project branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
@@ -11,10 +11,10 @@
 
 The project has produced substantial, relevant research rather than merely scaffolding:
 
-- WP-001 inventoried existing Undermind material and created a DOI-deduplicated VAD candidate pool.
-- WP-002 selected ten core papers and eight secondary papers, with explicit task classes and access limitations.
-- WP-003 created ten paper-level case notes with PDF-backed figure/page locators, figure indexes, a cross-paper matrix, and evidence limitations.
-- WP-004 produced a visual-narrative model, twenty design principles, an executable figure-planning workflow, a review checklist, five worked examples, and a proposed skill outline.
+- WP-001 inventoried existing Undermind material and five Consensus threads, refreshed the account-usage snapshot, and appended additional VAD candidate leads.
+- WP-002 selected ten core papers and ten secondary papers in corpus v0.2, with explicit task classes and access limitations. The ten-paper core remains unchanged.
+- WP-003 created twelve paper-level case notes with PDF-backed figure/page locators, figure index, cross-paper matrix, evidence limitations, and a descriptive visual-quality band assessment.
+- WP-004 produced a visual-narrative model, twenty design principles, an executable figure-planning workflow, a review checklist, seven worked examples, and a proposed skill outline.
 
 The ten core cases span foundational temporal regularity and prediction, weak supervision, memory reconstruction, multi-task learning, hybrid motion/appearance, dataset/evaluation design, industrial VAD, frequency prioritization, and probabilistic density estimation. The evidence repeatedly supports a central conclusion: most sampled VAD papers use functional conventional graphics; stronger visual storytelling comes from figures that answer distinct reader questions in sequence, expose actual information dependencies, connect temporal/spatial evidence to ground truth, and preserve counterexamples and limitations.
 
@@ -61,9 +61,9 @@ The core corpus is not selected solely by citation count or venue. It has clear 
 
 The core corpus is intentionally surveillance-heavy relative to industrial VAD, and the limitation is disclosed. The selected papers include a useful mix of methods and figure roles. The secondary corpus also preserves recent evaluation and object-centric industrial leads.
 
-The additional Consensus leads include two peer-reviewed CVPR 2025 papers with accessible PDF-backed full text:
-- Hu et al., *Noise-Resistant Video Anomaly Detection via RGB Error-Guided Multiscale Predictive Coding and Dynamic Memory* — direct VAD.
-- Li et al., *Towards Visual Discrimination and Reasoning of Real-World Physical Dynamics: Physics-Grounded Anomaly Detection* — video-based industrial physical-interaction anomaly detection; retain as a clearly labeled adjacent/contrast case rather than silently counting it as conventional surveillance VAD.
+The additional Consensus leads included two peer-reviewed CVPR 2025 papers with accessible PDF-backed full text; both have now been added as supplementary cases:
+- Hu et al., *Noise-Resistant Video Anomaly Detection via RGB Error-Guided Multiscale Predictive Coding and Dynamic Memory* — direct VAD (SEC-09).
+- Li et al., *Towards Visual Discrimination and Reasoning of Real-World Physical Dynamics: Physics-Grounded Anomaly Detection* — video-based industrial physical-interaction anomaly detection (SEC-10); explicitly retained as an adjacent contrast rather than conventional surveillance VAD.
 
 ### D. Figure-analysis depth — PASS WITH PROVENANCE QUALIFICATION
 
@@ -81,7 +81,7 @@ Targeted full-text checks independently confirmed:
 
 The case notes contain strong qualitative judgments and counterexamples, and WP-004 links recommendations to traceable cases. However, WP-002's rubric defines descriptive visual-communication bands (Exemplary / Effective / Functional / Problematic / Not assessable) but the case corpus does not apply those bands consistently to selected figures or paper-level sequences.
 
-A bounded supplementary assessment is being added for the most instructive visual anchors in each case. The bands are descriptive, evidence-based labels, not a numerical ranking. The audit must not manufacture an “exemplary” winner if the evidence supports only effective or functional judgments.
+A bounded assessment is now recorded in VISUAL_QUALITY_ASSESSMENT.md for inspected main-paper figures/tables and each paper-level sequence. The bands are descriptive, evidence-based labels, not a numerical ranking. No figure in this sample is forced into the Exemplary band.
 
 ### F. Deliverable usability — PASS WITH STATUS CLEANUP
 
@@ -101,17 +101,19 @@ Several durable files contradict later accepted work:
 - WP-003 Evidence Limitations still labels its status as Batch 1 despite containing ten-paper coverage.
 - WP-001 inventory status headers and the account-usage ledger do not reflect the latest inspection state.
 
-These are status-hygiene failures, not evidence that the underlying work did not occur. They must be corrected so a new AI does not inherit contradictory state.
+These were status-hygiene failures, not evidence that the underlying work did not occur. WP-001–WP-004 handoffs, status headers, corpus records, and project-root authority files have now been reconciled. The PR body has also been updated to reflect the current work and limitations.
 
 ## 4. Overall completion decision
 
-**Current decision: NOT YET COMPLETE — bounded remediation underway.**
+**Current decision: NOT YET COMPLETE — final consistency verification remains.**
 
-The project can move to user review when:
-1. the Consensus inventory and account-usage ledger reflect the current connected-account state;
-2. stale handoffs/status headers are reconciled with the actual outputs;
-3. the two recent secondary cases and selected visual-quality bands are recorded with evidence;
-4. the requirement ledger has evidence-backed dispositions;
-5. all changed files pass a final cross-document consistency check.
+The following have been completed and recorded:
+1. Consensus inventory and account-usage ledger reflect the current connected-account state;
+2. stale handoffs/status headers are reconciled with actual outputs;
+3. SEC-09/SEC-10 and visual-quality bands are recorded with figure/page evidence;
+4. Requirement Disposition records evidence-backed outcomes and explicit limitations;
+5. PR #1 body has been updated and remains Draft/unmerged.
+
+The remaining gate is a final cross-document consistency check, including a fresh GitHub PR/head-state verification and re-reading the corrected authority files.
 
 Even after those conditions pass, keep PR #1 Draft and unmerged until the user has reviewed the integrated result and the completion gate is explicitly satisfied.
