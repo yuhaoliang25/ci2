@@ -14,6 +14,8 @@ The result must be a transferable method for scientific visual communication, no
 ## Inputs
 
 - `../WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-01-HASAN16.md` through `CORE-10-MULDE.md`.
+- `../WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/SEC-09-HU25.md` and `SEC-10-PHYSAD25.md` as bounded supplementary contrasts.
+- `../WP-003-FIGURE-NARRATIVE-ANALYSIS/VISUAL_QUALITY_ASSESSMENT.md` for descriptive figure and paper-sequence bands.
 - `../WP-003-FIGURE-NARRATIVE-ANALYSIS/FIGURE_INDEX.md`.
 - `../WP-003-FIGURE-NARRATIVE-ANALYSIS/CROSS_PAPER_MATRIX.md`.
 - `../WP-003-FIGURE-NARRATIVE-ANALYSIS/EVIDENCE_LIMITATIONS.md`.
@@ -77,4 +79,4 @@ The result must be a transferable method for scientific visual communication, no
 
 ## Current execution boundary
 
-WP-003 has completed the ten-paper core case corpus. WP-004 has produced all six required synthesis outputs. WP-005 must independently audit the synthesis against the user brief, selection rubric, case notes, and evidence limitations. Any principle that lacks enough evidence must remain labeled provisional or context-specific rather than asserted as universal.
+WP-003 has completed ten core cases and two supplementary contrast cases. WP-004's six required synthesis outputs are drafted; they must be reconciled with SEC-09/SEC-10 and the visual-quality band assessment before handoff. WP-005 must independently audit the synthesis against the user brief, selection rubric, all case notes, visual-quality bands, and evidence limitations. Any principle that lacks enough evidence must remain labeled provisional or context-specific rather than asserted as universal.
