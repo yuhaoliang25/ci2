@@ -75,3 +75,61 @@ Case note: `cases/CORE-03-SULTANI18.md`.
 - Include main-paper figures and tables; supplementary materials should be listed separately and labeled as such.
 - Record page number, paper ID, narrative role, and case-note path for every inspected graphic.
 - Mark captions-only or metadata-only items separately; they do not count as actual figure inspection.
+
+
+## CORE-04 — Gong et al. (2019), *Memorizing Normality to Detect Anomaly*
+
+| ID | PDF page | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 1 | Conceptual normal-pattern memory retrieval vs anomaly reconstruction |
+| Fig. 2 | 3 | Encoder–memory–decoder read path and hard shrinkage |
+| Table 1 | 6 | Image anomaly-detection AUC |
+| Fig. 3 | 6 | Decoded example of one memory slot |
+| Fig. 4 | 6 | AE vs MemAE reconstruction examples on anomalous digits |
+| Fig. 5 | 6 | Video normality-score traces |
+| Table 2 | 7 | Video anomaly-detection AUC |
+| Fig. 6 | 7 | Spatial reconstruction-error maps |
+| Fig. 7 | 7 | Sensitivity to memory size |
+| Table 3 | 8 | KDDCUP precision/recall/F1 |
+| Table 4 | 8 | UCSD-Ped2 component ablation |
+
+Case note: `cases/CORE-04-GONG19.md`.
+
+## CORE-05 — Georgescu et al. (2021), *Anomaly Detection in Video via Self-Supervised and Multi-Task Learning*
+
+| ID | PDF page | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 2 | Four proxy-task framework with shared 3D CNN |
+| Table 1 | 4 | Shallow/deep and narrow/wide backbone configurations |
+| Table 2 | 7 | Benchmark AUC comparison across three datasets |
+| Fig. 2 | 7 | Avenue score trace and localization example |
+| Fig. 3 | 7 | ShanghaiTech score trace and localization example |
+| Table 3 | 7 | Ped2 AUC/RBDC/TBDC localization comparison |
+| Table 4 | 8 | Proxy-task and architecture ablation |
+| Supplement Fig. 4 | 12 | True-positive/false-positive/false-negative example grid |
+| Supplement Figs. 5–6 | 12 | Avenue per-video score traces |
+| Supplement Figs. 7–8 | 13 | ShanghaiTech per-video score traces |
+| Supplement Figs. 9–11 | 13–14 | Ped2 per-video score/localization examples |
+
+Case note: `cases/CORE-05-GEORGESCU20.md`.
+
+## CORE-06 — Liu et al. (2021), *Hybrid Video Anomaly Detection Framework via Memory-Augmented Flow Reconstruction and Flow-Guided Frame Prediction*
+
+| ID | PDF page | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 1 | Motivating per-video comparison of flow, prediction, and hybrid scores |
+| Fig. 2 | 3 | Overall flow-reconstruction-guided frame-prediction architecture |
+| Fig. 3 | 4 | Multilevel memory / skip-connection design alternatives |
+| Fig. 4 | 5 | MNIST toy comparison of memory/skip variants |
+| Table 1 | 6 | Three-dataset benchmark AUC comparison |
+| Fig. 5 | 7 | Ped2 and Avenue score-trace examples |
+| Fig. 6 | 7 | Normal/abnormal prediction and spatial error-map examples |
+| Table 2 | 8 | Flow reconstruction / prediction component ablation |
+| Fig. 7 | 8 | Distance-related failure example |
+| Appendix Fig. 8 | 11 | Detailed ML-MemAE-SC flow-reconstruction network |
+| Appendix Table 3 | 11 | Number of reconstructed flows supplied to CVAE |
+| Appendix Fig. 9 | 12 | Detailed CVAE network |
+| Appendix Fig. 10 | 13–14 | Additional per-video score-trace examples |
+| Appendix Fig. 11 | 15 | Ground-truth/reconstructed flow and future-frame comparisons |
+
+Case note: `cases/CORE-06-LIU21C.md`.
