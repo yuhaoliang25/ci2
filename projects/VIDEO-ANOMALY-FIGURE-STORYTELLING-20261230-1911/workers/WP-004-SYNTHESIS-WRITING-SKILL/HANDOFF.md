@@ -1,6 +1,6 @@
 # WP-004 Handoff
 
-**Status:** COMPLETE_PENDING_INTEGRATED_AUDIT  
+**Status:** COMPLETE_PENDING_USER_REVIEW — WP-005 audit verified  
 **Last updated:** 2026-12-30 22:05 +08:00  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
@@ -62,13 +62,13 @@ The case corpus shows useful visual patterns and recurring weaknesses: selected 
 
 ## Handoff contract to WP-005
 
-WP-005 should audit all six synthesis outputs against:
+WP-005 has audited all six synthesis outputs against:
 - the ten core and two supplementary case notes;
 - WP-002's selection rubric and corpus v0.2;
 - WP-003's visual-quality bands and evidence limitations;
 - the user brief and current project authority files.
 
-Check that each major principle has traceable case support, counterexamples remain visible, SEC-10 is not conflated with conventional VAD, and the workflow is executable. The skill outline is only a proposal.
+The audit verified that major principles have traceable case support, counterexamples remain visible, SEC-10 is not conflated with conventional VAD, and the workflow is executable. The skill outline is only a proposal. No further WP-004 work is required before user review unless a specific defect is raised.
 
 ## Stop / escalation conditions
 
