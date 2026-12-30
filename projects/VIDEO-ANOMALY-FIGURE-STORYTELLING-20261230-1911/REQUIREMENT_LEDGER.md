@@ -13,7 +13,7 @@
 | R-06 | Make substantial use of existing Consensus materials | User suggestion | WP-001 | Three accounts, empty root libraries, five existing threads, usage state, and candidate leads inspected/dispositioned | Met with boundary — threads were sewing/process-focused, not direct figure-storytelling studies |
 | R-07 | Balance account usage if new searches are needed | User suggestion | WP-001, WP-002 | Search ledger records current usage and account allocation; no new global search was launched | Met — account B/C preferred for any future justified search |
 | R-08 | Keep the research traceable and honest | Project quality constraint derived from task | All | Stable paper identity, DOI, figure/page locators, caption/body context, inspection provenance, and limitations recorded | Met with limitation — PDF-backed reader inspection; raw PDFs/screenshots not archived |
-| R-09 | Maintain work as a multi-stage project, not a one-shot answer | User's explicit project-management preference in current task | All | Project control, five executable work packages, incremental persistence, and integrated audit outputs exist | Met — final cross-document consistency check remains open |
+| R-09 | Maintain work as a multi-stage project, not a one-shot answer | User's explicit project-management preference in current task | All | Project control, five executable work packages, incremental persistence, and integrated audit outputs exist | Met — integrated audit and final cross-document consistency check complete; user review gate remains |
 
 ## Acceptance principles
 
