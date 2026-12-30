@@ -1,7 +1,8 @@
-# Cross-Paper Matrix — Preliminary Batch 1 (CORE-01 to CORE-03)
+# Cross-Paper Matrix — Ten-Paper Core + Two Supplementary Contrast Cases
 
-**Status:** Preliminary comparison only; three of ten core papers inspected.  
-**Purpose:** Compare visual communication patterns and identify transferable hypotheses. Do not generalize these findings to the entire VAD field until the remaining core papers are analyzed.
+**Status:** Complete for all ten core cases and two supplementary contrast cases (SEC-09/SEC-10).  
+**Corpus:** Version 0.2 (ten-paper core unchanged).  
+**Purpose:** Compare visual communication patterns and identify transferable hypotheses. The matrix is a bounded sample, not a field-wide systematic census.
 
 ## 1. Paper-level narrative architecture
 
@@ -244,3 +245,36 @@ The most distinctive cases are:
 - **INFP / MULDE:** conceptual mathematical motivation, with concrete axis/scale and synthetic-vs-empirical pitfalls.
 
 The corpus is sufficient for a first synthesis, but the interpretability/visual-explanation stratum remains thinner than desired because the direct VAD interpretability paper is inaccessible in the current Undermind library.
+
+
+---
+
+## 10. Supplementary contrast update — SEC-09 and SEC-10
+
+### Added paper-level patterns
+
+| Dimension | SEC-09 Hu et al. (2025), direct VAD | SEC-10 Li et al. (2025), Phys-AD (adjacent video-based industrial AD) |
+|---|---|---|
+| Paper/task boundary | Noise-resistant video anomaly detection using prediction plus reconstruction and dynamic memory | Physics-grounded industrial video anomaly detection; object–interaction–outcome reasoning |
+| Opening visual | Fig. 1 compares ground-truth frames and reconstruction-error maps across normal/abnormal examples | Fig. 1 sequences object → interaction → dynamic failure |
+| Method explanation | Fig. 2 links RGB-error-guided prediction to DMM-augmented reconstruction; Fig. 3 exposes memory weights | Fig. 2 gives a conceptual Perceive → Interact → Reason sequence; Fig. 6 shows annotation/evaluation workflow |
+| Temporal / qualitative evidence | Fig. 5 aligns a selected burglary video with score traces and ground-truth intervals | Fig. 4 distinguishes persistent and intermittent failure modes |
+| Dataset / acquisition story | Uses existing VAD benchmarks; figures emphasize noise/error behavior | Fig. 5 exposes robot-arm/motor collection setups; Tables 3–5 supply dataset and evaluation statistics |
+| Quantitative evidence | Fig. 4 shows score-gap values; tables carry benchmark results | Tables 4–5 carry video-level AUROC and PAEval results; diagrams do not prove performance |
+| Visual strengths | Problem-specific error maps; explicit two-stage data flow; inspectable memory mechanism | Strong object–interaction–failure framing; explicit temporal failure taxonomy; acquisition and annotation pipelines visible |
+| Visual risks | Heterogeneous scenes make raw error totals incomparable across columns; no uncertainty; selected video | Fig. 4 caption conflicts with panel labels; small interaction catalogue; conceptual reasoning diagram may be mistaken for implemented capability |
+
+### New cross-case observations
+
+1. **A nuisance condition can be the opening visual argument.** Hu25 Fig. 1 does not begin with an architecture; it shows how background error can obscure the anomaly signal. This is a useful complement to IPAD's normal-variation framing.
+2. **Mechanism-level matrices can make memory updates more inspectable.** Hu25 Fig. 3 shows similarity, aggregation, and update weights, extending the general lesson from memory architecture diagrams that hide intermediate operations.
+3. **Object–interaction–outcome is a powerful task-framing sequence for process video.** Phys-AD Fig. 1 gives a concrete reader journey from a static object to an interaction and its abnormal physical consequence. This is useful for industrial/process VAD, but must remain a labeled adjacent task context.
+4. **Persistent versus intermittent failure deserves explicit temporal visualization.** Phys-AD Fig. 4 demonstrates that failure duration/type can be a core task distinction, not a detail left to prose.
+5. **Caption consistency remains a correctness issue across domains.** Phys-AD Fig. 4's caption/panel mismatch shows that a clear visual taxonomy can still be undermined by text that contradicts it.
+6. **Acquisition and evaluation workflows are not outcome evidence.** Phys-AD Fig. 5 and Fig. 6 explain how videos and annotations/evaluations are produced; Tables 4–5 are needed for actual performance.
+
+### Updated bounded corpus finding
+
+The two secondary cases strengthen the sample's recent-method and industrial physical-interaction coverage. They do not justify claiming that VAD papers generally have exemplary figures. The stronger visual examples remain role-specific: Street Scene for evaluation counterexamples; Sultani for dataset storytelling; IPAD and Phys-AD for domain/task framing; Liu21 and Hu25 for explicit method dependencies; and INFP/MULDE for conceptual signal/statistical explanation with unit/scale pitfalls.
+
+The direct VAD core remains ten papers. Phys-AD is a video-based industrial anomaly-detection contrast, not a conventional surveillance-VAD core case.
