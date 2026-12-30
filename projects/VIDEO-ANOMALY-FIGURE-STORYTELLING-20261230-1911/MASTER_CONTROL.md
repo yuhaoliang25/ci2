@@ -1,7 +1,7 @@
 # Master Control — Video Anomaly Detection Figure Storytelling Research
 
 **Project ID:** VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911  
-**Current state:** Project scaffold drafted; research inventory not yet started.  
+**Current state:** WP-001 existing-material inventory in progress; initial account/workspace map and candidate pool persisted. No actual figure analysis has started.  
 **Authority:** This file controls project status and current decisions. The Charter defines the purpose and scope; work-package PLAN files define executable tasks. GitHub is authoritative for live branch, commit, and PR state.
 
 ## 1. Current objective
@@ -27,19 +27,26 @@ Read first:
 - The repository was empty: zero commits / zero tracked files before initialization.
 - GitHub repository metadata showed default branch `main`, size 0, and Admin + Push permission for the connected identity.
 - No existing PRs were found at bootstrap.
-- A minimal root README was committed to `main` solely to establish the initial Git history. All project-specific research material is being kept on this dedicated PR branch.
+- A minimal root README was committed to `main` solely to establish the initial Git history.
+- The pre-existing project branch was retained rather than creating a duplicate branch.
+
+### Live GitHub state (2026-12-30 19:31 +08:00)
+- Repository: `yuhaoliang25/ci2`
+- Working branch: `research/video-anomaly-figure-storytelling-20261230-1911`
+- Draft PR: [#1 — 19:11 — Video Anomaly Detection Figure Storytelling Research](https://github.com/yuhaoliang25/ci2/pull/1)
+- Project work remains on this branch; do not merge to `main` before the integrated audit and completion gate.
 
 ### Unknowns to resolve in WP-001
-- Which connected Undermind workspaces and Consensus collections / threads contain relevant papers.
-- Whether prior searches already cover important subareas and visual exemplars.
-- Which account has which available quota and whether multiple accounts are distinct or aliases.
-- Full-text and figure availability for candidate papers.
+- Which additional existing deep-search reports contain unique candidate papers worth incorporating; the search index has been inventoried but only selected reports were opened.
+- Whether the candidate pool adequately covers general VAD, industrial VAD, dataset/benchmark work, event-level evaluation, and interpretability.
+- Whether targeted global searches are needed to find especially instructive visual exemplars.
+- Actual figure-page, caption, and body-context accessibility for selected candidates. Full-text availability has not yet been verified by opening each PDF.
 
 ## 3. Work-package status
 
 | Work package | Purpose | Status | Dependency |
 |---|---|---|---|
-| WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | Ready to start | None |
+| WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | In progress | None |
 | WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | Planned | WP-001 initial inventory; can begin candidate framing in parallel |
 | WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | Planned | WP-002 |
 | WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Planned | WP-003, with early synthesis notes allowed during analysis |
@@ -74,8 +81,9 @@ Status meanings:
 
 ## 6. Current next action
 
-Begin WP-001. First read its PLAN and HANDOFF, then obtain Undermind orientation for each relevant account before using workspace-scoped tools. Inventory existing Undermind workspaces/searches/files/folders and Consensus collections/search threads. Avoid creating new workspaces, collections, or searches until existing materials and account state have been inspected.
+Continue WP-001 by deduplicating candidate papers across the relevant Undermind workspaces and assessing whether the candidate pool covers the field beyond sewing/process VAD. Finalize the access-gap statement before deciding whether targeted global searches are needed. WP-002 may begin a selection rubric in parallel, but must treat the current candidate pool as provisional.
 
 ## 7. Change log
 
-- 2026-12-30 19:11 +08:00 — Initial project structure and work-package architecture created on the bootstrap PR branch. No research findings are claimed yet.
+- 2026-12-30 19:11 +08:00 — Initial project structure and work-package architecture created on the bootstrap branch.
+- 2026-12-30 19:31 +08:00 — Opened draft PR #1; inventoried all connected Undermind/Consensus accounts; inspected relevant workspaces, selected deep-search reports, and existing library material; created WP-001 inventory, candidate, search/usage, and access-gap records. No actual figure analysis or global literature search has yet been performed.
