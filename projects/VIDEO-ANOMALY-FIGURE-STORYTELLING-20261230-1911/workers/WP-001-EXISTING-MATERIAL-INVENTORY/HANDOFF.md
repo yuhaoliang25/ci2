@@ -1,6 +1,6 @@
 # WP-001 Handoff
 
-**Status:** IN_PROGRESS  
+**Status:** ACCEPTED  
 **Last updated:** 2026-12-30 19:31 +08:00  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
@@ -35,13 +35,13 @@ Inventory existing Undermind and Consensus materials before any broad new search
 - `workers/WP-001-EXISTING-MATERIAL-INVENTORY/SEARCH_AND_USAGE_LEDGER.md`
 - `workers/WP-001-EXISTING-MATERIAL-INVENTORY/ACCESS_GAPS.md`
 
-## Not yet complete
+## Accepted scope and residual limitations
 
-- Deduplicate the candidate pool across all relevant Undermind workspaces using DOI/title identity and resolve remaining workspace-scoped reference-key ambiguity.
-- Review any additional existing reports only where they may contribute unique candidate papers or correct coverage gaps; do not read every report mechanically if the inventory already captures its evidence role.
-- Decide whether the initial candidate pool adequately spans general surveillance VAD, industrial VAD, dataset/benchmark work, event-level evaluation, and interpretability.
-- Finalize the gap statement and targeted-search justification.
-- Complete the WP-001 acceptance check and hand off a defensible candidate pool to WP-002.
+- The candidate list now contains **34 unique DOI entries** after DOI-based deduplication. This is a curated candidate pool from the existing libraries, not an exhaustive census of every result in all deep searches.
+- The candidate pool spans foundational/general VAD, temporal prediction, reconstruction/memory, appearance-motion, datasets/benchmarks, industrial/process VAD, event-level evaluation, interpretability, and adjacent image-anomaly contrasts.
+- Three deep-search reports were opened in detail; other listed reports were inventoried by title/status. Four semantic searches were run over existing workspace libraries to surface additional candidates across the three relevant Undermind workspaces.
+- The current inventory is sufficient for WP-002 to begin the candidate matrix and identify any specific missing strata. If WP-002 discovers a material candidate-coverage gap, WP-001 may be reopened for a bounded targeted search or additional inventory.
+- No global literature search has been launched, and no actual figure has been inspected.
 
 ## Evidence and limitations
 
@@ -52,13 +52,19 @@ Inventory existing Undermind and Consensus materials before any broad new search
 - Full-text availability is connector-reported and is not equivalent to this project's inspection of the PDF.
 - The Undermind connector exposes no account-usage/quota inspection action in the current tool set.
 
-## Current provisional finding
+## Current finding
 
 Existing material is useful for candidate discovery and domain/method coverage, but it is heavily biased toward sewing/process anomaly research. It does not yet provide a figure-storytelling corpus or evidence-based figure analysis. The likely main gap is contextual inspection of actual figures and the paper-level visual narrative in a broader, balanced VAD corpus.
 
-## Next authorized action
+## Handoff contract to WP-002
 
-Complete DOI/title-based deduplication and coverage assessment using the existing candidate inventory. Then decide whether targeted global searches are needed; if so, allocate them across the least-used suitable accounts and record exact queries before execution.
+WP-002 may now build its candidate matrix and apply the selection rubric using the 34-DOI candidate pool. Treat the pool as provisional and curated, not exhaustive. Keep the following distinctions:
+- General VAD and industrial/process VAD are separate strata.
+- Image anomaly detection and procedural recognition are adjacent context, not core VAD.
+- Connector-reported full-text availability is not actual figure inspection.
+- The current existing materials contain no completed figure-storytelling analysis.
+
+If WP-002 identifies a material coverage gap, return the exact missing stratum and evidence need to WP-001. New global searches require a named gap and a balanced account allocation.
 
 ## Stop / escalation conditions
 
