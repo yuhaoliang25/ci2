@@ -1,0 +1,74 @@
+# Paper Candidate Inventory
+
+**Project:** VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911  
+**Source workspace:** [Undermind — Industrial Video Anomaly Detection](https://app.undermind.ai/projects/5613cb92-d47d-4756-b571-a90a56ae44c7)  
+**Inventory status:** Candidate discovery only; no paper has yet been selected for deep figure analysis.  
+**Important boundary:** “Full text ✓” means Undermind reports that full text is available. It does not mean the actual figures, captions, or body-text figure references have been inspected.
+
+## 1. Candidate groups
+
+### A. Core video anomaly detection / temporal modeling
+
+| Candidate | Bibliographic identity | DOI / stable source | Full text | Why retain as candidate |
+|---|---|---|---|---|
+| Liu et al. (2017/2018), *Future Frame Prediction for Anomaly Detection — A New Baseline* | Wen Liu, Wei-Xin Luo, Dong-Ze Lian, Sheng-Hua Gao; CVPR 2018 | [10.48550/arXiv.1712.09867](https://doi.org/10.48550/arXiv.1712.09867) | Yes | Influential prediction-based VAD; likely useful for method overview, prediction pipeline, and qualitative evidence figures |
+| Gong et al. (2019), *Memorizing Normality to Detect Anomaly: Memory-Augmented Deep Autoencoder for Unsupervised Anomaly Detection* | Dong Gong et al.; ICCV 2019 | [10.1109/ICCV.2019.00179](https://doi.org/10.1109/ICCV.2019.00179) | Yes | Influential memory-augmented reconstruction VAD; strong candidate for architecture and conceptual-mechanism visualization |
+| Park et al. (2020), *Learning Memory-Guided Normality for Anomaly Detection* | Hyunjong Park, Jongyoun Noh, B. Ham; CVPR 2020 | [10.48550/arXiv.2003.13228](https://doi.org/10.48550/arXiv.2003.13228) | Yes | Memory-guided normality and feature diversity; useful contrast with reconstruction and memory designs |
+| Georgescu et al. (2020/2021), *Anomaly Detection in Video via Self-Supervised and Multi-Task Learning* | Mariana-Iuliana Georgescu et al.; CVPR 2021 | [10.1109/CVPR46437.2021.01255](https://doi.org/10.1109/CVPR46437.2021.01255) | Yes | Multi-task / self-supervised VAD; likely rich task-to-architecture visual explanation |
+| Micorek et al. (2024), *MULDE: Multiscale Log-Density Estimation via Denoising Score Matching for Video Anomaly Detection* | Jakub Micorek, Horst Possegger, Dominik Narnhofer, H. Bischof, M. Koziński; CVPR 2024 | [10.1109/CVPR52733.2024.01785](https://doi.org/10.1109/CVPR52733.2024.01785) | Yes | Recent density-estimation VAD; useful for visualizing multiscale probabilistic modeling and evaluation |
+| Rashvand et al. (2026), *From Frames to Events: Rethinking Evaluation in Human-Centric Video Anomaly Detection* | Narges Rashvand et al.; arXiv 2026 | [10.48550/arXiv.2604.09327](https://doi.org/10.48550/arXiv.2604.09327) | Yes | Event-level evaluation and temporal localization; candidate for visual communication of evaluation critique and metrics |
+
+### B. Industrial / process-video anomaly detection
+
+| Candidate | Bibliographic identity | DOI / stable source | Full text | Why retain as candidate |
+|---|---|---|---|---|
+| Liu et al. (2024), *IPAD: Industrial Process Anomaly Detection Dataset* | Jin-Fan Liu et al.; IEEE TCSVT 2024 | [10.1109/TCSVT.2024.3465517](https://doi.org/10.1109/TCSVT.2024.3465517) | Yes | Direct industrial VAD benchmark and periodicity-aware method; candidate for dataset, annotation, method, and result figures |
+| Yu et al. (2025), *INFP: INdustrial Video Anomaly Detection via Frequency Prioritization* | Qianzi Yu, Kai Zhu, Yang Cao, Yu Kang; IJCAI 2025 | [10.24963/ijcai.2025/256](https://doi.org/10.24963/ijcai.2025/256) | Yes | Recent industrial VAD architecture emphasizing periodic/frequency features and local moving regions |
+| Okazaki et al. (2026), *A spatio-temporal anomaly detection system to support understanding of abnormal phenomena in automated manufacturing lines* | Sho Okazaki et al.; Computers & Industrial Engineering 2026 | [10.1016/j.compind.2026.104481](https://doi.org/10.1016/j.compind.2026.104481) | No | Highly relevant manufacturing-cycle anomaly localization; useful candidate if full text/figures can be obtained |
+| Fathizadan et al. (2024), *Deep Spatio-Temporal Anomaly Detection in Laser Powder Bed Fusion* | Sepehr Fathizadan, F. Ju, Yan Lu, Zhuo Yang; IEEE TASE 2024 | [10.1109/TASE.2023.3309927](https://doi.org/10.1109/TASE.2023.3309927) | No | Industrial spatiotemporal anomaly detection outside surveillance; useful domain-transfer and process-evidence contrast |
+| Schoonbeek et al. (2023/2024), *IndustReal: A Dataset for Procedure Step Recognition Handling Execution Errors in Egocentric Videos in an Industrial-Like Setting* | Tim J. Schoonbeek, T. Houben, Hans Onvlee, P. D. de With, F. W. van der Sommen; WACV 2024 | [10.1109/WACV57701.2024.00431](https://doi.org/10.1109/WACV57701.2024.00431) | Yes | Procedural execution errors and dataset design; candidate for task definition, error taxonomy, and data visualizations |
+| Moriwaki et al. (2022), *The BRIO-TA Dataset: Understanding Anomalous Assembly Process in Manufacturing* | Kosuke Moriwaki, Gaku Nakano, Tetsuo Inoshita; ICIP 2022 | [10.1109/ICIP46576.2022.9897369](https://doi.org/10.1109/ICIP46576.2022.9897369) | No | Assembly-process anomaly dataset with omissions and abnormal durations; useful for temporal event framing and annotation figures |
+
+### C. Adjacent industrial image-anomaly papers — contrast only
+
+| Candidate | Bibliographic identity | DOI / stable source | Full text | Why retain as contrast |
+|---|---|---|---|---|
+| Defard et al. (2020), *PaDiM: a Patch Distribution Modeling Framework for Anomaly Detection and Localization* | Thomas Defard, Aleksandr Setkov, Angélique Loesch, Romaric Audigier; ICPR Workshops 2020 | [10.48550/arXiv.2011.08785](https://doi.org/10.48550/arXiv.2011.08785) | Yes | Image anomaly detection rather than VAD; useful only to contrast image-level localization visual grammar |
+| Artola et al. (2023), *GLAD: A Global-to-Local Anomaly Detector* | Aitor Artola, Yannis Kolodziej, J. Morel, T. Ehret; WACV 2023 | [10.1109/WACV56688.2023.00546](https://doi.org/10.1109/WACV56688.2023.00546) | No | Industrial image anomaly detection; potential contrast for global-to-local architecture diagrams |
+| Kim et al. (2026), *An efficient anomaly detection method for the industrial sewing process using PatchCore and fine-tuned ResNet* | Jun-Won Kim, Jong-Heon Woo, Woo-Kyun Jung, Hyungjung Kim; Scientific Reports 2026 | [10.1038/s41598-026-73203-5](https://doi.org/10.1038/s41598-026-73203-5) | Yes | Direct sewing inspection but image/stitch-defect oriented, not video anomaly detection; retain only as a boundary case, not a core VAD exemplar |
+
+### D. Additional industrial-cycle prior art
+
+| Candidate | Bibliographic identity | DOI / stable source | Full text | Why retain as candidate |
+|---|---|---|---|---|
+| Wang et al. (2011), *HFR-Video-Based Machinery Surveillance for High-Speed Periodic Operations* | Yaodong Wang, T. Takaki, I. Ishii; Journal of System Design and Dynamics 2011 | [10.1299/JSDD.5.1310](https://doi.org/10.1299/JSDD.5.1310) | No | Direct sewing-machine periodic-operation video monitoring; useful historical industrial visual exemplar, although not a modern general VAD paper |
+
+## 2. Candidate interpretation
+
+- The first two groups are the primary pool for WP-002.
+- The third group must remain explicitly labeled **image anomaly / contrast**, not silently counted as VAD.
+- The fourth group is process-specific historical context; its value is domain relevance rather than influence in the general VAD field.
+- Citation counts and venue are discovery signals only. No candidate is selected because it is highly cited or visually attractive.
+- The corpus should include papers with different visual communication jobs: task/problem framing, dataset construction, method mechanism, temporal modeling, localization, qualitative results, quantitative evaluation, ablation, and limitations.
+
+## 3. Current inspection state
+
+| Inspection dimension | Status |
+|---|---|
+| Bibliographic identity / DOI | Retrieved for the candidates above from Undermind reference records |
+| Abstract / metadata | Retrieved |
+| Full-text availability | Recorded as returned by Undermind |
+| Actual paper PDF opened by this project | Not yet established for any candidate |
+| Actual figure images/pages inspected | None |
+| Captions and figure-referenced body text inspected | None |
+| Paper-level figure sequence reconstructed | None |
+| Figure-quality judgment | None; deferred to WP-003 |
+
+## 4. Provenance
+
+Candidates were surfaced by the Undermind workspace `5613cb92-d47d-4756-b571-a90a56ae44c7`, chiefly:
+- `09-sewing-video-anomaly-detection/Sewing execution video anomaly detection methods`
+- `01-industrial-temporal-anomalies/Industrial temporal anomalies beyond appearance`
+- `04-methods-and-evaluation/Latent-state-conditioned visual anomaly detection`
+
+The same cite keys recur in multiple searches within this workspace; use the cite key together with this workspace ID, not as a global identifier. Cross-workspace duplicates must be reconciled by DOI/title in WP-002.
