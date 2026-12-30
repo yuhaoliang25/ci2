@@ -36,6 +36,7 @@ Analyze actual figures in selected video anomaly detection papers, in context, t
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/FIGURE_INDEX.md`
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/CROSS_PAPER_MATRIX.md`
 - `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/EVIDENCE_LIMITATIONS.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/VISUAL_QUALITY_ASSESSMENT.md`
 
 **Read-only inputs:** WP-001 and WP-002 outputs and project-root authority files. Do not edit another worker's source files.
 
@@ -73,6 +74,7 @@ Each figure record must include:
 - `FIGURE_INDEX.md`: figure-level index with paper and figure locators.
 - `CROSS_PAPER_MATRIX.md`: comparison of figure roles, narrative structures, and visual techniques.
 - `EVIDENCE_LIMITATIONS.md`: unavailable figures, incomplete context, resolution problems, and inference boundaries.
+- `VISUAL_QUALITY_ASSESSMENT.md`: descriptive bands for inspected main-paper figures/tables and paper-level sequences, with evidence-based rationale and explicit boundaries.
 - `HANDOFF.md`: current inspected papers, completed figures, pending work, and next action.
 
 ## Acceptance criteria
@@ -81,6 +83,7 @@ Each figure record must include:
 - Claims about a figure are traceable to a figure number/page and source.
 - Figure-level analysis and paper-level narrative are both present.
 - Cross-paper comparisons distinguish repeated conventions from effective design principles.
+- Descriptive visual-communication bands are applied to inspected main-paper figures/tables and each paper-level sequence; ratings cite figure/page evidence and do not become a blanket paper score.
 - Unavailable figures and partial inspections are labeled honestly.
 - The analysis includes counterexamples and design trade-offs, not only praise.
 - A new executor can continue from the case notes and handoff without relying on chat history.
