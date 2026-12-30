@@ -36,6 +36,7 @@ Inspect figures in selected VAD papers in full-paper context. Analyze reader que
 - `FIGURE_INDEX.md`: all ten core and two supplementary cases.
 - `CROSS_PAPER_MATRIX.md`: full core comparison and two supplementary contrast updates.
 - `EVIDENCE_LIMITATIONS.md`: provenance, case-specific limitations, and scope boundaries.
+- `VISUAL_QUALITY_ASSESSMENT.md`: descriptive bands for inspected main-paper visuals and paper-level sequences, with page-linked rationale.
 
 ## Inspection provenance
 
@@ -52,7 +53,7 @@ Supplementary materials were summarized by visual family/role where extensive; t
 
 ## Next authorized action
 
-WP-004 should incorporate SEC-09 and SEC-10 as bounded supporting/counterexample cases where they strengthen the synthesis, without treating SEC-10 as conventional VAD. WP-005 should apply the selection rubric's descriptive visual-quality bands to a selected set of figure anchors and paper-level sequences, with page locators and explicit boundaries. Then run a cross-document consistency audit.
+WP-004 should incorporate SEC-09 and SEC-10 as bounded supporting/counterexample cases where they strengthen the synthesis, without treating SEC-10 as conventional VAD. WP-005 should verify the descriptive visual-quality bands and their page-linked rationales, then run a cross-document consistency audit. The assessment is a diagnostic, not a universal ranking.
 
 ## Evidence discipline
 
