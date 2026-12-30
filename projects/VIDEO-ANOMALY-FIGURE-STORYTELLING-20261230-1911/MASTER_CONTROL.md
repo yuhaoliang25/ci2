@@ -47,7 +47,7 @@ Read first:
 | Work package | Purpose | Status | Dependency |
 |---|---|---|---|
 | WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | In progress | None |
-| WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | Planned | WP-001 initial inventory; can begin candidate framing in parallel |
+| WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | In progress (rubric only; corpus awaits WP-001) | WP-001 initial inventory; rubric may proceed in parallel |
 | WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | Planned | WP-002 |
 | WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Planned | WP-003, with early synthesis notes allowed during analysis |
 | WP-005 — Integrated audit and handoff | Check coverage, provenance, balance, consistency, and usability | Planned | WP-001–WP-004 |
@@ -87,3 +87,4 @@ Continue WP-001 by deduplicating candidate papers across the relevant Undermind 
 
 - 2026-12-30 19:11 +08:00 — Initial project structure and work-package architecture created on the bootstrap branch.
 - 2026-12-30 19:31 +08:00 — Opened draft PR #1; inventoried all connected Undermind/Consensus accounts; inspected relevant workspaces, selected deep-search reports, and existing library material; created WP-001 inventory, candidate, search/usage, and access-gap records. No actual figure analysis or global literature search has yet been performed.
+- 2026-12-30 19:35 +08:00 — Began WP-002 in parallel within its authorized boundary: strengthened its self-contained execution plan, drafted a multi-dimensional selection rubric, and created its handoff. No papers have been selected or corpus frozen.
