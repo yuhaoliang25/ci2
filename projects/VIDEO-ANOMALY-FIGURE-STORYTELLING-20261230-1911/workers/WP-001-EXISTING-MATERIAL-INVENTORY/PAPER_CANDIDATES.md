@@ -106,3 +106,15 @@ The following were surfaced by two semantic searches of the already-existing Und
 | Doshi & Yılmaz (2023), *Towards Interpretable Video Anomaly Detection* | Keval Doshi, Yasin Yılmaz; WACV 2023 | [10.1109/WACV56688.2023.00268](https://doi.org/10.1109/WACV56688.2023.00268) | No | Explicit interpretability framing; retain as a high-value lead, but do not plan deep figure analysis until full text/figures are accessible |
 
 The library search also surfaced several lower-confidence, weakly indexed, or metadata-incomplete papers. They remain leads only until WP-002 verifies publication identity, venue, and task fit; they are not promoted into the core candidate set on the basis of search rank.
+
+
+### G. Additional dataset, localization, and online-detection leads
+
+| Candidate | Bibliographic identity | DOI / stable source | Full text | Why retain as candidate |
+|---|---|---|---|---|
+| Ramachandra et al. (2020), *Learning a Distance Function with a Siamese Network to Localize Anomalies in Videos* | B. Ramachandra, Michael J. Jones, Ranga Raju Vatsavai; WACV 2020 | [10.1109/WACV45572.2020.9093417](https://doi.org/10.1109/WACV45572.2020.9093417) | Yes | Localization-oriented VAD; useful for visualizing distance learning and spatial anomaly evidence |
+| Liu et al. (2025), *Rethinking Metrics and Benchmarks of Video Anomaly Detection* | Zi-Hao Liu et al.; arXiv 2025 | [10.48550/arXiv.2505.19022](https://doi.org/10.48550/arXiv.2505.19022) | Yes | Benchmark/metric critique; potential strong example for evaluation plots, annotation design, and methodological argument |
+| Zhang et al. (2023), *Online Video Anomaly Detection* | Yuxing Zhang et al.; Sensors 2023 | [10.3390/s23177442](https://doi.org/10.3390/s23177442) | Yes | Streaming/online detection perspective; useful for causal inference and system pipeline visualization |
+| Yuan et al. (2026), *O-VAD: Industrial Video Anomaly Detection through Object-Centric Tracking and Reasoning* | Mei Yuan et al.; arXiv 2026 | [10.48550/arXiv.2607.18142](https://doi.org/10.48550/arXiv.2607.18142) | Yes | Recent industrial VAD using object-centric reasoning; possible contemporary visual-explanation exemplar |
+
+These entries overlap with the survey/interpretability group where appropriate; DOI is the deduplication key. They remain candidates, not selected exemplars.
