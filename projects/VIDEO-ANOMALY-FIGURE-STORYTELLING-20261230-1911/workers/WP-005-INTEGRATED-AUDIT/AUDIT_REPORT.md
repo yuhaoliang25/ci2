@@ -15,6 +15,7 @@ The project has produced substantial, relevant research rather than merely scaff
 - WP-002 selected ten core papers and ten secondary papers in corpus v0.2, with explicit task classes and access limitations. The ten-paper core remains unchanged.
 - WP-003 created twelve paper-level case notes with PDF-backed figure/page locators, figure index, cross-paper matrix, evidence limitations, and a descriptive visual-quality band assessment.
 - WP-004 produced a visual-narrative model, twenty design principles, an executable figure-planning workflow, a review checklist, seven worked examples, and a proposed skill outline.
+- WP-005 created the project-root FINAL_RESEARCH_SYNTHESIS.md as the concise user-facing integration of findings, standout cases, workflow, and evidence limits.
 
 The ten core cases span foundational temporal regularity and prediction, weak supervision, memory reconstruction, multi-task learning, hybrid motion/appearance, dataset/evaluation design, industrial VAD, frequency prioritization, and probabilistic density estimation. The evidence repeatedly supports a central conclusion: most sampled VAD papers use functional conventional graphics; stronger visual storytelling comes from figures that answer distinct reader questions in sequence, expose actual information dependencies, connect temporal/spatial evidence to ground truth, and preserve counterexamples and limitations.
 
@@ -124,7 +125,7 @@ Even after those conditions pass, keep PR #1 Draft and unmerged until the user h
 
 - Re-read the current project-root authority files and the corrected WP-001–WP-005 Plans/Handoffs.
 - Re-read the updated corpus v0.2, Corpus Version Record, WP-003 Figure Index, Cross-Paper Matrix, Evidence Limitations, and Visual Quality Assessment.
-- Verified the WP-004 synthesis headers and additions for SEC-09/SEC-10; seven worked examples are present.
+- Verified the WP-004 synthesis headers and additions for SEC-09/SEC-10; seven worked examples and the project-root FINAL_RESEARCH_SYNTHESIS.md are present.
 - Verified Requirement Disposition contains one outcome for each R-01 through R-09 and that the remediation log closes F-01 through F-09.
 - Re-fetched PR #1 and confirmed it is Open, Draft, unmerged, on the intended branch with base main. The changed-file list contains only project-root and WP-001–WP-005 files within this project.
 - No broad global literature search was launched; no raw PDF or screenshot archive was claimed.
