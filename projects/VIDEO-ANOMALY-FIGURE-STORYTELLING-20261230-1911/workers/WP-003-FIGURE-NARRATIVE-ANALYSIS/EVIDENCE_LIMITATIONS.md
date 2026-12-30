@@ -90,3 +90,33 @@ The full-text reader reports source as PDF and supplies figure-region locators. 
 - **Metric arguments need operational examples.** A ROC plot alone may not show why a criterion misclassifies a detection; a paired counterexample can.
 - **Industrial normality includes nuisance variation.** When a method claims robustness to lighting or camera jitter, show those normal variations explicitly and compare their scores with anomalies.
 - **Caption/axis consistency is an acceptance criterion.** If a figure's caption describes a different quantity from its axes, record the mismatch as a substantive clarity defect.
+
+
+## 9. Batch 4 additions (CORE-09 and CORE-10)
+
+| Paper | Scope inspected | Specific limitations |
+|---|---|---|
+| CORE-09 Yu et al. (2025) | Figures 1–7 and Tables 1–2 | Frequency-motivation plots lack explicit axes/units/aggregation; Tables 1–2 report point estimates; several scenario-level exceptions; Figure 5 is qualitative without localization metrics; Figure 6 is one video; low-light perturbation protocol and uncertainty are not fully visible; no dedicated failure case. |
+| CORE-10 Micorek et al. (2024) | Figures 1–4, Algorithm 1, Tables 1–4; supplement Tables S1–S6, Figures S1–S3 | Figure 2 is synthetic; Figure 3's early score decline vs GT boundary is interpreted but not independently validated; Figure 4 axis label says percent while ticks are decimals; benchmark comparisons partly reuse prior-paper results; localization metrics are more visible in supplement than main paper; no dedicated failure-case study. |
+
+## 10. Final core-corpus inspection boundary
+
+- All ten core papers have been examined through the PDF-backed Undermind full-text reader.
+- Main-paper figures/tables and relevant body-text references were reviewed for each core paper.
+- Supplementary material was summarized where present; extensive supplements were not always analyzed panel-by-panel at the same depth as main-paper figures.
+- No source PDF or raw figure image files have been committed to GitHub. Reproducibility relies on paper DOI, workspace/cite key, printed figure/page locators, and the full-text reader's region locators.
+- The reader's visual inspection is a tool-mediated inspection; it is not a separately archived manual screenshot record.
+- The core corpus is intentionally diverse but not exhaustive of all VAD literature.
+- The current corpus has only partial coverage of dedicated interpretability/explainability papers because the direct VAD interpretability candidate remains inaccessible.
+
+## 11. Integrated quality-control checks
+
+Before final synthesis, verify:
+1. Every case note has the correct paper identity, DOI, corpus ID, and source cite key.
+2. Figure numbers and PDF page references are consistent between case notes and FIGURE_INDEX.md.
+3. Visual observations are not mixed with authors' interpretations.
+4. Per-video examples are not presented as dataset-level evidence.
+5. AUC, RBDC/TBDC, frame/pixel/track/region criteria are not conflated.
+6. Synthetic conceptual plots are not treated as real-data validation.
+7. Caption/axis/scale inconsistencies are recorded as scientific clarity defects.
+8. Failure cases and counterexamples are included where available; absence of failure visualization is itself recorded.
