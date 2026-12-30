@@ -74,3 +74,19 @@ The full-text reader reports source as PDF and supplies figure-region locators. 
 - **Localization claims require suitable metrics.** AUC, score traces, and error maps are not interchangeable with region/track localization metrics.
 - **Cross-paper benchmark tables may combine heterogeneous protocols.** Treat them as reported literature comparisons, not necessarily controlled head-to-head tests.
 - **Supplementary figures are summarized by role where extensive.** Main-paper figures receive the detailed per-figure record; supplements may require a bounded second pass if a unique visual lesson appears.
+
+
+## 7. Batch 3 additions (CORE-07 and CORE-08)
+
+| Paper | Scope inspected | Specific limitations |
+|---|---|---|
+| CORE-07 Ramachandra & Jones (2020) | Main-paper Fig. 1, Tables 1–2, Figs. 2–8; supplementary Figs. 9–17 and Tables 3–5 summarized | Single fixed camera/scene; large frame count does not imply scene diversity; selected detection examples do not quantify error frequency; ROC legend AUC interval differs from visible axis extent; supplementary examples are not class-level performance evidence. |
+| CORE-08 Liu et al. (2024) | Figs. 1–6 and Tables 1–4 | Fig. 3 caption/axis mismatch (percentage vs frame counts); dataset comparison mixes image/video datasets; only four real scenarios; Table 2 has scenario-level counterexamples; Table 3 changes multiple transfer factors; no explicit failure figure. |
+
+## 8. Updated general evidence boundaries
+
+- **Scene count, device count, scenario count, and frame count are different dimensions.** A large frame count does not establish broad physical-scene diversity.
+- **Dataset taxonomy is not event geometry.** A class-count table does not show event duration, location, overlap, or annotation quality.
+- **Metric arguments need operational examples.** A ROC plot alone may not show why a criterion misclassifies a detection; a paired counterexample can.
+- **Industrial normality includes nuisance variation.** When a method claims robustness to lighting or camera jitter, show those normal variations explicitly and compare their scores with anomalies.
+- **Caption/axis consistency is an acceptance criterion.** If a figure's caption describes a different quantity from its axes, record the mismatch as a substantive clarity defect.
