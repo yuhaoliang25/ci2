@@ -47,8 +47,8 @@ Read first:
 | Work package | Purpose | Status | Dependency |
 |---|---|---|---|
 | WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | Accepted (34 unique DOI candidates; limitations recorded) | None |
-| WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | In progress (rubric and candidate matrix; selection awaits verification) | WP-001 initial inventory; rubric may proceed in parallel |
-| WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | Planned | WP-002 |
+| WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | Accepted (corpus v0.1: 10 core + 8 secondary) | WP-001 |
+| WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | In progress (batch 1: CORE-01 to CORE-03) | WP-002 corpus v0.1 |
 | WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Planned | WP-003, with early synthesis notes allowed during analysis |
 | WP-005 — Integrated audit and handoff | Check coverage, provenance, balance, consistency, and usability | Planned | WP-001–WP-004 |
 
@@ -81,7 +81,7 @@ Status meanings:
 
 ## 6. Current next action
 
-Advance WP-002 from rubric design into candidate-matrix construction using WP-001's accepted inventory. Assess whether the 34-DOI candidate pool covers general VAD, industrial VAD, dataset/benchmark work, event-level evaluation, and interpretability. Identify exact missing strata before any targeted global search; keep account allocation balanced.
+Execute WP-003 batch 1 (CORE-01 to CORE-03): retrieve and inspect actual PDFs, figures, captions, and body references; persist each case note immediately. Do not draw cross-paper conclusions until the full core set or a justified representative subset has been analyzed.
 
 ## 7. Change log
 
