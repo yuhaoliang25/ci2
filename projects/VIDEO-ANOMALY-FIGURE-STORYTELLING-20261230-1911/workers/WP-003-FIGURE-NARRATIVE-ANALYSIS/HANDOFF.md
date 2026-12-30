@@ -1,7 +1,7 @@
 # WP-003 Handoff
 
-**Status:** IN_PROGRESS  
-**Last updated:** 2026-12-30 20:10 +08:00  
+**Status:** COMPLETE_PENDING_INTEGRATED_AUDIT  
+**Last updated:** 2026-12-30 20:18 +08:00  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
 **PR:** https://github.com/yuhaoliang25/ci2/pull/1 (draft)  
@@ -36,11 +36,12 @@ Inspect actual figures in selected VAD papers in the context of the full paper. 
 7. CORE-07 Ramachandra & Jones (2020): Figure 1, Tables 1–2, Figures 2–8; supplementary Figures 9–17 and Tables 3–5 summarized.
 8. CORE-08 Liu et al. (2024) IPAD: Figures 1–6 and Tables 1–4.
 
-## Next batch
+## Completed batch 4
 
-Batch 4 is CORE-09 to CORE-10:
-9. Yu et al. (2025), *INFP: Industrial Video Anomaly Detection via Frequency Prioritization*.
-10. Micorek et al. (2024), *MULDE: Multiscale Log-Density Estimation via Denoising Score Matching for Video Anomaly Detection*.
+9. CORE-09 Yu et al. (2025) INFP: Figures 1–7 and Tables 1–2.
+10. CORE-10 Micorek et al. (2024) MULDE: Figures 1–4, Algorithm 1, Tables 1–4; supplementary Tables S1–S6, Figures S1–S3 summarized.
+
+All ten core papers in corpus v0.1 now have case notes.
 
 ## Durable outputs
 
@@ -52,13 +53,15 @@ Batch 4 is CORE-09 to CORE-10:
 - `cases/CORE-06-LIU21C.md`
 - `cases/CORE-07-STREET-SCENE.md`
 - `cases/CORE-08-IPAD.md`
-- `FIGURE_INDEX.md` (partial, eight papers)
-- `CROSS_PAPER_MATRIX.md` (preliminary batches 1–3)
-- `EVIDENCE_LIMITATIONS.md` (batches 1–3)
+- `cases/CORE-09-INFP.md`
+- `cases/CORE-10-MULDE.md`
+- `FIGURE_INDEX.md` (all ten core papers)
+- `CROSS_PAPER_MATRIX.md` (all ten core papers; synthesis remains provisional)
+- `EVIDENCE_LIMITATIONS.md` (all ten core papers)
 
 ## Next authorized action
 
-Use Undermind's full-text reader to inspect CORE-09 and CORE-10, one paper at a time. Write each case note immediately, then update the figure index, cross-paper matrix, and evidence limitations. These are the final two core papers; after them, conduct a full integrated audit before drafting general principles.
+Hand off the complete ten-paper case corpus to WP-004 for cross-paper synthesis. WP-004 must preserve the evidence boundaries and cite case-note figure/page locators. WP-005 should audit the final synthesis against the ten case notes, rubric, and user brief.
 
 ## Evidence discipline
 
