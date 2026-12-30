@@ -1,7 +1,7 @@
 # WP-002 Plan — Paper Corpus Selection
 
 **Role:** Designer  
-**Status:** ACCEPTED — corpus version 0.1 frozen for WP-003 initial analysis.  
+**Status:** ACCEPTED — corpus version 0.2 current; ten-paper core v0.1 retained and two supplementary contrast cases added.  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`
 
 ## Objective
@@ -80,4 +80,4 @@ Assess candidates across multiple dimensions; do not collapse them into one opaq
 
 ## Current execution boundary
 
-WP-001 has been accepted with a 34-DOI candidate inventory and explicit access-gap statement. WP-002 has frozen corpus version 0.1: ten core and eight secondary papers have connector-confirmed PDF download availability. Actual figure inspection has not occurred and is assigned to WP-003. Reopen this package only if WP-003 finds an inaccessible/unusable core PDF, a material coverage gap, or a bibliographic/publication-status error.
+WP-001's original 34-DOI candidate inventory was accepted and later supplemented with leads from five existing Consensus threads. WP-002 froze the ten-paper core in corpus v0.1, then updated to v0.2 with two focused secondary contrast cases (SEC-09 Hu25 and SEC-10 Phys-AD); the core remains unchanged. WP-003 has completed PDF-backed figure analysis for the ten core plus SEC-09/SEC-10. Reopen this package only if an identity/access error, a material coverage gap, or a user-directed scope change is found.
