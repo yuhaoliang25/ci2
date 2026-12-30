@@ -1,8 +1,9 @@
-# Paper Corpus — Version 0.1 (Pre-Figure-Inspection)
+# Paper Corpus — Version 0.2 (Core v0.1 retained; supplementary contrast added)
 
-**Corpus version:** 0.1  
-**Selection date:** 2026-12-30  
-**Status:** CORE SET SELECTED FOR FIGURE ANALYSIS; actual figure quality remains unassessed.  
+**Corpus version:** 0.2  
+**Initial selection date:** 2026-12-30  
+**Supplementary update:** 2026-12-30 (+08:00)  
+**Status:** Ten-paper core set analyzed; two supplementary contrast cases added from existing Consensus-thread leads. No paper is declared to have exemplary figures merely by selection.  
 **Authority:** WP-002 SELECTION_RUBRIC.md and CANDIDATE_MATRIX.md; WP-001 accepted inventory.  
 **Source workspace:** Undermind Industrial Video Anomaly Detection, workspace `5613cb92-d47d-4756-b571-a90a56ae44c7`.
 
@@ -38,7 +39,7 @@ All ten core PDFs returned `status=available` from Undermind's PDF-link action o
 
 ## 3. Secondary set — targeted contrast
 
-These papers are retained for selected figure roles or cross-paper comparison. They are not required to receive the same depth of analysis as the core set unless WP-003 finds a specific reason.
+These papers are retained for selected figure roles or cross-paper comparison. They are not required to receive the same depth of analysis as the core set unless WP-003 finds a specific reason. Two focused contrast cases (SEC-09 and SEC-10) were added in corpus v0.2 after inspection of existing Consensus research threads; the original ten-paper core set is unchanged.
 
 | ID | Paper | Venue / year | DOI | Intended contrast / role | PDF status |
 |---|---|---|---|---|---|
@@ -50,6 +51,8 @@ These papers are retained for selected figure roles or cross-paper comparison. T
 | SEC-06 | Nguyen & Meunier, *Anomaly Detection in Video Sequence With Appearance-Motion Correspondence* | ICCV 2019 | [10.1109/ICCV.2019.00136](https://doi.org/10.1109/ICCV.2019.00136) | Appearance-motion correspondence; useful alternative visual decomposition | Available |
 | SEC-07 | Cai et al., *Appearance-Motion Memory Consistency Network for Video Anomaly Detection* | AAAI 2021 | [10.1609/aaai.v35i2.16177](https://doi.org/10.1609/aaai.v35i2.16177) | Dual appearance/motion memory and consistency | Available |
 | SEC-08 | Cho et al., *Unsupervised Video Anomaly Detection via Normalizing Flows with Implicit Latent Features* | Pattern Recognition 2022 | [10.1016/j.patcog.2022.108703](https://doi.org/10.1016/j.patcog.2022.108703) | Probabilistic normalizing-flow method; distinct family | Available |
+| SEC-09 | Hu et al., *Noise-Resistant Video Anomaly Detection via RGB Error-Guided Multiscale Predictive Coding and Dynamic Memory* | CVPR 2025 | [10.1109/CVPR52734.2025.01780](https://doi.org/10.1109/CVPR52734.2025.01780) | Recent direct VAD; background-noise problem framing, coupled prediction/reconstruction, dynamic-memory mechanism | Available; PDF-backed figure analysis completed |
+| SEC-10 | Li et al., *Towards Visual Discrimination and Reasoning of Real-World Physical Dynamics: Physics-Grounded Anomaly Detection* | CVPR 2025 | [10.1109/CVPR52734.2025.02831](https://doi.org/10.1109/CVPR52734.2025.02831) | Video-based industrial physical-interaction anomaly detection; adjacent contrast for object–interaction–failure narrative and annotation/evaluation design | Available; PDF-backed figure analysis completed; not counted as conventional surveillance VAD |
 
 ## 4. Deferred high-value candidates — access dependent
 
@@ -76,15 +79,14 @@ The core set deliberately includes:
 
 The core set is still weighted toward general surveillance VAD because it has a mature, inspectable primary-paper literature. Industrial VAD has two core papers, one recent secondary paper, and several access-dependent leads. This imbalance is explicit rather than hidden. WP-003 should test whether it prevents useful cross-domain conclusions; if it does, WP-001 may be reopened for a bounded industrial-VAD search.
 
-## 7. Figure-access status
+## 7. Figure-access and inspection status
 
-- PDF download action returned **available** for all ten core papers.
-- PDF download action returned **available** for all four secondary papers.
-- Signed URLs expire; WP-003 must request fresh links rather than reusing old ones.
-- No PDF has yet been opened by WP-003.
-- No figure, caption, or body-text figure reference has yet been inspected.
-- No visual-quality score or paper-level narrative judgment has been assigned.
+- All ten core papers were analyzed through Undermind's PDF-backed full-text reader; figure/page region locators and relevant captions/body context are recorded in CORE-01–CORE-10 case notes.
+- SEC-09 and SEC-10 were also inspected through the PDF-backed full-text reader; focused case notes are stored alongside the core cases.
+- The raw PDFs and screenshot crops were not downloaded and archived in GitHub. This is tool-mediated PDF inspection, not a local PDF archive.
+- Signed PDF URLs are short-lived and are not stored in the corpus record.
+- The visual-quality assessment is descriptive and evidence-based; it is not a universal ranking of paper quality.
 
 ## 8. Freeze condition
 
-Version 0.1 is a **selection freeze for starting WP-003**, not a finding that these papers contain good figures. Reopen only if WP-003 finds inaccessible/illegible figures, a major missing figure role or method stratum, a bibliographic error, or a user-directed scope change. Record any change in CORPUS_VERSION.md.
+Version 0.1 froze the original ten-paper core set for WP-003. Version 0.2 preserves that core and adds two bounded secondary contrast cases surfaced by existing Consensus threads. This update does not claim that the expanded set is exhaustive or that selected papers have uniformly strong figures. Reopen only if a core PDF is unusable, a major figure-role/method stratum is missing, a bibliographic error is found, or the user changes scope. Record every change in CORPUS_VERSION.md.
