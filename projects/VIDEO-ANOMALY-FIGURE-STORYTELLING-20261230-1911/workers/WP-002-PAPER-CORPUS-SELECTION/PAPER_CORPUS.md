@@ -18,11 +18,11 @@ Selection is based on:
 - peer-reviewed publication status;
 - connector-confirmed PDF download availability.
 
-**No visual-quality judgment has been made.** The ten core papers are selected for inspection, not declared to have exemplary figures. WP-003 must inspect actual figures in full-paper context and include both effective and weak examples.
+At the time of initial selection, **no visual-quality judgment had been made**. WP-003 has since inspected the ten core papers in full-paper context and recorded both effective and weak examples in case notes and VISUAL_QUALITY_ASSESSMENT.md. Selection is not a declaration that any paper has exemplary figures.
 
 ## 2. Core set — deep figure and narrative analysis
 
-All ten core PDFs returned `status=available` from Undermind's PDF-link action on 2026-12-30. Signed download URLs are short-lived and are intentionally not stored in this file. WP-003 should request fresh links at the time of download.
+All ten core PDFs returned `status=available` from Undermind's PDF-link action on 2026-12-30. The actual figure analysis was later performed through the PDF-backed full-text reader and its page-region locators. Signed download URLs are short-lived and are intentionally not stored; raw PDFs and screenshot crops were not archived in GitHub.
 
 | ID | Paper | Venue / year | DOI | Primary role in corpus | Reason for core selection |
 |---|---|---|---|---|---|
