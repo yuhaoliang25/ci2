@@ -2,7 +2,7 @@
 
 **Project:** VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911  
 **Inventory date:** 2026-12-30 (+08:00)  
-**Status:** Initial inventory; targeted existing-material review is underway.  
+**Status:** ACCEPTED for the initial inventory; refreshed 2026-12-30 21:45 +08:00 to correct the Consensus thread inventory and account-usage snapshot.  
 **Authority:** WP-001 PLAN.md; project MASTER_CONTROL.md and PROJECT_CHARTER.md.
 
 ## 1. Scope and inspection standard
@@ -79,16 +79,21 @@ Three distinct connected Consensus account identities were inspected. Each has o
 
 | Account alias | Root collection | Saved papers | Usage used | Usage remaining | Reset |
 |---|---|---:|---:|---:|---|
-| C-1 — Primary | [My Library](https://consensus.app/library/30590332/) (30590332) | 0 | 55% | Yes | 2027-01-28 |
-| C-2 — Consensus account B | [My Library](https://consensus.app/library/30554473/) (30554473) | 0 | 5% | Yes | 2027-01-28 |
-| C-3 — Consensus account C | [My Library](https://consensus.app/library/30590148/) (30590148) | 0 | 0% | Yes | 2027-01-30 |
+| C-1 — Primary | [My Library](https://consensus.app/library/30590332/) (30590332) | 0 | 83% | Yes | 2027-01-28 |
+| C-2 — Consensus account B | [My Library](https://consensus.app/library/30554473/) (30554473) | 0 | 31% | Yes | 2027-01-28 |
+| C-3 — Consensus account C | [My Library](https://consensus.app/library/30590148/) (30590148) | 0 | 22% | Yes | 2027-01-30 |
 
-Thread inventory:
-- C-1 contains one completed thread, created 2026-12-28, about detecting abnormal material feed during active sewing (C-01). Its source set and analysis are adjacent to ViTEo, not to figure/storytelling design. It was opened to verify its scope.
-- C-2 contains no threads.
-- C-3 contains no threads.
+Thread inventory (refreshed 2026-12-30 21:45 +08:00):
 
-The only existing Consensus thread is therefore not a direct source for this task's visual-storytelling question. The three Consensus libraries are empty, so there are no saved collections of VAD papers to reuse.
+| Account | Existing thread | Scope and disposition |
+|---|---|---|
+| C-1 — Primary | [Focused scholarly search on context-conditioned null/renewal VAD](https://consensus.app/search/focused-scholarly-search-to-test-whether-a-propose/9sZMupu7Qkag8BQSzkDbDA/) | Sewing-specific passive-RGB VAD prior-art review; includes context-conditioned VAD, O-VAD, and related leads. Not a figure-storytelling study. |
+| C-1 — Primary | [Visual Detection of Abnormal Material Feed in Active Sewing](https://consensus.app/search/conduct-a-focused-but-thorough-scholarly-synthesis/0W_u0bCOSR2RTxsy2kxgeQ/) | Sewing-feed literature reconstruction; adjacent to ViTEo, not a VAD figure-storytelling corpus. |
+| C-2 — Consensus account B | [Passive-RGB sewing VAD residual review](https://consensus.app/search/continue-an-existing-already-extensive-research-pr/Dpsg2GY2QO23jWyGt8SpAA/) | Falsification-oriented sewing VAD review; includes recent CVPR/industrial VAD leads. Not a figure-storytelling study. |
+| C-2 — Consensus account B | [Sewing same-site recurrence VAD review](https://consensus.app/search/focused-literature-review-for-a-new-conceptual-ite/IEduweQLQHaiBUnhNdTJ8g/) | Sewing-specific temporal VAD and related patch/memory prior art. Not a figure-storytelling study. |
+| C-3 — Consensus account C | [Sewing-execution VAD evidence coverage review](https://consensus.app/search/conduct-a-focused-and-rigorous-scholarly-research-/0UBdDWL7RNqAzQOmFs2byw/) | Sewing-execution VAD coverage and residual analysis; contains direct VAD candidates and adjacent image-level sewing work. Not a figure-storytelling study. |
+
+There are five existing threads across the three accounts (2/2/1). They are all scoped to sewing/process anomaly research and do not directly answer how strong VAD papers construct visual narratives. They are nevertheless useful as a secondary source of VAD candidate leads; relevant leads have been added to `PAPER_CANDIDATES.md`. All three root libraries remain empty (zero saved papers), and no extraction tables exist.
 
 ## 4. Reuse assessment
 
@@ -98,8 +103,8 @@ The only existing Consensus thread is therefore not a direct source for this tas
 | Sewing/process anomaly searches | Moderate for industrial-process examples and contrast cases | Do not narrow the project to sewing or import ViTEo's problem definition |
 | Industrial VAD evidence review | Moderate for domain context and candidate leads | Not a figure-design analysis; claims must be rechecked against source papers |
 | ViTEo workspace files | Low-to-moderate contextual value | Adjacent project material, not current task authority |
-| Consensus C-01 thread | Low for this task; no direct visual-storytelling analysis | Do not duplicate or treat as a figure-analysis corpus |
-| Consensus saved libraries | None currently; all empty | No saved-paper corpus to reuse |
+| Five Consensus research threads | Low-to-moderate for this task; no direct figure-storytelling analysis, but they contain additional VAD candidate leads | Use as candidate discovery only; do not treat their method conclusions as figure-analysis evidence |
+| Consensus saved libraries | None currently; all three root libraries are empty | No saved-paper collection to reuse |
 
 ## 5. Current evidence boundary
 
