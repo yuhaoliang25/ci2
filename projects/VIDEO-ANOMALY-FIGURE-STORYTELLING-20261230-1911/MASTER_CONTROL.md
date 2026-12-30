@@ -1,7 +1,7 @@
 # Master Control — Video Anomaly Detection Figure Storytelling Research
 
 **Project ID:** VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911  
-**Current state:** WP-001 accepted; WP-002 corpus v0.2 accepted; WP-003 ten core plus two supplementary cases complete; WP-004 synthesis drafted and updated; WP-005 integrated audit and bounded remediation in progress.  
+**Current state:** WP-001 accepted; WP-002 corpus v0.2 accepted; WP-003 and WP-004 complete and audit-verified; WP-005 integrated audit and all nine remediation items complete. Project is ready for user review; PR remains Draft and unmerged.  
 **Authority:** This file controls project status and current decisions. The Charter defines purpose and scope; work-package PLAN files define executable tasks. GitHub is authoritative for live branch, commit, and PR state.
 
 ## 1. Current objective
@@ -44,8 +44,8 @@ Read first:
 - Working branch: `research/video-anomaly-figure-storytelling-20261230-1911`
 - Draft PR: [#1 — 19:11 — Video Anomaly Detection Figure Storytelling Research](https://github.com/yuhaoliang25/ci2/pull/1)
 - Latest observed PR state: Open, Draft, unmerged; base `main`.
-- Latest observed head SHA: `5a1b627019f8635a99fcec00c98c51f8c4217a54`.
-- Latest observed PR totals: 127 commits, 49 changed files, 5,863 additions, 0 deletions.
+- Latest verification: PR is Open, Draft, unmerged, based on `main`, and targets the intended project branch.
+- The live PR page is authoritative for the current head SHA and changing commit/file totals; these are intentionally not duplicated here to avoid a stale head reference after this control file is committed.
 - All project work remains on this branch. Do not merge to `main` before the integrated audit and user-approved completion gate.
 
 ### Remaining unknowns / bounded limitations
@@ -62,9 +62,9 @@ Read first:
 |---|---|---|---|
 | WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches/threads, collections, and usage state | Accepted; refreshed account/thread/usage inventory and candidate leads recorded | None |
 | WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | Accepted; corpus v0.2 (10 core + 10 secondary, including SEC-09/SEC-10) | WP-001 |
-| WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | Complete pending integrated audit; 10/10 core + 2 supplementary cases, figure index, cross-paper matrix, and visual bands | WP-002 corpus v0.2 |
-| WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Complete pending integrated audit; six synthesis outputs updated with supplementary evidence | WP-003 |
-| WP-005 — Integrated audit and handoff | Check coverage, provenance, balance, consistency, and usability | In progress; audit report, requirement disposition, and remediation log created | WP-001–WP-004 |
+| WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | Complete; 10/10 core + 2 supplementary cases, figure index, cross-paper matrix, visual bands; WP-005 verified | WP-002 corpus v0.2 |
+| WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Complete; six synthesis outputs and seven worked examples updated; WP-005 verified | WP-003 |
+| WP-005 — Integrated audit and handoff | Check coverage, provenance, balance, consistency, and usability | Complete; all nine remediation items closed; ready for user review | WP-001–WP-004 |
 
 Status meanings:
 - **Ready to start:** enough information exists to begin without guessing a core design.
@@ -92,20 +92,12 @@ Status meanings:
 - WP-002 is accepted at corpus v0.2. The original ten-paper core is frozen; SEC-09/SEC-10 are bounded secondary additions.
 - WP-003 has completed the twelve case notes and visual-quality band assessment. Supplementary figures summarized by family are not individually rated.
 - WP-004 has updated its model, principles, and worked examples with SEC-09/SEC-10 evidence.
-- WP-005 must now finish source-file status reconciliation, verify every change by rereading the files, update the PR body, and run the final integrated consistency check.
+- WP-005 has finished source-file status reconciliation, reread affected files, updated the PR body, and completed the final integrated consistency check.
 - Keep PR #1 Draft and unmerged until the user has reviewed the integrated result and the completion gate is satisfied.
 
 ## 6. Current next action
 
-Continue WP-005 remediation:
-1. reconcile stale handoffs/status headers and project root state;
-2. verify Consensus usage/thread records and corpus v0.2 source identity;
-3. audit the visual-quality bands and synthesis links against the twelve case notes;
-4. update Requirement Disposition and Remediation Log with evidence;
-5. update PR #1 body to reflect the actual current project;
-6. run a final cross-document consistency check.
-
-Do not stop at a status report while these authorized corrections remain actionable. Do not merge or mark the project complete without the final audit and user review gate.
+The research and integrated audit are complete enough for user review. The next action is user review of [PR #1](https://github.com/yuhaoliang25/ci2/pull/1) and its linked project outputs. Keep the PR Draft and unmerged until the user has reviewed the integrated result and explicitly satisfies the completion gate. Do not treat the review gate as already satisfied.
 
 ## 7. Change log
 
@@ -116,4 +108,4 @@ Do not stop at a status report while these authorized corrections remain actiona
 - 2026-12-30 — WP-003 completed all ten core figure/narrative case notes; WP-004 produced the six synthesis outputs.
 - 2026-12-30 — Integrated audit found stale WP-002/WP-003 handoffs and status headers, an incomplete Consensus thread inventory, and a stale usage snapshot.
 - 2026-12-30 — Refreshed WP-001 inventory; added two CVPR 2025 supplementary contrast cases (SEC-09/SEC-10) as corpus v0.2 without changing the ten-paper core.
-- 2026-12-30 — Added visual-quality band assessment, updated cross-paper synthesis and worked examples, and began integrated remediation. PR remains Draft and unmerged.
+- 2026-12-30 — Added visual-quality band assessment, updated cross-paper synthesis and worked examples, closed all nine integrated-audit remediation items, and updated PR #1 body. PR remains Draft and unmerged pending user review.
