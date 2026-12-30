@@ -1,0 +1,103 @@
+# Search and Usage Ledger
+
+**Project:** VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911  
+**Last checked:** 2026-12-30 (+08:00)  
+**Status:** Existing searches inventoried; no new searches launched.
+
+## 1. Account balance snapshot
+
+### Consensus
+
+| Alias | Usage used | Remaining? | Current action |
+|---|---:|---|---|
+| C-1 — Primary | 55% | Yes | Existing sewing-process thread inspected; avoid making this the default for new searches |
+| C-2 — Consensus account B | 5% | Yes | Preferred for the next justified search allocation |
+| C-3 — Consensus account C | 0% | Yes | Preferred for the next justified search allocation |
+
+All three Consensus accounts have an empty root library and no extraction tables. C-1 has one unrelated-to-figure-storytelling sewing-process research thread. C-2 and C-3 have no threads.
+
+### Undermind
+
+| Alias | Existing workspaces | Usage state |
+|---|---:|---|
+| U-1 — Primary | 5 | No quota/usage inspection action is exposed by the connected Undermind tools |
+| U-2 — lyh1 | 0 | No quota/usage inspection action is exposed |
+| U-3 — Undermind | 0 | No quota/usage inspection action is exposed |
+
+All three Undermind accounts were oriented. Existing workspace material is concentrated in U-1. The absence of workspaces in U-2/U-3 is not evidence that those accounts have no search capacity.
+
+## 2. Existing Undermind deep searches
+
+### U-1 / Industrial Video Anomaly Detection
+
+All 13 searches were listed as completed. Three reports have been opened and examined in detail; the remaining reports are currently inventoried by title/status only.
+
+| Search | Folder | Status / finish | Inspection |
+|---|---|---|---|
+| Industrial temporal anomalies beyond appearance | 01-industrial-temporal-anomalies | Completed, 2026-11-23 | Report opened |
+| Real sewing machine process faults and temporal evidence | 02-sewing-machine-evidence | Completed, 2026-11-23 | Index only |
+| Autonomous robotic sewing and visual process feedback | 03-progress-and-process-understanding | Completed, 2026-12-11 | Related evidence map opened |
+| Latent-state-conditioned visual anomaly detection | 04-methods-and-evaluation | Completed, 2026-12-17 | Report opened |
+| Sewing feed sensing and workpiece-coordinate monitoring | 05-direct-sewing-feed-and-coordinate-sensing | Completed, 2026-12-27 | Index only |
+| Deformable fabric material coordinates and persistent correspondence | 06-deformable-material-correspondence | Completed, 2026-12-27 | Index only |
+| Physical process progress and causal temporal state representations | 07-physical-progress-and-causal-temporal-representations | Completed, 2026-12-27 | Index only |
+| Independent NAMCF novelty and inverse material-coordinate query red-team | 08-independent-namcf-red-team | Completed, 2026-12-27 | Index only |
+| Event-to-effect correspondence and missing-response VAD | 09-sewing-video-anomaly-detection | Completed, 2026-12-30 | Index only |
+| Contact-conditioned response omission in video anomaly detection | 09-sewing-video-anomaly-detection | Completed, 2026-12-30 | Index only |
+| Duration-aware temporal anomaly detection | 09-sewing-video-anomaly-detection | Completed, 2026-12-30 | Index only |
+| Absence-aware process video anomaly detection | 09-sewing-video-anomaly-detection | Completed, 2026-12-29 | Index only |
+| Sewing execution video anomaly detection methods | 09-sewing-video-anomaly-detection | Completed, 2026-12-29 | Report opened |
+
+The three opened reports are valuable for identifying industrial/VAD candidates and for understanding method families. Their original search goals are not figure-storytelling studies. The search reports must not be treated as completed figure analysis.
+
+### U-1 / ViTEo Method Innovation Research — Method-Blind
+
+Three completed searches were listed:
+- Video methods for appearance-normal process stalls
+- Material motion and deformable workpiece representations
+- Industrial process state under actuator-material decoupling
+
+These are adjacent ViTEo method-research materials, not current project scope. They may be used for candidate discovery or contextual contrasts only.
+
+### U-1 / ViTEo WP-001 Sewing Process Discovery
+
+Seven completed searches were listed:
+- Sewing execution physics and process disturbances
+- Additional sewing-execution phenomena beyond the nine-card taxonomy
+- Sewing-execution visual task prior art and adjacent task coverage
+- Feed stall and ineffective advancement — papers only
+- Unintended sewing path deviation — papers only
+- Passive RGB video C01 feed anomaly detection in sewing
+- C01 feed irregularity visual prior-art capability
+
+These are sewing-specific prior-art searches. Do not let their scope redefine the present project.
+
+## 3. Existing Consensus research
+
+| Account | Existing research | Date | Disposition |
+|---|---|---|---|
+| C-1 | Completed research thread: *Visual Detection of Abnormal Material Feed in Active Sewing: A Literature Reconstruction* | 2026-12-28 | Inspected; adjacent to ViTEo, not a figure/storytelling corpus |
+| C-2 | No threads | — | No existing thread material |
+| C-3 | No threads | — | No existing thread material |
+
+The C-1 thread contains a source-backed reconstruction of sewing-process literature and is useful only as a contextual source lead. It does not answer how strong VAD papers use figures or construct visual narrative.
+
+## 4. New-search record
+
+| Search ID | Account | Date | Query | Gap addressed | Result |
+|---|---|---|---|---|---|
+| — | — | — | No new searches launched | Existing-material inventory is not yet complete enough to define the final search gaps | — |
+
+## 5. Allocation policy for future searches
+
+1. A new search must name the specific evidence gap it addresses; do not repeat a broad VAD search merely to obtain more results.
+2. Prefer searching existing workspace libraries / saved materials before global search.
+3. For Consensus, allocate new searches primarily to C-2 and C-3 while C-1 is at 55% usage. Reassess usage before each substantial search.
+4. Do not force exact equal call counts. Balance should account for remaining usage, task suitability, account identity, and evidence value.
+5. For Undermind, the current searchable existing material is concentrated in U-1. If new searches become necessary, use distinct accounts for distinct non-overlapping questions where possible; do not duplicate the same large search across accounts just to equalize usage.
+6. Record account, exact query, date, purpose, result summary, and any usage information after every new search.
+7. If a connector exposes updated account usage or quota state, refresh this ledger before allocating a substantial batch.
+
+## 6. Current decision
+
+Do not launch broad new searches yet. WP-001 still needs a deduplicated candidate inventory across the relevant Undermind searches and an explicit assessment of which figure-storytelling questions remain unanswered. The likely gap is not generic VAD method discovery; it is contextual inspection of actual figures and the paper-level visual narrative in a carefully selected set of VAD papers. This remains a provisional gap statement until candidate overlap and relevant full-text/figure access are checked.
