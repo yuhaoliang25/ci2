@@ -1,7 +1,7 @@
 # WP-003 Handoff
 
 **Status:** IN_PROGRESS  
-**Last updated:** 2026-12-30 19:48 +08:00  
+**Last updated:** 2026-12-30 19:55 +08:00  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
 **PR:** https://github.com/yuhaoliang25/ci2/pull/1 (draft)  
@@ -16,25 +16,34 @@ Inspect actual figures in selected VAD papers in the context of the full paper. 
 - Read WP-003 Plan and current project authority files.
 - Updated the WP-003 execution plan with exact output paths, per-paper workflow, signed-PDF-link handling, and evidence standards.
 - Confirmed the WP-002 corpus v0.1 includes ten core papers and eight secondary papers; all ten core PDFs have returned available download links.
-- No PDF has yet been downloaded/opened and no figure has yet been inspected.
+- Completed PDF-backed visual inspection of CORE-01, CORE-02, and CORE-03 through Undermind's full-text reader, including figures, captions, and body-text references.
+- Created three case notes, a partial figure index, a preliminary cross-paper matrix, and an evidence-limitation log.
 
-## Current batch
+## Completed batch 1
 
-Batch 1 is CORE-01 to CORE-03:
-1. Hasan et al. (2016), *Learning Temporal Regularity in Video Sequences*.
-2. Liu et al. (2017/2018), *Future Frame Prediction for Anomaly Detection — A New Baseline*.
-3. Sultani et al. (2018), *Real-World Anomaly Detection in Surveillance Videos*.
+1. CORE-01 Hasan et al. (2016): main-paper Figures 1–12 and Table 1; supplementary Figures 13–37 summarized by family; filter-weight pages noted.
+2. CORE-02 Liu et al. (2018): Figures 1–8 and Tables 1–3.
+3. CORE-03 Sultani et al. (2018): Figures 1–9 and Tables 1–5.
 
-## Durable outputs to create
+## Next batch
 
-- `cases/CORE-01-HASAN16.md` through `cases/CORE-10-MULDE.md`
-- `FIGURE_INDEX.md`
-- `CROSS_PAPER_MATRIX.md`
+Batch 2 is CORE-04 to CORE-06:
+4. Gong et al. (2019), *Memorizing Normality to Detect Anomaly*.
+5. Georgescu et al. (2021), *Anomaly Detection in Video via Self-Supervised and Multi-Task Learning*.
+6. Liu et al. (2021), *Hybrid Video Anomaly Detection via Memory-Augmented Flow Reconstruction and Flow-Guided Frame Prediction*.
+
+## Durable outputs
+
+- `cases/CORE-01-HASAN16.md`
+- `cases/CORE-02-LIU17.md`
+- `cases/CORE-03-SULTANI18.md`
+- `FIGURE_INDEX.md` (partial)
+- `CROSS_PAPER_MATRIX.md` (preliminary batch 1)
 - `EVIDENCE_LIMITATIONS.md`
 
 ## Next authorized action
 
-Request fresh PDF links for CORE-01 to CORE-03, download the PDFs, open them, and inspect the complete figure sequence plus captions and body-text references. Write each case note immediately after its paper is analyzed.
+Use Undermind's full-text reader to inspect CORE-04 to CORE-06, one paper at a time to avoid output truncation. Write each case note immediately, then update the figure index, cross-paper matrix, and evidence limitations. Do not draw final field-wide conclusions until all core papers have been examined.
 
 ## Evidence discipline
 
