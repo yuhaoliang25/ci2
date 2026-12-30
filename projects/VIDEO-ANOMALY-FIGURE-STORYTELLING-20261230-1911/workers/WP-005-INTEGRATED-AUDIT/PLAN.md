@@ -16,9 +16,9 @@ user intent → account/library reuse → paper selection → actual figure anal
 
 - Project-root authority and user-brief files.
 - WP-001 account/workspace inventory, candidate pool, search/usage ledger, access gaps.
-- WP-002 selection rubric, candidate matrix, corpus v0.1, exclusion log, version record.
-- WP-003 ten case notes, figure index, cross-paper matrix, evidence limitations.
-- WP-004 visual narrative model, design principles, workflow, checklist, worked examples, skill outline.
+- WP-002 selection rubric, candidate matrix, corpus v0.2, exclusion log, version record, and handoff.
+- WP-003 ten core plus two supplementary case notes, figure index, cross-paper matrix, evidence limitations, and visual-quality band assessment.
+- WP-004 visual narrative model, design principles, workflow, checklist, seven worked examples, skill outline, and handoff.
 
 ## Path ownership
 
@@ -46,7 +46,8 @@ user intent → account/library reuse → paper selection → actual figure anal
 - Are duplicates, exclusions, and access limitations documented?
 
 ### C. Figure-analysis depth
-- Does every core paper have actual PDF-backed figure inspection rather than metadata-only summaries?
+- Do all ten core papers and selected supplementary contrast cases have actual PDF-backed figure inspection rather than metadata-only summaries?
+- Are the descriptive visual-quality bands applied consistently to inspected main-paper figures/tables and paper-level sequences?
 - Are figure numbers/pages, captions, and body references recorded?
 - Are direct observations distinguished from author interpretation?
 - Are selected examples, synthetic figures, aggregate results, and supplementary evidence distinguished?
@@ -78,7 +79,7 @@ user intent → account/library reuse → paper selection → actual figure anal
 2. Check each requirement in REQUIREMENT_LEDGER.md against actual evidence and output paths.
 3. Verify the WP-001 account balance and search ledger; ensure no unrecorded global search or unsupported quota claim.
 4. Verify WP-002 selection and corpus version against the candidate inventory and rubric.
-5. Read all ten WP-003 case notes and cross-check figure/page locators against FIGURE_INDEX.md.
+5. Read all ten core plus two supplementary WP-003 case notes; cross-check figure/page locators against FIGURE_INDEX.md and VISUAL_QUALITY_ASSESSMENT.md.
 6. Check that evidence limitations and figure-analysis provenance are honestly stated.
 7. Audit every WP-004 deliverable for evidence links, counterexamples, operational specificity, and internal consistency.
 8. Check cross-document terminology: VAD vs image anomaly, frame/event/region/track metrics, AUC vs localization, full-text availability vs figure inspection.
@@ -97,7 +98,8 @@ user intent → account/library reuse → paper selection → actual figure anal
 ## Acceptance criteria
 
 - Every user requirement has an evidence-backed disposition.
-- All ten core papers have case notes and traceable figure/page locators.
+- All ten core papers plus SEC-09/SEC-10 have case notes and traceable figure/page locators.
+- Main-paper visual-quality bands and paper-level sequence bands are evidence-backed and bounded.
 - Figure-analysis claims distinguish observation, interpretation, and inference.
 - The synthesis is operational and evidence-linked.
 - Search/account usage and access limitations are explicit.
@@ -107,4 +109,4 @@ user intent → account/library reuse → paper selection → actual figure anal
 
 ## Current execution boundary
 
-WP-001 and WP-002 are accepted; WP-003 and WP-004 are complete pending this audit. Begin by checking root authority and the requirement ledger, then read each evidence artifact in its authoritative package. Do not mark the project complete until the integrated audit and any necessary remediation are finished.
+WP-001 and WP-002 are accepted; WP-003 and WP-004 are complete pending this audit. The initial audit has found status drift, an incomplete Consensus thread inventory, stale usage data, and missing consistent visual-quality bands. Bounded remediation is underway. Re-read affected source files after each correction, update Requirement Disposition and Remediation Log, and do not mark the project complete until the final integrated consistency check passes.
