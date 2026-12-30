@@ -1,7 +1,7 @@
 # WP-002 Plan — Paper Corpus Selection
 
 **Role:** Designer  
-**Status:** PLANNED — rubric framing may proceed in parallel; final selection awaits WP-001 candidate deduplication and gap assessment.  
+**Status:** ACCEPTED — corpus version 0.1 frozen for WP-003 initial analysis.  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`
 
 ## Objective
@@ -80,4 +80,4 @@ Assess candidates across multiple dimensions; do not collapse them into one opaq
 
 ## Current execution boundary
 
-Only the selection framework may be drafted while WP-001 remains in progress. Do not freeze a corpus or promote papers to core status until WP-001 has deduplicated the candidate pool and finalized the evidence gaps.
+WP-001 has been accepted with a 34-DOI candidate inventory and explicit access-gap statement. WP-002 has frozen corpus version 0.1: ten core and eight secondary papers have connector-confirmed PDF download availability. Actual figure inspection has not occurred and is assigned to WP-003. Reopen this package only if WP-003 finds an inaccessible/unusable core PDF, a material coverage gap, or a bibliographic/publication-status error.
