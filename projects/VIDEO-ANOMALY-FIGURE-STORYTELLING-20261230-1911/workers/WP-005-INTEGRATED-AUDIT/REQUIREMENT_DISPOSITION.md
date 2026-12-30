@@ -17,4 +17,4 @@
 
 ## Acceptance gate
 
-R-09 remains partial until the final cross-document consistency check and PR-body update are verified. R-06 and R-08 are accepted with explicit boundaries/limitations; these are not hidden defects. No requirement is marked complete solely because its output file exists.
+All nine requirements have an evidence-backed disposition. R-06 and R-08 are accepted with explicit boundaries/limitations; these are not hidden defects. The project is ready for user review, but remains unmerged and the PR remains Draft until the user completion gate is satisfied.
