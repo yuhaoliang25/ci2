@@ -21,7 +21,7 @@ For every proposed figure, the author should be able to state:
 - **Inference:** What should the reader be able to conclude without guessing?
 - **Boundary:** What does this figure not establish?
 
-The last element is essential. The ten-paper sample repeatedly shows that a useful-looking plot can still be over-interpreted: a selected score trace is not dataset-wide evidence; an error heatmap is not a localization metric; a mean AUC does not imply every scenario improves.
+The last element is essential. The ten-paper core sample repeatedly shows that a useful-looking plot can still be over-interpreted: a selected score trace is not dataset-wide evidence; an error heatmap is not a localization metric; a mean AUC does not imply every scenario improves.
 
 ## 2. The reader's journey
 
@@ -60,7 +60,7 @@ A figure should be placed only after its prerequisites are established. For exam
 
 ## 4. Figure roles and their evidence contracts
 
-These roles recur in the ten-paper sample. One figure may combine roles, but each panel should have a clear purpose.
+These roles recur in the ten-paper core sample. One figure may combine roles, but each panel should have a clear purpose.
 
 ### 4.1 Problem / task figure
 
