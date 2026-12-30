@@ -1,6 +1,6 @@
 # Evidence Limitations — WP-003
 
-**Status:** Updated after Batch 1 (CORE-01 to CORE-03).  
+**Status:** Current — ten core cases plus two supplementary contrast cases (SEC-09/SEC-10).  
 **Purpose:** Preserve what was actually inspected, what remains unavailable, and which inferences must be bounded.
 
 ## 1. Inspection provenance
@@ -48,9 +48,9 @@ The full-text reader reports source as PDF and supplies figure-region locators. 
 4. **PDF link availability vs inspection:** A connector returning an available PDF link is not itself figure inspection.
 5. **Supplement scope:** Hasan's supplement is summarized by families; the other two supplied PDFs contained no supplement pages.
 6. **Color and scale:** Heatmaps/flow maps without explicit numeric keys cannot support quantitative comparisons from color intensity alone.
-7. **Cross-paper generalization:** Three papers are not enough to define the whole VAD field's visual conventions. The current matrix is explicitly preliminary.
+7. **Cross-paper generalization:** The ten-paper core plus two supplementary contrasts is a bounded sample, not a systematic census. It supports practical, evidence-linked lessons, not universal claims about the whole VAD field.
 
-## 4. Required checks in the next batch
+## 4. Initial Batch 1 follow-up checks (historical; completed in later batches)
 
 - Continue using the same record schema so case notes remain comparable.
 - Verify that figure numbers and PDF page locators match the paper version identified in WP-002.
@@ -120,3 +120,18 @@ Before final synthesis, verify:
 6. Synthetic conceptual plots are not treated as real-data validation.
 7. Caption/axis/scale inconsistencies are recorded as scientific clarity defects.
 8. Failure cases and counterexamples are included where available; absence of failure visualization is itself recorded.
+
+
+## 12. Supplementary contrast inspection boundary (SEC-09 and SEC-10)
+
+| Paper | Scope inspected | Specific limitations |
+|---|---|---|
+| SEC-09 Hu et al. (2025), *Noise-Resistant VAD* | Main-paper Figures 1–5 with captions and relevant method/experiment text | Fig. 1 compares different datasets/scenes, so raw sum-squared errors across columns are not directly comparable; Fig. 4 reports score-gap point values without uncertainty; Fig. 5 is one selected UCF-Crime video; Fig. 3 does not fully show the test-time update safeguard. |
+| SEC-10 Li et al. (2025), *Phys-AD* | Main-paper Figures 1–6 and Tables 3–5 | Fig. 4 caption conflicts with persistent/intermittent panel labels; Fig. 3's interaction catalogue is small and dense; Figs. 2 and 6 are conceptual/workflow diagrams, not model-performance evidence; selected examples do not establish category representativeness. |
+
+### Additional provenance and scope notes
+
+- SEC-09 and SEC-10 were added from existing Consensus-thread candidate leads and inspected through the PDF-backed Undermind full-text reader.
+- SEC-10 is video-based industrial physical-interaction anomaly detection. It is an adjacent contrast case, not a conventional surveillance-VAD core paper.
+- No raw PDF or screenshot crop was committed for either case.
+- The original ten-paper core set remains unchanged; the corpus version is 0.2 because two supplementary contrast cases were added.
