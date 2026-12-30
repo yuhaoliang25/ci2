@@ -23,6 +23,7 @@ user intent → account/library reuse → paper selection → actual figure anal
 ## Path ownership
 
 **Writable paths (WP-005 owns these):**
+- `../FINAL_RESEARCH_SYNTHESIS.md`
 - `workers/WP-005-INTEGRATED-AUDIT/PLAN.md`
 - `workers/WP-005-INTEGRATED-AUDIT/HANDOFF.md`
 - `workers/WP-005-INTEGRATED-AUDIT/AUDIT_REPORT.md`
@@ -81,7 +82,7 @@ user intent → account/library reuse → paper selection → actual figure anal
 4. Verify WP-002 selection and corpus version against the candidate inventory and rubric.
 5. Read all ten core plus two supplementary WP-003 case notes; cross-check figure/page locators against FIGURE_INDEX.md and VISUAL_QUALITY_ASSESSMENT.md.
 6. Check that evidence limitations and figure-analysis provenance are honestly stated.
-7. Audit every WP-004 deliverable for evidence links, counterexamples, operational specificity, and internal consistency.
+7. Audit every WP-004 deliverable and FINAL_RESEARCH_SYNTHESIS.md for evidence links, counterexamples, operational specificity, and internal consistency.
 8. Check cross-document terminology: VAD vs image anomaly, frame/event/region/track metrics, AUC vs localization, full-text availability vs figure inspection.
 9. Record every requirement's disposition: PASS / PARTIAL / FAIL / NOT APPLICABLE, with evidence path and reason.
 10. Record defects in REMEDIATION_LOG.md; fix only bounded, evidence-backed issues.
@@ -90,6 +91,7 @@ user intent → account/library reuse → paper selection → actual figure anal
 
 ## Required outputs
 
+- `../FINAL_RESEARCH_SYNTHESIS.md`: user-facing synthesis of findings, standout examples, practical workflow, and evidence boundaries.
 - `AUDIT_REPORT.md`: integrated assessment, findings, limitations, and completion recommendation.
 - `REQUIREMENT_DISPOSITION.md`: one row per requirement with status, evidence, and rationale.
 - `REMEDIATION_LOG.md`: defects, owners, corrections, verification, and residual issues.
@@ -109,4 +111,4 @@ user intent → account/library reuse → paper selection → actual figure anal
 
 ## Current execution boundary
 
-WP-001 and WP-002 are accepted; WP-003 and WP-004 are complete pending this audit. The audit found status drift, an incomplete Consensus thread inventory, stale usage data, and missing consistent visual-quality bands. All nine remediation items have been corrected and verified. The Requirement Disposition and Remediation Log are closed. The research/audit result is ready for user review; keep PR #1 Draft and unmerged until the user completion gate is satisfied.
+WP-001 and WP-002 are accepted; WP-003 and WP-004 are complete and audit-verified. The final research synthesis has been added at the project root. All nine remediation items and all nine requirement dispositions are closed. The research/audit result is ready for user review; keep PR #1 Draft and unmerged until the user completion gate is satisfied.
