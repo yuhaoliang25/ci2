@@ -21,12 +21,14 @@ Integrated audit of user-intent fidelity, corpus quality, figure-analysis depth,
 - Added SEC-09 Hu25 (direct VAD) and SEC-10 Phys-AD (adjacent video-based industrial physical-interaction anomaly detection) as supplementary cases without changing the ten-paper core.
 - Added descriptive visual-quality bands for inspected main-paper figures/tables and paper-level sequences.
 - Updated WP-004's narrative model, design principles, and worked examples with the two supplementary cases.
+- Created project-root FINAL_RESEARCH_SYNTHESIS.md as the user-facing integrated research result.
 - Updated project-root Requirement Ledger, Integration Plan, Charter status, and Master Control.
 - Updated PR #1 body to reflect the current research, limitations, and user-review boundary.
 - Closed remediation findings F-01 through F-09 and verified the final branch/PR state.
 
 ## Audit outputs
 
+- `../FINAL_RESEARCH_SYNTHESIS.md` — user-facing synthesis of findings, examples, workflow, and limitations.
 - `AUDIT_REPORT.md` — integrated assessment and final user-review recommendation.
 - `REQUIREMENT_DISPOSITION.md` — evidence-backed disposition for R-01 through R-09.
 - `REMEDIATION_LOG.md` — all nine remediation items closed.
@@ -43,7 +45,7 @@ Integrated audit of user-intent fidelity, corpus quality, figure-analysis depth,
 
 - Re-read corrected project-root authority files and affected WP-001–WP-004 source files.
 - Verified corpus v0.2, twelve case notes, figure index, cross-paper matrix, evidence limitations, and visual-quality bands.
-- Verified all six WP-004 synthesis outputs and seven worked examples.
+- Verified all six WP-004 synthesis outputs, seven worked examples, and the project-root FINAL_RESEARCH_SYNTHESIS.md.
 - Verified R-01 through R-09 have evidence-backed dispositions; R-06 and R-08 have explicit, non-blocking boundaries/limitations.
 - Re-fetched PR #1: Open, Draft, unmerged, based on main, with the intended research branch. Its changed-file list contains only this project and its work-package outputs.
 
