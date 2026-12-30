@@ -1,6 +1,6 @@
 # Integrated Audit Report — Video Anomaly Detection Figure Storytelling
 
-**Audit status:** IN_PROGRESS — substantive remediation applied; final consistency verification remains  
+**Audit status:** COMPLETE — integrated audit and remediation verified; ready for user review  
 **Audit date:** 2026-12-30 (+08:00)  
 **Auditor role:** WP-005 independent reviewer / executor  
 **Project branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
@@ -18,7 +18,7 @@ The project has produced substantial, relevant research rather than merely scaff
 
 The ten core cases span foundational temporal regularity and prediction, weak supervision, memory reconstruction, multi-task learning, hybrid motion/appearance, dataset/evaluation design, industrial VAD, frequency prioritization, and probabilistic density estimation. The evidence repeatedly supports a central conclusion: most sampled VAD papers use functional conventional graphics; stronger visual storytelling comes from figures that answer distinct reader questions in sequence, expose actual information dependencies, connect temporal/spatial evidence to ground truth, and preserve counterexamples and limitations.
 
-**The research substance is promising and close to user review, but the project is not yet ready to be marked complete.** The audit found stale and contradictory handoffs/status headers, an incomplete Consensus inventory, an outdated account-usage snapshot, and a gap between the rubric's visual-quality bands and the way case notes report figure quality. These are bounded and remediable.
+**The research substance and integrated project are ready for user review.** The audit found stale and contradictory handoffs/status headers, an incomplete Consensus inventory, an outdated account-usage snapshot, and inconsistent use of the rubric's visual-quality bands. All nine remediation items have now been closed through source corrections, rereads, dependent-file reconciliation, and a final PR-state check. The remaining caveats are explicit research-scope and inspection-provenance limits, not unresolved defects.
 
 ## 2. Audit scope and evidence inspected
 
@@ -105,15 +105,26 @@ These were status-hygiene failures, not evidence that the underlying work did no
 
 ## 4. Overall completion decision
 
-**Current decision: NOT YET COMPLETE — final consistency verification remains.**
+**Current decision: READY FOR USER REVIEW — integrated audit complete.**
 
-The following have been completed and recorded:
-1. Consensus inventory and account-usage ledger reflect the current connected-account state;
-2. stale handoffs/status headers are reconciled with actual outputs;
-3. SEC-09/SEC-10 and visual-quality bands are recorded with figure/page evidence;
-4. Requirement Disposition records evidence-backed outcomes and explicit limitations;
-5. PR #1 body has been updated and remains Draft/unmerged.
+Verified outcomes:
+1. Consensus inventory and account-usage ledger reflect the current connected-account state.
+2. WP-001–WP-004 handoffs, plans, corpus records, figure indexes, matrices, and evidence limitations are reconciled.
+3. SEC-09/SEC-10 and visual-quality bands are recorded with figure/page evidence.
+4. All nine requirements have evidence-backed dispositions; R-06 and R-08 carry explicit, non-blocking boundaries/limitations.
+5. All nine remediation items are closed.
+6. PR #1 body is current; a fresh GitHub check confirmed the PR remains Open, Draft, unmerged, and based on main. Its changed-file list contains only this project folder and its work-package outputs.
 
-The remaining gate is a final cross-document consistency check, including a fresh GitHub PR/head-state verification and re-reading the corrected authority files.
+**Completion boundary:** The research/audit work is ready for user review. Do not merge or mark the user-review gate satisfied until the user has reviewed the integrated result.
 
 Even after those conditions pass, keep PR #1 Draft and unmerged until the user has reviewed the integrated result and the completion gate is explicitly satisfied.
+
+
+## 5. Final verification record
+
+- Re-read the current project-root authority files and the corrected WP-001–WP-005 Plans/Handoffs.
+- Re-read the updated corpus v0.2, Corpus Version Record, WP-003 Figure Index, Cross-Paper Matrix, Evidence Limitations, and Visual Quality Assessment.
+- Verified the WP-004 synthesis headers and additions for SEC-09/SEC-10; seven worked examples are present.
+- Verified Requirement Disposition contains one outcome for each R-01 through R-09 and that the remediation log closes F-01 through F-09.
+- Re-fetched PR #1 and confirmed it is Open, Draft, unmerged, on the intended branch with base main. The changed-file list contains only project-root and WP-001–WP-005 files within this project.
+- No broad global literature search was launched; no raw PDF or screenshot archive was claimed.
