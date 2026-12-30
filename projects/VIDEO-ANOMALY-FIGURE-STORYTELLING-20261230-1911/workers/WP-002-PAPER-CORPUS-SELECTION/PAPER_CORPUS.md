@@ -46,6 +46,10 @@ These papers are retained for selected figure roles or cross-paper comparison. T
 | SEC-02 | Liu et al., *Rethinking Metrics and Benchmarks of Video Anomaly Detection* | arXiv 2025 | [10.48550/arXiv.2505.19022](https://doi.org/10.48550/arXiv.2505.19022) | Metric and benchmark critique | Available |
 | SEC-03 | Rashvand et al., *From Frames to Events: Rethinking Evaluation in Human-Centric Video Anomaly Detection* | arXiv 2026 | [10.48550/arXiv.2604.09327](https://doi.org/10.48550/arXiv.2604.09327) | Event-level localization and evaluation | Available |
 | SEC-04 | Yuan et al., *O-VAD: Industrial Video Anomaly Detection through Object-Centric Tracking and Reasoning* | arXiv 2026 | [10.48550/arXiv.2607.18142](https://doi.org/10.48550/arXiv.2607.18142) | Recent object-centric industrial VAD and reasoning | Available |
+| SEC-05 | Park et al., *Learning Memory-Guided Normality for Anomaly Detection* | CVPR 2020 | [10.48550/arXiv.2003.13228](https://doi.org/10.48550/arXiv.2003.13228) | Memory-guided normality; contrast with MemAE | Available |
+| SEC-06 | Nguyen & Meunier, *Anomaly Detection in Video Sequence With Appearance-Motion Correspondence* | ICCV 2019 | [10.1109/ICCV.2019.00136](https://doi.org/10.1109/ICCV.2019.00136) | Appearance-motion correspondence; useful alternative visual decomposition | Available |
+| SEC-07 | Cai et al., *Appearance-Motion Memory Consistency Network for Video Anomaly Detection* | AAAI 2021 | [10.1609/aaai.v35i2.16177](https://doi.org/10.1609/aaai.v35i2.16177) | Dual appearance/motion memory and consistency | Available |
+| SEC-08 | Cho et al., *Unsupervised Video Anomaly Detection via Normalizing Flows with Implicit Latent Features* | Pattern Recognition 2022 | [10.1016/j.patcog.2022.108703](https://doi.org/10.1016/j.patcog.2022.108703) | Probabilistic normalizing-flow method; distinct family | Available |
 
 ## 4. Deferred high-value candidates — access dependent
 
