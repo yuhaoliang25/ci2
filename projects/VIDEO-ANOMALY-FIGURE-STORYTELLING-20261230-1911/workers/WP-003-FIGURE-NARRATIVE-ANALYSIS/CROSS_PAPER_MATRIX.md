@@ -130,3 +130,45 @@ These questions remain open until the other seven core cases are inspected.
 ### What remains untested
 
 The corpus still lacks CORE-07 to CORE-10. The dataset/benchmark story is currently represented mainly by Sultani and Georgescu; industrial VAD and recent density estimation remain uninspected. No final field-wide claim should be made until those cases are analyzed.
+
+
+---
+
+## 7. Batch 3 update — CORE-07 and CORE-08
+
+### Added paper-level patterns
+
+| Dimension | CORE-07 Street Scene (2020) | CORE-08 IPAD (2024) |
+|---|---|---|
+| Paper type | Dataset + evaluation protocol | Industrial VAD dataset + method |
+| Opening visual | Single street-camera frame grounds the scene | Surveillance vs industrial examples motivate domain shift |
+| Dataset story | Dataset comparison table, anomaly-class counts, patch and foreground-feature illustrations | Device grid, normal/abnormal examples, dataset comparison, scenario train/test bars |
+| Method story | Baseline patch and foreground-mask features | Synthetic pretraining, real fine-tuning, periodic memory, reconstruction decoder |
+| Evaluation story | Track/region ROC vs traditional frame/pixel ROC | Scenario-level AUC, transfer configurations, component ablation |
+| Qualitative evidence | Correct detection, false positive, and metric-disagreement examples | Score traces for anomalies and normal appearance variations |
+| Failure/counterexample | Frame-level criterion can count a spatially wrong detection as correct; shadow false positive | Caption/axis mismatch; scenario-level counterexamples; no explicit failure figure |
+| Visual narrative emphasis | Why the benchmark's evaluation unit matters | Why industrial periodicity and synthetic-to-real adaptation matter |
+
+### New cross-paper observations
+
+1. **Dataset papers need a distinct visual argument, not only a dataset-size table.** Street Scene uses scene grounding, dataset comparison, anomaly taxonomy, and evaluation examples. IPAD adds device examples, normal-variation examples, and scenario distribution. These are different but complementary ways to make a benchmark concrete.
+2. **A single frame can ground a scene but cannot establish diversity.** Street Scene's Fig. 1 makes the camera view legible, but the paper still uses one fixed camera/scene. IPAD's device grid better communicates equipment variety, but it still has only four real scenarios. Frame count must not be mistaken for scene diversity.
+3. **Evaluation-protocol papers benefit from paired metric and counterexample visuals.** Street Scene's Figures 4–5 show different ROC criteria; Figures 7–8 demonstrate why they disagree. This is a strong pattern for papers arguing that a metric is misleading.
+4. **Industrial VAD can make normal variation part of the task definition.** IPAD's Fig. 2 explicitly shows lighting change and camera jitter as normal. This visualizes what the method should ignore, rather than only showing anomalies.
+5. **Dataset statistics need semantic and operational context.** Street Scene's class counts and IPAD's scenario distribution answer different questions. Neither alone describes event duration, spatial location, annotation quality, or physical diversity.
+6. **Caption/axis mismatches are serious scientific-communication defects.** IPAD Fig. 3's caption says percentage while axes encode frame counts. The error is small in appearance but changes what the reader thinks is measured.
+7. **Strong means can hide scenario weaknesses.** IPAD Table 2 reports the best mean AUC but not the best result in every scenario; the paper would benefit from a paired failure example for a weak scenario.
+8. **A benchmark's evaluation unit must be made explicit.** Street Scene distinguishes track-, region-, frame-, and pixel-level outcomes. This is more informative than reporting a single AUC without showing what counts as a detection.
+
+### Updated provisional reusable principles
+
+- A benchmark paper should visually explain scene, data composition, annotation units, and evaluation logic as separate but connected questions.
+- Show normal variation when the method is expected to ignore it; this makes invariance claims testable.
+- Use paired ROC/metric plots and concrete counterexamples when arguing that an evaluation criterion is flawed.
+- Make the chart's measured quantity identical in the caption, axis, and body text.
+- Distinguish dataset scale from physical-scene, device, or event diversity.
+- Include scenario-level results and failure examples alongside averages.
+
+### What remains untested
+
+The remaining core papers are INFP (CORE-09) and MULDE (CORE-10). These will test whether the current patterns hold for recent industrial frequency-prioritization and multiscale density-estimation methods. We still need to assess whether the core corpus contains exemplary visual storytelling or mainly functional scientific communication.
