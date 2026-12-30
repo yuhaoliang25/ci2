@@ -171,3 +171,43 @@ Case note: `cases/CORE-07-STREET-SCENE.md`.
 | Table 4 | 8 | Periodic component, memory, and sliding-window ablation |
 
 Case note: `cases/CORE-08-IPAD.md`.
+
+
+## CORE-09 — Yu et al. (2025), *INFP*
+
+| ID | PDF page | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 1 | Conventional vs industrial VAD problem framing |
+| Fig. 2 | 2 | Frequency-domain motivation: high-frequency energy and magnitude spectra |
+| Fig. 3 | 3 | Frequency-prioritized encoder–decoder architecture |
+| Table 1 | 5 | 16-scenario IPAD benchmark comparison |
+| Table 2 | 5 | Fusion and trajectory-filter ablation |
+| Fig. 4 | 5 | S01 ROC curves for ablation variants |
+| Fig. 5 | 6 | Product anomaly examples with prediction-error heatmaps |
+| Fig. 6 | 6 | Frame-level anomaly-score timeline |
+| Fig. 7 | 7 | Low-light robustness curves across four real scenarios |
+
+Case note: `cases/CORE-09-INFP.md`.
+
+## CORE-10 — Micorek et al. (2024), *MULDE*
+
+| ID | PDF page | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 2 | Training/testing and object-/frame-centric MULDE overview |
+| Fig. 2 | 3 | Negative log-density vs gradient-norm conceptual comparison |
+| Algorithm 1 | 5 | Multiscale denoising-score-matching training procedure |
+| Table 1 | 6 | Object-centric VAD benchmark comparison |
+| Table 2 | 7 | Frame-centric VAD benchmark comparison |
+| Table 3 | 7 | Regularization-strength ablation |
+| Fig. 3 | 7 | Regularized vs unregularized anomaly-score timeline |
+| Fig. 4 | 8 | Single noise scale vs GMM aggregation |
+| Table 4 | 8 | Hidden-layer depth/width ablation |
+| Supplement Table S1 | 11 | Expanded frame-centric benchmark comparison |
+| Supplement Fig. S1 | 12 | Synthetic multiscale density illustration |
+| Supplement Table S2 | 12 | Feature-extractor comparison |
+| Supplement Figs. S2–S3 | 13 | Multi-video score traces |
+| Supplement Tables S3–S4 | 14 | Object-centric feature combinations |
+| Supplement Table S5 | 14 | Region-/track-based localization metrics |
+| Supplement Table S6 | 15 | Number-of-noise-scales ablation |
+
+Case note: `cases/CORE-10-MULDE.md`.
