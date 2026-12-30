@@ -1,8 +1,8 @@
 # Visual Narrative Model for Video Anomaly Detection Papers
 
 **WP:** WP-004  
-**Status:** Draft v0.1, grounded in ten core paper cases  
-**Evidence base:** WP-003 case notes CORE-01–CORE-10, cross-paper matrix, figure index, evidence limitations  
+**Status:** Draft v0.2, grounded in ten core cases plus two supplementary contrasts  
+**Evidence base:** WP-003 case notes CORE-01–CORE-10 and SEC-09/SEC-10, cross-paper matrix, figure index, evidence limitations  
 **Purpose:** Provide a model for planning the visual argument of a VAD paper. This is not a fixed figure template; the order and number of figures must follow the paper's contribution and evidence.
 
 ## 1. Core idea: a paper's figures form an argument
