@@ -1,7 +1,7 @@
 # Figure Design Principles for VAD Academic Papers
 
 **WP:** WP-004  
-**Status:** Draft v0.1  
+**Status:** Draft v0.2  
 **Evidence base:** Ten core VAD paper case notes (WP-003 CORE-01–CORE-10), plus supplementary contrast cases SEC-09/SEC-10  
 **Use:** Apply these principles when planning, drawing, captioning, and reviewing figures. They are evidence-backed heuristics, not universal aesthetic laws.
 
