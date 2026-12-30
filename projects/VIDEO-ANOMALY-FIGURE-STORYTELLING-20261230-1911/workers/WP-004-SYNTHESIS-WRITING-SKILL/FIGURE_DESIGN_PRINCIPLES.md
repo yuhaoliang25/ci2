@@ -2,7 +2,7 @@
 
 **WP:** WP-004  
 **Status:** Draft v0.1  
-**Evidence base:** Ten core VAD paper case notes (WP-003 CORE-01–CORE-10)  
+**Evidence base:** Ten core VAD paper case notes (WP-003 CORE-01–CORE-10), plus supplementary contrast cases SEC-09/SEC-10  
 **Use:** Apply these principles when planning, drawing, captioning, and reviewing figures. They are evidence-backed heuristics, not universal aesthetic laws.
 
 ## 1. Start from the scientific claim, not the drawing tool
@@ -280,4 +280,14 @@ The paper's visual story is strong only when the reader can inspect the evidence
 | Ablation | Liu18 Fig. 5; Liu21 Table 2; IPAD Table 4 | Georgescu Table 4 has factor confounding |
 | Robustness | IPAD Fig. 6; INFP Fig. 7 | No uncertainty/limited perturbation details |
 | Failure/counterexamples | Sultani Fig. 7; Liu21 Fig. 7; Street Scene Figs. 7–8 | Many papers have no dedicated failure figures |
-| Semantic consistency | IPAD Fig. 3; MULDE Fig. 4; Hasan Figs. 8–11 | Axis/legend mismatches alter scientific interpretation |
+| Semantic consistency | IPAD Fig. 3; MULDE Fig. 4; Hasan Figs. 8–11; Phys-AD Fig. 4 | Axis/legend/caption mismatches alter scientific interpretation |
+| Nuisance-driven problem framing | IPAD Fig. 2; Hu25 Fig. 1 | Show the normal nuisance condition and its effect on model outputs before claiming robustness |
+| Physical interaction and temporal failure | Phys-AD Figs. 1 and 4 | For process video, show object → interaction → outcome and distinguish persistent from intermittent failure; keep this as an adjacent-domain lesson where task definitions differ |
+
+
+## 22. Supplementary case evidence (corpus v0.2)
+
+- **Hu et al. (2025), SEC-09:** Fig. 1 supports Principle 5 and Principle 10 by showing how normal background noise can produce large reconstruction errors; Fig. 2 supports Principle 3 by making the prediction-to-reconstruction dependency explicit; Fig. 3 supports the recommendation to expose intermediate memory weights. Boundary: the columns show different datasets/scenes, so raw error totals are not directly comparable across columns.
+- **Li et al. (2025), SEC-10 / Phys-AD:** Fig. 1 supports task-first visual framing for physical-interaction video; Fig. 4 supports explicit temporal failure taxonomy. Boundary: this is video-based industrial physical-interaction anomaly detection, not a conventional surveillance-VAD benchmark. Fig. 4 also contains a caption/panel-label mismatch, reinforcing Principle 17.
+
+The additional cases extend the evidence base; they do not justify a universal VAD figure template.
