@@ -16,11 +16,12 @@ Select a defensible and diverse corpus of strong VAD papers for contextual figur
 - Located and read the upstream Search-Augmented Research investigation work-package template and its worker-plan, handoff, integration, evidence-record, and requirement-ledger templates.
 - Updated the WP-002 Plan with exact path ownership, inputs, boundaries, and acceptance criteria.
 - Created `SELECTION_RUBRIC.md`, separating scientific/corpus value from actual-figure visual-communication value.
+- Created `CANDIDATE_MATRIX.md` with a provisional classification of the 34-DOI candidate pool into general VAD, industrial/process VAD, adjacent image/process tasks, and surveys. Potential figure roles are explicitly hypotheses pending actual paper inspection.
 - Defined eligibility classes, evidence dimensions, actual-figure inspection criteria, teaching-value/contrast logic, and corpus freeze/change policy.
 
 ## Not completed
 
-- No candidate matrix has been finalized.
+- The initial candidate matrix is drafted but not finalized; bibliographic verification, access checks, and stratum coverage review remain.
 - No paper has been selected as core or contrast.
 - No bibliographic or venue verification pass has been completed for the full candidate pool.
 - No actual figure has been inspected.
@@ -34,6 +35,7 @@ Final corpus selection depends on WP-001's DOI/title deduplication, candidate co
 
 - `workers/WP-002-PAPER-CORPUS-SELECTION/PLAN.md`
 - `workers/WP-002-PAPER-CORPUS-SELECTION/SELECTION_RUBRIC.md`
+- `workers/WP-002-PAPER-CORPUS-SELECTION/CANDIDATE_MATRIX.md`
 
 ## Next authorized action
 
