@@ -125,3 +125,15 @@ These searches queried the already-saved workspace library, not the global schol
 - Continual learning: Dos22.
 
 The library searches improved breadth but do not establish that the library has been exhausted. They are semantic retrieval over the bounded existing library, not a coverage-complete systematic search.
+
+
+### Additional existing-library searches across adjacent workspaces
+
+Two further searches were run against the existing reference libraries of the ViTEo workspaces. They are still library retrieval, not global literature searches.
+
+| Search ID | Workspace | Search type | Query intent | Result |
+|---|---|---|---|---|
+| LIB-03 | ViTEo Method Innovation Research — Method-Blind (`64cedb64-8c14-4ac6-89c3-c0fe6f23848b`) | `library` | Retrieve video anomaly detection and industrial process anomaly papers already saved in the workspace | 30-result page; mostly repeats of U-1 Industrial VAD candidates, plus several additional VAD leads |
+| LIB-04 | ViTEo WP-001 Sewing Process Discovery (`37119575-d8aa-4797-ade0-5e47c2dbc683`) | `library` | Retrieve video anomaly detection / industrial process anomaly papers already saved in the workspace | 30-result page; repeats IPAD/INFP and adds process/industrial candidates and survey leads |
+
+A further metadata lookup was made for selected new leads (including Kiran et al. 2018, Choudhry et al. 2023, Zhang et al. 2023, and Yuan et al. 2026). One returned cite key from another workspace did not resolve in the main Industrial VAD workspace; cite keys are workspace-scoped and must not be transferred across workspaces.
