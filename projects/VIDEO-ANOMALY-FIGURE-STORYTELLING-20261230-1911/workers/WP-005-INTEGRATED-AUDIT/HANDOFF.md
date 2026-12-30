@@ -1,10 +1,10 @@
 # WP-005 Handoff
 
-**Status:** IN_PROGRESS — substantive audit completed; bounded remediation largely applied; final consistency check remains.  
+**Status:** COMPLETE_PENDING_USER_REVIEW  
 **Last updated:** 2026-12-30 (+08:00)  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
-**PR:** https://github.com/yuhaoliang25/ci2/pull/1 (Draft, unmerged)
+**PR:** https://github.com/yuhaoliang25/ci2/pull/1 (Open, Draft, unmerged)
 
 ## Scope
 
@@ -12,46 +12,41 @@ Integrated audit of user-intent fidelity, corpus quality, figure-analysis depth,
 
 ## Completed audit work
 
-- Read project-root authority files and the full WP-001–WP-005 Plans/Handoffs needed for the integrated audit.
-- Read the ten core case notes, the two supplementary contrast cases, WP-003 figure index/cross-paper matrix/evidence limitations, and WP-004 synthesis outputs.
-- Rechecked actual figure evidence through targeted PDF-backed reader queries for IPAD, MULDE, Street Scene, and Georgescu; confirmed the specific caption/axis/window issues recorded in the case corpus.
-- Refreshed Consensus inventory across all three accounts: five existing threads (2/2/1), not the stale 1/0/0 record. Root libraries remain empty.
+- Read project-root authority files and the WP-001–WP-005 Plans/Handoffs needed for the integrated audit.
+- Read ten core case notes, two supplementary contrast cases, WP-003 figure index/cross-paper matrix/evidence limitations, and WP-004 synthesis outputs.
+- Rechecked selected PDF-backed figure evidence for IPAD, MULDE, Street Scene, and Georgescu; confirmed the specific caption/axis/window issues recorded in the case corpus.
+- Refreshed Consensus inventory across all three accounts: five existing threads (2/2/1); root libraries remain empty.
 - Refreshed Consensus usage: Primary 83%, account B 31%, account C 22%. No new global search was launched.
-- Identified and recorded stale handoffs/status headers, the missing consistent visual-quality bands, and the discrepancy between the planned raw-PDF download procedure and actual PDF-backed reader inspection.
-- Created the audit report, requirement disposition, and remediation log before correcting source files.
-- Updated WP-001 account/thread/usage records, candidate leads, and access-gap assessment.
-- Updated WP-002 to corpus v0.2: ten-paper core retained; SEC-09 Hu25 and SEC-10 Phys-AD added as bounded secondary contrasts. Reconciled WP-002 handoff, candidate matrix, corpus version record, exclusion log, and plan.
-- Updated WP-003 plan, handoff, figure index, cross-paper matrix, and evidence limitations for twelve analyzed cases.
-- Created VISUAL_QUALITY_ASSESSMENT.md with descriptive bands for inspected main-paper figures/tables and paper-level sequences.
-- Updated WP-004 model, principles, worked examples, plan, and handoff with SEC-09/SEC-10 evidence.
+- Recorded and corrected stale handoffs/status headers, incomplete Consensus inventory, outdated usage data, and missing consistent visual-quality bands.
+- Added SEC-09 Hu25 (direct VAD) and SEC-10 Phys-AD (adjacent video-based industrial physical-interaction anomaly detection) as supplementary cases without changing the ten-paper core.
+- Added descriptive visual-quality bands for inspected main-paper figures/tables and paper-level sequences.
+- Updated WP-004's narrative model, design principles, and worked examples with the two supplementary cases.
 - Updated project-root Requirement Ledger, Integration Plan, Charter status, and Master Control.
+- Updated PR #1 body to reflect the current research, limitations, and user-review boundary.
+- Closed remediation findings F-01 through F-09 and verified the final branch/PR state.
 
-## Current audit outputs
+## Audit outputs
 
-- `AUDIT_REPORT.md`
-- `REQUIREMENT_DISPOSITION.md`
-- `REMEDIATION_LOG.md`
+- `AUDIT_REPORT.md` — integrated assessment and final user-review recommendation.
+- `REQUIREMENT_DISPOSITION.md` — evidence-backed disposition for R-01 through R-09.
+- `REMEDIATION_LOG.md` — all nine remediation items closed.
 
-## Current evidence boundary
+## Final evidence boundary
 
 - The ten-paper core plus two supplementary contrast cases is a bounded sample, not a systematic census of all VAD literature.
 - SEC-10 is video-based industrial physical-interaction anomaly detection, not conventional surveillance VAD.
-- Figure inspection used the PDF-backed Undermind full-text reader and page-region locators. Raw PDFs and screenshot crops are not archived in GitHub.
-- No broad global search was launched. Existing Consensus threads were used as candidate-discovery sources, not figure-storytelling evidence.
+- Figure inspection used Undermind's PDF-backed full-text reader and page-region locators. Raw PDFs and screenshot crops are not archived in GitHub.
+- No broad global literature search was launched. Existing Consensus threads were candidate-discovery sources, not direct figure-storytelling evidence.
 - The skill-module outline remains a proposal only; no skill has been installed or adopted.
 
-## Next authorized action
+## Final verification
 
-1. Re-read the corrected root authority files and affected WP-001–WP-004 source files individually; verify no stale status remains.
-2. Reconcile the audit report, Requirement Disposition, and Remediation Log with the reread evidence.
-3. Update PR #1 body to reflect the current corpus, figure analysis, synthesis, audit, and limitations.
-4. Fetch PR metadata and changed-file list again; confirm branch, head SHA, Draft state, and no merge to main.
-5. Run one final cross-document consistency pass. If no critical defect remains, state that the project is ready for user review but keep the PR Draft and unmerged pending the user's completion gate.
+- Re-read corrected project-root authority files and affected WP-001–WP-004 source files.
+- Verified corpus v0.2, twelve case notes, figure index, cross-paper matrix, evidence limitations, and visual-quality bands.
+- Verified all six WP-004 synthesis outputs and seven worked examples.
+- Verified R-01 through R-09 have evidence-backed dispositions; R-06 and R-08 have explicit, non-blocking boundaries/limitations.
+- Re-fetched PR #1: Open, Draft, unmerged, based on main, with the intended research branch. Its changed-file list contains only this project and its work-package outputs.
 
-## Stop / escalation conditions
+## Handoff boundary
 
-- Do not mark a requirement PASS because a file exists.
-- Do not describe PDF-backed reader inspection as local PDF download or screenshot archival.
-- Do not claim a reusable skill was installed; WP-004 produced only a proposal.
-- Do not claim exhaustive coverage of the entire VAD field.
-- Do not merge the PR or mark the project complete before the user has the opportunity to review the integrated result.
+The research and integrated audit are complete enough for user review. Keep PR #1 Draft and unmerged until the user has reviewed the integrated result and explicitly satisfies the completion gate. Do not autonomously merge or declare the user's review complete.
