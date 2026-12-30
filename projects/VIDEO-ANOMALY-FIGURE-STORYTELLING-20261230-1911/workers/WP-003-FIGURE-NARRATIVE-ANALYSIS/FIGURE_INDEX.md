@@ -1,7 +1,7 @@
 # Figure Index — WP-003
 
-**Status:** Partial index; Batch 1 complete (CORE-01 to CORE-03).  
-**Corpus:** Version 0.1.  
+**Status:** Complete for the ten-paper core and two supplementary contrast cases (12 analyzed cases).  
+**Corpus:** Version 0.2 (core v0.1 retained).  
 **Locator convention:** PDF page is 1-indexed. Figures/tables are indexed as printed in the source paper.
 
 ## CORE-01 — Hasan et al. (2016), *Learning Temporal Regularity in Video Sequences*
@@ -69,7 +69,7 @@ Case note: `cases/CORE-02-LIU17.md`.
 
 Case note: `cases/CORE-03-SULTANI18.md`.
 
-## Indexing rules for remaining cases
+## Indexing convention
 
 - Preserve the paper's printed figure/table numbers; do not renumber figures based on PDF page order.
 - Include main-paper figures and tables; supplementary materials should be listed separately and labeled as such.
@@ -211,3 +211,32 @@ Case note: `cases/CORE-09-INFP.md`.
 | Supplement Table S6 | 15 | Number-of-noise-scales ablation |
 
 Case note: `cases/CORE-10-MULDE.md`.
+
+
+## SEC-09 — Hu et al. (2025), *Noise-Resistant Video Anomaly Detection via RGB Error-Guided Multiscale Predictive Coding and Dynamic Memory*
+
+| ID | PDF page (printed page) | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 1 (19109) | Ground-truth frames and RGB reconstruction-error maps across normal/abnormal examples |
+| Fig. 2 | 3 (19111) | EG-MPC prediction stage and DMM-augmented reconstruction architecture |
+| Fig. 3 | 5 (19113) | DMM similarity, aggregation, and selective-update weight matrices |
+| Fig. 4 | 7 (19115) | Avenue/ShanghaiTech score-gap comparison |
+| Fig. 5 | 7 (19115) | UCF-Crime burglary score traces aligned with sampled frames and ground-truth intervals |
+
+Case note: `cases/SEC-09-HU25.md`.
+
+## SEC-10 — Li et al. (2025), *Physics-Grounded Anomaly Detection (Phys-AD)*
+
+| ID | PDF page | Figure/table role |
+|---|---:|---|
+| Fig. 1 | 1 | Object → interaction → dynamic anomaly examples |
+| Fig. 2 | 2 | Conceptual Perceive → Interact → Reason task model |
+| Fig. 3 | 4 | Object-specific interaction catalogue |
+| Fig. 4 | 4 | Persistent versus intermittent failure examples |
+| Fig. 5 | 5 | Robot-arm and motor-based video collection setup |
+| Fig. 6 | 6 | LLM-assisted annotation and VLM/LLM evaluation pipeline |
+| Table 3 | 5 | Dataset scale and split |
+| Table 4 | 7 | Video-level AUROC by category and method |
+| Table 5 | 8 | PAEval classification, description, and explanation components |
+
+Case note: `cases/SEC-10-PHYSAD25.md`. This is video-based industrial physical-interaction anomaly detection, retained as an adjacent contrast case rather than conventional surveillance VAD.
