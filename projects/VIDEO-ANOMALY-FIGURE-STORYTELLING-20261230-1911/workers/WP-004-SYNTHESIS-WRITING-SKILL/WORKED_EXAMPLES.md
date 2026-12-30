@@ -1,7 +1,7 @@
 # Worked Examples — Planning Better VAD Figures and Visual Sequences
 
 **WP:** WP-004  
-**Status:** Draft v0.1  
+**Status:** Draft v0.2  
 **Purpose:** Demonstrate how to turn a scientific claim into a figure brief and a paper-level visual sequence. These are original design plans inspired by the lessons of the ten core cases and two supplementary contrast cases; they do not reproduce copyrighted figure assets.
 
 ## Example 1 — Future-frame prediction: make the prediction error inspectable
