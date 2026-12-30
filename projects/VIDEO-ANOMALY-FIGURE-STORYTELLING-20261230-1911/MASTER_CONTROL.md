@@ -48,7 +48,7 @@ Read first:
 |---|---|---|---|
 | WP-001 — Existing research-material inventory | Inspect connected account libraries, workspaces, saved searches, collections, and usage state | Accepted (34 unique DOI candidates; limitations recorded) | None |
 | WP-002 — Paper corpus selection | Build a traceable, diverse paper set for visual analysis | Accepted (corpus v0.1: 10 core + 8 secondary) | WP-001 |
-| WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | In progress (8/10 core cases inspected; batch 4 next) | WP-002 corpus v0.1 |
+| WP-003 — Figure and narrative case analysis | Analyze actual figures in full-paper context | Complete pending integrated audit (10/10 core cases) | WP-002 corpus v0.1 |
 | WP-004 — Cross-paper synthesis and writing-skill translation | Produce reusable principles, procedures, and evidence-backed examples | Planned | WP-003, with early synthesis notes allowed during analysis |
 | WP-005 — Integrated audit and handoff | Check coverage, provenance, balance, consistency, and usability | Planned | WP-001–WP-004 |
 
@@ -81,7 +81,7 @@ Status meanings:
 
 ## 6. Current next action
 
-Execute WP-003 batch 4 (CORE-09 and CORE-10): inspect the recent industrial frequency-prioritization paper and the multiscale density-estimation paper. Persist case notes and update the figure index, cross-paper matrix, and limitations. Then perform the integrated audit before drafting the final research synthesis.
+Draft WP-004's paper-level visual narrative model, then figure design principles, planning workflow, review checklist, worked examples, and skill-module outline. Link each principle to multiple case notes and preserve counterexamples. WP-005 will audit the integrated synthesis against the ten-paper evidence and user requirements.
 
 ## 7. Change log
 
