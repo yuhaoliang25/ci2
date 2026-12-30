@@ -1,7 +1,7 @@
 # WP-001 Plan — Existing Research-Material Inventory
 
 **Role:** Executor (the initial package design is inherited; this instance is executing it)  
-**Status:** IN_PROGRESS  
+**Status:** ACCEPTED  
 **Priority:** First execution package  
 **Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`
 
@@ -78,4 +78,4 @@ The connected tools expose multiple account links. Identify accounts by link ide
 
 ## Current execution boundary
 
-Initial account/workspace inventory and candidate discovery have been persisted. Four semantic searches have been run against existing Undermind workspace libraries; no global literature search has been launched. Selected existing deep-search reports were opened, but not every report has been read in full. No actual figure has been inspected. Continue DOI/title deduplication and candidate-coverage assessment before deciding whether targeted global searches are needed.
+Account/workspace inventory and candidate discovery have been persisted. Four semantic searches were run against existing Undermind workspace libraries; no global literature search was launched. Three deep-search reports were opened in detail; other reports were inventoried by title/status. The curated candidate pool contains 34 unique DOI entries. No actual figure has been inspected. WP-001 is accepted for handoff to WP-002, with the limitations and remaining candidate-coverage checks recorded in HANDOFF.md and ACCESS_GAPS.md.
