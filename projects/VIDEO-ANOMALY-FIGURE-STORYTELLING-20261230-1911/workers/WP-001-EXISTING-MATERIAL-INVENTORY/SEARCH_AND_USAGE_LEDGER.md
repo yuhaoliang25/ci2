@@ -1,8 +1,8 @@
 # Search and Usage Ledger
 
 **Project:** VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911  
-**Last checked:** 2026-12-30 (+08:00)  
-**Status:** Existing searches inventoried; no new searches launched.
+**Last checked:** 2026-12-30 21:45 (+08:00)  
+**Status:** Existing Undermind searches and five Consensus threads inventoried; no new global searches launched.
 
 ## 1. Account balance snapshot
 
@@ -14,7 +14,7 @@
 | C-2 — Consensus account B | 31% | Yes | Preferred for the next justified search allocation |
 | C-3 — Consensus account C | 22% | Yes | Preferred for the next justified search allocation |
 
-All three Consensus accounts have an empty root library and no extraction tables. C-1 has one unrelated-to-figure-storytelling sewing-process research thread. C-2 and C-3 have no threads.
+All three Consensus accounts have empty root libraries (zero saved papers) and no extraction tables. A refreshed inventory found five existing research threads across C-1/C-2/C-3 in a 2/2/1 distribution. All are sewing/process-focused and do not directly analyze figure storytelling; their VAD references are recorded as supplementary candidate leads in PAPER_CANDIDATES.md.
 
 ### Undermind
 
@@ -94,7 +94,7 @@ All five existing threads are scoped to sewing/process anomaly research. None di
 
 1. A new search must name the specific evidence gap it addresses; do not repeat a broad VAD search merely to obtain more results.
 2. Prefer searching existing workspace libraries / saved materials before global search.
-3. For Consensus, allocate new searches primarily to C-2 and C-3 while C-1 is at 55% usage. Reassess usage before each substantial search.
+3. For Consensus, allocate new searches primarily to C-2 and C-3 while C-1 Primary is at 83% usage and accounts B/C are at 31%/22%. Reassess usage before each substantial search; do not assume this snapshot remains current.
 4. Do not force exact equal call counts. Balance should account for remaining usage, task suitability, account identity, and evidence value.
 5. For Undermind, the current searchable existing material is concentrated in U-1. If new searches become necessary, use distinct accounts for distinct non-overlapping questions where possible; do not duplicate the same large search across accounts just to equalize usage.
 6. Record account, exact query, date, purpose, result summary, and any usage information after every new search.
@@ -102,7 +102,7 @@ All five existing threads are scoped to sewing/process anomaly research. None di
 
 ## 6. Current decision
 
-Do not launch broad new searches yet. WP-001 still needs a deduplicated candidate inventory across the relevant Undermind searches and an explicit assessment of which figure-storytelling questions remain unanswered. The likely gap is not generic VAD method discovery; it is contextual inspection of actual figures and the paper-level visual narrative in a carefully selected set of VAD papers. This remains a provisional gap statement until candidate overlap and relevant full-text/figure access are checked.
+No broad new searches were launched. WP-001's initial 34-DOI candidate pool and later Consensus-thread leads are recorded; the addendum is not yet a fully deduplicated merged total. WP-002 selected a ten-paper core plus eight initial secondary papers, then corpus v0.2 added SEC-09/SEC-10. WP-003 completed contextual figure inspection for ten core and two supplementary cases. The remaining gap is not a blocker for the current first synthesis: the corpus is not a field-wide visual-exemplar census, and dedicated interpretability VAD coverage remains thin.
 
 
 ## 7. Existing-library semantic searches (not global searches)
