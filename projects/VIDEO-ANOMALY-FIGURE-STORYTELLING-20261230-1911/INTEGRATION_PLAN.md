@@ -29,7 +29,7 @@ The project is divided into five packages. They are not a rigid serial checklist
 
 ### WP-005 — Integrated audit and handoff
 - **Purpose:** Verify that the research is complete enough, internally consistent, and independently usable.
-- **Outputs:** requirement disposition; provenance audit; coverage and bias assessment; remediation log; final project synthesis; next-use handoff for academic-writing skill development.
+- **Outputs:** `FINAL_RESEARCH_SYNTHESIS.md`; requirement disposition; provenance audit; coverage and bias assessment; remediation log; next-use handoff for academic-writing skill development.
 - **Dependencies:** WP-001 through WP-004.
 - **Exit condition:** Every requirement has an evidence-backed disposition; unknowns and limitations are explicit; a new AI can use the results without chat history.
 
