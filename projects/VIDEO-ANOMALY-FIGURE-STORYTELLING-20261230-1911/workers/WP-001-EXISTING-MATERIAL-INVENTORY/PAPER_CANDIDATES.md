@@ -93,3 +93,16 @@ The following were surfaced by two semantic searches of the already-existing Und
 | Luo et al. (2021), *Future Frame Prediction Network for Video Anomaly Detection* | Wei-Xin Luo et al.; IEEE TPAMI 2021 | [10.1109/TPAMI.2021.3129349](https://doi.org/10.1109/TPAMI.2021.3129349) | No | Journal extension of prediction-based VAD; potential method/evaluation figures, pending full text |
 | Liu et al. (2024), *AMP-Net: Appearance-Motion Prototype Network Assisted Automatic Video Anomaly Detection System* | Y. Liu et al.; IEEE TII 2024 | [10.1109/TII.2023.3298476](https://doi.org/10.1109/TII.2023.3298476) | No | Industrial VAD and appearance-motion prototypes; useful industrial method candidate, pending full text |
 
+
+
+### F. Survey, interpretability, and recent industrial VAD leads
+
+| Candidate | Bibliographic identity | DOI / stable source | Full text | Why retain as candidate |
+|---|---|---|---|---|
+| Kiran et al. (2018), *An Overview of Deep Learning Based Methods for Unsupervised and Semi-Supervised Anomaly Detection in Videos* | B. R. Kiran, Dilip Mathew Thomas, Ranjith Parakkal; arXiv 2018 | [10.48550/arXiv.1801.03149](https://doi.org/10.48550/arXiv.1801.03149) | Yes | Broad review; useful for field taxonomy and historical coverage, but not a substitute for primary-paper figure analysis |
+| Choudhry et al. (2023), *A Comprehensive Survey of Machine Learning Methods for Surveillance Videos Anomaly Detection* | Nomica Choudhry et al.; IEEE Access 2023 | [10.1109/ACCESS.2023.3321800](https://doi.org/10.1109/ACCESS.2023.3321800) | Yes | Recent surveillance VAD survey; may reveal missing representative methods and datasets |
+| Zhang et al. (2023), *Online Video Anomaly Detection* | Yuxing Zhang et al.; Sensors 2023 | [10.3390/s23177442](https://doi.org/10.3390/s23177442) | Yes | Online/streaming VAD; useful for causal/real-time visual narrative and temporal pipeline design |
+| Yuan et al. (2026), *O-VAD: Industrial Video Anomaly Detection through Object-Centric Tracking and Reasoning* | Mei Yuan et al.; arXiv 2026 | [10.48550/arXiv.2607.18142](https://doi.org/10.48550/arXiv.2607.18142) | Yes | Recent object-centric industrial VAD; candidate for reasoning/interpretability and industrial visual explanation |
+| Doshi & Yılmaz (2023), *Towards Interpretable Video Anomaly Detection* | Keval Doshi, Yasin Yılmaz; WACV 2023 | [10.1109/WACV56688.2023.00268](https://doi.org/10.1109/WACV56688.2023.00268) | No | Explicit interpretability framing; retain as a high-value lead, but do not plan deep figure analysis until full text/figures are accessible |
+
+The library search also surfaced several lower-confidence, weakly indexed, or metadata-incomplete papers. They remain leads only until WP-002 verifies publication identity, venue, and task fit; they are not promoted into the core candidate set on the basis of search rank.
