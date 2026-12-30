@@ -101,3 +101,27 @@ The C-1 thread contains a source-backed reconstruction of sewing-process literat
 ## 6. Current decision
 
 Do not launch broad new searches yet. WP-001 still needs a deduplicated candidate inventory across the relevant Undermind searches and an explicit assessment of which figure-storytelling questions remain unanswered. The likely gap is not generic VAD method discovery; it is contextual inspection of actual figures and the paper-level visual narrative in a carefully selected set of VAD papers. This remains a provisional gap statement until candidate overlap and relevant full-text/figure access are checked.
+
+
+## 7. Existing-library semantic searches (not global searches)
+
+Two searches were run against the **existing reference library** of U-1's Industrial Video Anomaly Detection workspace. Their purpose was to discover broader VAD papers already surfaced in that workspace, correcting the risk that the prior sewing-focused deep searches would make the candidate pool too narrow.
+
+| Search ID | Account / workspace | Query intent | Search type | Result |
+|---|---|---|---|---|
+| LIB-01 | U-1 / Industrial Video Anomaly Detection | Find VAD methods learning normal spatiotemporal patterns through temporal prediction, reconstruction, memory, or feature representations | `library` | 50-result page; surfaced temporal regularity, prediction, memory, appearance-motion, self-supervised and normalizing-flow papers |
+| LIB-02 | U-1 / Industrial Video Anomaly Detection | Find VAD datasets, benchmarks, and methods with method architecture, qualitative localization, comparisons, ablations, or visual explanations | `library` | 50-result page; surfaced Street Scene, interpretable VAD, evaluation/benchmark, and industrial VAD papers |
+
+These searches queried the already-saved workspace library, not the global scholarly corpus. They did not create a new deep search. Candidate records were added to `PAPER_CANDIDATES.md`; bibliographic metadata and DOI links were retrieved for the relevant candidates.
+
+### Newly surfaced candidate families
+
+- Foundational temporal regularity and prediction: Has16, Liu17, Luo21.
+- Weakly supervised / real-world VAD: Sul18.
+- Dataset and evaluation design: Ram19, Ram20b, Ras26, Liu25c.
+- Appearance-motion and memory consistency: Ngu19, Cai21, Liu21c, Liu24j.
+- Probabilistic normality: Cho20.
+- Interpretability: Dos23.
+- Continual learning: Dos22.
+
+The library searches improved breadth but do not establish that the library has been exhausted. They are semantic retrieval over the bounded existing library, not a coverage-complete systematic search.
