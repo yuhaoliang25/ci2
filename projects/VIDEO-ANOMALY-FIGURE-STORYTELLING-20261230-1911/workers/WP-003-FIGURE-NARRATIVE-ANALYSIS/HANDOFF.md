@@ -1,7 +1,7 @@
 # WP-003 Handoff
 
 **Status:** IN_PROGRESS  
-**Last updated:** 2026-12-30 19:55 +08:00  
+**Last updated:** 2026-12-30 20:03 +08:00  
 **Parent project:** `projects/VIDEO-ANOMALY-FIGURE-STORYTELLING-20261230-1911/`  
 **Branch:** `research/video-anomaly-figure-storytelling-20261230-1911`  
 **PR:** https://github.com/yuhaoliang25/ci2/pull/1 (draft)  
@@ -25,25 +25,33 @@ Inspect actual figures in selected VAD papers in the context of the full paper. 
 2. CORE-02 Liu et al. (2018): Figures 1–8 and Tables 1–3.
 3. CORE-03 Sultani et al. (2018): Figures 1–9 and Tables 1–5.
 
+## Completed batch 2
+
+4. CORE-04 Gong et al. (2019): Figures 1–7 and Tables 1–4.
+5. CORE-05 Georgescu et al. (2021): Figure 1, Tables 1–4, Figures 2–3; supplementary Figures 4–11 summarized by role.
+6. CORE-06 Liu et al. (2021): Figures 1–7 and Tables 1–2; appendix Figure 8, Table 3, Figures 9–11 summarized by role.
+
 ## Next batch
 
-Batch 2 is CORE-04 to CORE-06:
-4. Gong et al. (2019), *Memorizing Normality to Detect Anomaly*.
-5. Georgescu et al. (2021), *Anomaly Detection in Video via Self-Supervised and Multi-Task Learning*.
-6. Liu et al. (2021), *Hybrid Video Anomaly Detection via Memory-Augmented Flow Reconstruction and Flow-Guided Frame Prediction*.
+Batch 3 is CORE-07 to CORE-08:
+7. Ramachandra & Jones (2020), *Street Scene: A New Dataset and Evaluation Protocol for Video Anomaly Detection*.
+8. Liu et al. (2024), *IPAD: Industrial Process Anomaly Detection Dataset*.
 
 ## Durable outputs
 
 - `cases/CORE-01-HASAN16.md`
 - `cases/CORE-02-LIU17.md`
 - `cases/CORE-03-SULTANI18.md`
-- `FIGURE_INDEX.md` (partial)
-- `CROSS_PAPER_MATRIX.md` (preliminary batch 1)
-- `EVIDENCE_LIMITATIONS.md`
+- `cases/CORE-04-GONG19.md`
+- `cases/CORE-05-GEORGESCU20.md`
+- `cases/CORE-06-LIU21C.md`
+- `FIGURE_INDEX.md` (partial, six papers)
+- `CROSS_PAPER_MATRIX.md` (preliminary batches 1–2)
+- `EVIDENCE_LIMITATIONS.md` (batches 1–2)
 
 ## Next authorized action
 
-Use Undermind's full-text reader to inspect CORE-04 to CORE-06, one paper at a time to avoid output truncation. Write each case note immediately, then update the figure index, cross-paper matrix, and evidence limitations. Do not draw final field-wide conclusions until all core papers have been examined.
+Use Undermind's full-text reader to inspect CORE-07 and CORE-08, one paper at a time. Write each case note immediately, then update the figure index, cross-paper matrix, and evidence limitations. Do not draw final field-wide conclusions until all core papers have been examined.
 
 ## Evidence discipline
 
