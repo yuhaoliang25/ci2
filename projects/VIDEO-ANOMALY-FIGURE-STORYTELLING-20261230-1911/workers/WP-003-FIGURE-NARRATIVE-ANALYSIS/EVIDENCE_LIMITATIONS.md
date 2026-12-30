@@ -57,3 +57,20 @@ The full-text reader reports source as PDF and supplies figure-region locators. 
 - Capture at least one weak/ambiguous visual choice per paper when present; do not write only praise.
 - Separate main VAD evidence from auxiliary recognition, dataset, or system claims.
 - Revisit any core paper if the full-text reader cannot resolve a figure's actual panel layout or body-text relationship.
+
+
+## 5. Batch 2 additions (CORE-04 to CORE-06)
+
+| Paper | Scope inspected | Specific limitations |
+|---|---|---|
+| CORE-04 Gong et al. (2019) | Main-paper Figures 1–7 and Tables 1–4 | Figure 3 shows one selected memory slot; Figure 6 is a single spatial error example; no supplementary section in supplied PDF; Table 2 contains a benchmark counterexample to broad superiority. |
+| CORE-05 Georgescu et al. (2021) | Main-paper Figure 1, Tables 1–4, Figures 2–3; supplementary Figures 4–11 summarized by role | Figure 1's schematic temporal window differs from experimental window; Table 2 compiles results from other papers; Table 4 varies task count and backbone capacity together; supplementary score traces are selected examples. |
+| CORE-06 Liu et al. (2021) | Main-paper Figures 1–7 and Tables 1–2; appendix Figure 8, Table 3, Figures 9–11 summarized by role | Figure 1 and Figures 5–7 are selected per-video examples; Table 1 combines literature results; component ablations are Ped2-only; Figure 7's distance explanation is not causally isolated. |
+
+## 6. Updated general evidence boundaries
+
+- **Mechanism diagrams may simplify implementation.** Verify temporal window size, memory addressing, loss paths, and score fusion against the body text and equations.
+- **Ablation tables can confound factors.** Read the table structure and accompanying experimental setup before claiming a component caused an improvement.
+- **Localization claims require suitable metrics.** AUC, score traces, and error maps are not interchangeable with region/track localization metrics.
+- **Cross-paper benchmark tables may combine heterogeneous protocols.** Treat them as reported literature comparisons, not necessarily controlled head-to-head tests.
+- **Supplementary figures are summarized by role where extensive.** Main-paper figures receive the detailed per-figure record; supplements may require a bounded second pass if a unique visual lesson appears.
