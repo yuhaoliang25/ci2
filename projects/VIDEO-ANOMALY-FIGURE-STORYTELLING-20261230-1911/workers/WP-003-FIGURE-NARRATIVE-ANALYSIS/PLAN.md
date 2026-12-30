@@ -1,36 +1,55 @@
 # WP-003 Plan — Figure and Visual-Narrative Case Analysis
 
-**Role:** Designer  
-**Status:** Planned; awaits WP-002 corpus  
-**Project authority:** ../PROJECT_CHARTER.md and ../MASTER_CONTROL.md
+**Role:** Executor (the package is now being executed against corpus v0.1)  
+**Status:** IN_PROGRESS  
+**Project authority:** `../PROJECT_CHARTER.md`, `../MASTER_CONTROL.md`, `../REQUIREMENT_LEDGER.md`, `../INTEGRATION_PLAN.md`  
+**Corpus authority:** `../WP-002-PAPER-CORPUS-SELECTION/PAPER_CORPUS.md` and `CORPUS_VERSION.md` (v0.1)
 
 ## Objective
 
-Analyze actual figures in selected video anomaly detection papers, in context, to explain how visual choices communicate research claims and how figures work together across a paper.
+Analyze actual figures in selected video anomaly detection papers, in context, to explain how visual choices communicate research claims and how figures work together across a paper. The output must be evidence-backed figure analysis, not aesthetic impressions or generic design advice.
 
 ## Inputs
 
-- Frozen corpus from WP-002.
-- Full-text papers, actual figure pages / images, captions, and relevant body text.
-- Figure-analysis dimensions in ../PROJECT_CHARTER.md.
+- Frozen corpus v0.1 from WP-002.
+- Full-text papers, actual figure pages/images, captions, and relevant body text.
+- Figure-analysis dimensions in `../PROJECT_CHARTER.md`.
+- Selection rationale and limitations in WP-002 `PAPER_CORPUS.md`, `SELECTION_RUBRIC.md`, and `EXCLUSION_LOG.md`.
+
+## Path ownership
+
+**Writable paths (WP-003 owns these):**
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/PLAN.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/HANDOFF.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-01-HASAN16.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-02-LIU17.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-03-SULTANI18.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-04-GONG19.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-05-GEORGESCU20.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-06-LIU21C.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-07-STREET-SCENE.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-08-IPAD.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-09-INFP.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/cases/CORE-10-MULDE.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/FIGURE_INDEX.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/CROSS_PAPER_MATRIX.md`
+- `workers/WP-003-FIGURE-NARRATIVE-ANALYSIS/EVIDENCE_LIMITATIONS.md`
+
+**Read-only inputs:** WP-001 and WP-002 outputs and project-root authority files. Do not edit another worker's source files.
 
 ## Per-paper procedure
 
-1. Read the paper's abstract, introduction, problem formulation, method, experiments, and conclusion sufficiently to reconstruct its argument.
-2. Map the paper's main claims and the reader questions that need answering.
-3. Inspect every figure in the core set as an actual image / page, not only a text description.
-4. For each figure, record its role, claim supported, reading order, panel structure, visual encoding, annotations, legend, caption, and references from the body.
-5. Examine whether the figure reduces cognitive load, exposes important distinctions, and makes the method / evidence inspectable.
-6. Identify ambiguities, misleading visual choices, missing baselines, scale distortions, cherry-picking risks, and unsupported visual implications.
-7. Reconstruct the paper-level figure sequence: what each figure establishes, what it presupposes, and how the sequence advances the argument.
-8. Record one or more transferable lessons and the conditions under which they do or do not transfer.
-
-## Required outputs
-
-- One case-study note per core paper.
-- A figure-level index with paper and figure locators.
-- A cross-paper comparison matrix.
-- An evidence-limitation log.
+1. Request fresh Undermind PDF download links for no more than five papers per call. Signed URLs are short-lived; do not store them in GitHub or reuse expired links.
+2. Download and open the actual PDF. Record successful retrieval, file identity, page count, and any access/format problems.
+3. Read the paper's abstract, introduction, problem formulation, method, experiments, and conclusion sufficiently to reconstruct its argument.
+4. Map the paper's main claims and the reader questions that need answering.
+5. Inspect every figure in the core paper as an actual image/page, not only a text description. If a figure contains multiple panels, inspect all panels at readable resolution.
+6. For each figure, record its role, claim supported, reading order, panel structure, visual encoding, annotations, legend, caption, and references from the body.
+7. Examine whether the figure reduces cognitive load, exposes important distinctions, and makes the method/evidence inspectable.
+8. Identify ambiguities, misleading visual choices, missing baselines, scale distortions, cherry-picking risks, and unsupported visual implications.
+9. Reconstruct the paper-level figure sequence: what each figure establishes, what it presupposes, and how the sequence advances the argument.
+10. Record transferable lessons and the conditions under which they do or do not transfer.
+11. Write each case note as soon as that paper is inspected; do not wait for all ten papers before saving findings.
 
 ## Figure analysis record
 
@@ -46,6 +65,14 @@ Each figure record must include:
 - Strengths, weaknesses, and possible misleading effects.
 - Transferable principle, counterexample, and context boundary.
 
+## Required outputs
+
+- One case-study note per core paper under `cases/`.
+- `FIGURE_INDEX.md`: figure-level index with paper and figure locators.
+- `CROSS_PAPER_MATRIX.md`: comparison of figure roles, narrative structures, and visual techniques.
+- `EVIDENCE_LIMITATIONS.md`: unavailable figures, incomplete context, resolution problems, and inference boundaries.
+- `HANDOFF.md`: current inspected papers, completed figures, pending work, and next action.
+
 ## Acceptance criteria
 
 - Every core case has actual-figure evidence and paper context.
@@ -54,3 +81,8 @@ Each figure record must include:
 - Cross-paper comparisons distinguish repeated conventions from effective design principles.
 - Unavailable figures and partial inspections are labeled honestly.
 - The analysis includes counterexamples and design trade-offs, not only praise.
+- A new executor can continue from the case notes and handoff without relying on chat history.
+
+## Current execution boundary
+
+Corpus v0.1 is frozen for initial analysis. The first batch should start with CORE-01 to CORE-03 and establish the case-note format before expanding to the remaining papers. If a PDF or its figures are unusable, record the issue immediately and request a bounded corpus revision rather than silently substituting another paper.
