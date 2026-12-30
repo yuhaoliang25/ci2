@@ -50,3 +50,20 @@ Surveys may be analyzed as visual artifacts only if WP-003 explicitly selects a 
 - No candidate was promoted because its figures were presumed beautiful.
 - Citation count, venue, and recency were not used as stand-alone selection criteria.
 - If a deferred candidate becomes accessible and fills a unique figure-role or method/domain gap, update the corpus version and record the reason.
+
+
+## 6. Corpus v0.2 supplementary additions and residual leads
+
+The integrated audit found five pre-existing Consensus threads that were absent from the original account inventory. They were inspected as candidate-discovery material, not as figure-storytelling evidence.
+
+| Candidate | v0.2 disposition | Reason |
+|---|---|---|
+| Hu et al. (2025), *Noise-Resistant Video Anomaly Detection*, CVPR 2025 | Added as SEC-09; focused figure analysis completed | Direct VAD, peer-reviewed CVPR paper, PDF-backed full text available; adds a recent nuisance/background-error and dynamic-memory visual narrative. |
+| Li et al. (2025), *Physics-Grounded Anomaly Detection (Phys-AD)*, CVPR 2025 | Added as SEC-10; focused figure analysis completed | Video-based industrial physical-interaction anomaly detection; useful adjacent contrast for object–interaction–outcome and persistent/intermittent failure, but not counted as conventional surveillance VAD. |
+| Li et al. (2026), *Mamba-Guided Diffusion for Prediction-Based Industrial VAD* | Deferred | Full text unavailable in the Undermind workspace; not required to close the current first synthesis. |
+| Shen et al. (2026), *SETJiP*; Shen et al. (2025), *Inter-patch spatio-temporal relation prediction* | Candidate leads, not selected | Direct VAD and full-text availability reported for both, but no demonstrated visual-storytelling gap currently requires another case. |
+| Cao et al., *Context Recovery and Knowledge Retrieval* | Deferred pending metadata resolution | DOI points to 2024 TIP record, while one source labels it 2022; resolve canonical publication year before promotion. |
+| Zhou et al. (2025), *Motion and Appearance Guided Patch Diffusion*; Lim & Hur (2026), *CoReVAD* | Unverified candidate leads | Surfaced in Consensus threads but not resolved by the Undermind metadata lookup used for the current corpus. |
+| Zhang (2026), *VigilFormer*; Zhang & Wang (2026), *HSM-MAE*; Gandapur & Verdú (2023), *ConvGRU-CNN* | Deferred leads | Recent direct-VAD candidates; access or publication-status/visual-role checks remain incomplete. |
+
+The original ten-paper core set remains unchanged. The v0.2 update adds only SEC-09 and SEC-10 as supplementary contrasts. No candidate is promoted to a visual exemplar on title, venue, or citation count alone.
